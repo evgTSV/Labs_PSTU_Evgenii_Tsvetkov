@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="130.983mm" height="222mm" viewBox="0 0 130.983 222">
+<title>main, лист 3 из 3</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<polygon points="58.867,17 82.367,17 86.867,24.5 82.367,32 58.867,32 54.367,24.5"/>
+<polygon points="58.867,38 82.367,38 86.867,45.5 82.367,53 58.867,53 54.367,45.5"/>
+<polygon points="70.617,59 111.867,66.5 70.617,74 29.367,66.5"/>
+<rect x="13" y="80" width="22.5" height="15"/>
+<polyline points="29.367,66.5 24.25,66.5 24.25,77.45"/>
+<polygon points="24.25,80 23.3,77 25.2,77" fill="#000" stroke="none"/>
+<polyline points="24.25,95 24.25,101 70.617,101"/>
+<polyline points="111.867,66.5 116.983,66.5 116.983,101 70.617,101"/>
+<polyline points="70.617,101 70.617,104.45"/>
+<polygon points="70.617,107 69.667,104 71.567,104" fill="#000" stroke="none"/>
+<polygon points="70.617,107 111.867,114.5 70.617,122 29.367,114.5"/>
+<rect x="13" y="128" width="22.5" height="15"/>
+<polyline points="29.367,114.5 24.25,114.5 24.25,125.45"/>
+<polygon points="24.25,128 23.3,125 25.2,125" fill="#000" stroke="none"/>
+<polyline points="24.25,143 24.25,149 70.617,149"/>
+<polyline points="111.867,114.5 116.983,114.5 116.983,149 70.617,149"/>
+<polyline points="70.617,53 70.617,56.45"/>
+<polygon points="70.617,59 69.667,56 71.567,56" fill="#000" stroke="none"/>
+<polyline points="70.617,149 70.617,155 8,155 8,45.5 51.817,45.5"/>
+<polygon points="54.367,45.5 51.367,46.45 51.367,44.55" fill="#000" stroke="none"/>
+<polyline points="86.867,45.5 121.983,45.5 121.983,158 70.617,158"/>
+<polyline points="70.617,32 70.617,35.45"/>
+<polygon points="70.617,38 69.667,35 71.567,35" fill="#000" stroke="none"/>
+<polyline points="70.617,158 70.617,164 3,164 3,24.5 51.817,24.5"/>
+<polygon points="54.367,24.5 51.367,25.45 51.367,23.55" fill="#000" stroke="none"/>
+<polyline points="86.867,24.5 127.983,24.5 127.983,167 70.617,167"/>
+<polyline points="70.617,167 70.617,170.45"/>
+<polygon points="70.617,173 69.667,170 71.567,170" fill="#000" stroke="none"/>
+<polygon points="28.417,173 116.867,173 112.817,198 24.367,198"/>
+<polyline points="70.617,198 70.617,201.45"/>
+<polygon points="70.617,204 69.667,201 71.567,201" fill="#000" stroke="none"/>
+<rect x="59.367" y="204" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<circle cx="70.617" cy="7" r="4"/>
+<polyline points="70.617,11 70.617,14.45"/>
+<polygon points="70.617,17 69.667,14 71.567,14" fill="#000" stroke="none"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="70.617" y="23.463" text-anchor="middle">for (int i = <tspan font-family='Consolas'>0</tspan>;</text>
+<text x="70.617" y="28.331" text-anchor="middle">i &lt; rows; ++i)</text>
+<text x="70.617" y="44.463" text-anchor="middle">for (int j = <tspan font-family='Consolas'>0</tspan>;</text>
+<text x="70.617" y="49.331" text-anchor="middle">j &lt; cols; ++j)</text>
+<text x="70.617" y="67.897" text-anchor="middle">if (m[i][j] &gt; m[maxR][maxC])</text>
+<text x="24.25" y="86.463" text-anchor="middle">maxR = i;</text>
+<text x="24.25" y="91.331" text-anchor="middle">maxC = j;</text>
+<text x="22.45" y="78.397" text-anchor="end">{</text>
+<text x="22.45" y="99.397" text-anchor="end">}</text>
+<text x="27.867" y="65.097" text-anchor="end">1</text>
+<text x="113.367" y="65.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="70.617" y="115.897" text-anchor="middle">if (m[i][j] &lt; m[minR][minC])</text>
+<text x="24.25" y="134.463" text-anchor="middle">minR = i;</text>
+<text x="24.25" y="139.331" text-anchor="middle">minC = j;</text>
+<text x="22.45" y="126.397" text-anchor="end">{</text>
+<text x="22.45" y="147.397" text-anchor="end">}</text>
+<text x="27.867" y="113.097" text-anchor="end">1</text>
+<text x="113.367" y="113.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="68.817" y="57.397" text-anchor="end">{</text>
+<text x="68.817" y="153.397" text-anchor="end">}</text>
+<text x="72.117" y="57.897" text-anchor="start">1</text>
+<text x="88.367" y="44.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="72.117" y="36.897" text-anchor="start">1</text>
+<text x="88.367" y="23.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="70.617" y="179.594" text-anchor="middle">std::cout &lt;&lt; &quot;Max = &quot; &lt;&lt; m[maxR][maxC] &lt;&lt; &quot;</text>
+<text x="70.617" y="184.463" text-anchor="middle">at [&quot; &lt;&lt; maxR &lt;&lt; &quot;][&quot; &lt;&lt; maxC &lt;&lt; &quot;]\n&quot;;</text>
+<text x="70.617" y="189.331" text-anchor="middle">std::cout &lt;&lt; &quot;Min = &quot; &lt;&lt; m[minR][minC] &lt;&lt; &quot; at</text>
+<text x="70.617" y="194.2" text-anchor="middle">[&quot; &lt;&lt; minR &lt;&lt; &quot;][&quot; &lt;&lt; minC &lt;&lt; &quot;]\n&quot;;</text>
+<text x="68.817" y="202.397" text-anchor="end">}</text>
+<text x="70.617" y="212.897" text-anchor="middle">Конец</text>
+<text x="70.617" y="8.397" text-anchor="middle">Б</text>
+</g>
+</svg>

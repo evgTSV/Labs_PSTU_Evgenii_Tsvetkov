@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="58.5mm" height="63mm" viewBox="0 0 58.5 63">
+<title>push</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="18" y="3" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="29.25,18 29.25,21.45"/>
+<polygon points="29.25,24 28.3,21 30.2,21" fill="#000" stroke="none"/>
+<rect x="3" y="24" width="52.5" height="15"/>
+<polyline points="29.25,39 29.25,42.45"/>
+<polygon points="29.25,45 28.3,42 30.2,42" fill="#000" stroke="none"/>
+<rect x="18" y="45" width="22.5" height="15" rx="7.5" ry="7.5"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="29.25" y="11.897" text-anchor="middle">Начало</text>
+<text x="27.45" y="22.397" text-anchor="end">{</text>
+<text x="29.25" y="30.463" text-anchor="middle">s.top = new Node{bracket,</text>
+<text x="29.25" y="35.331" text-anchor="middle">position, s.top};</text>
+<text x="27.45" y="43.397" text-anchor="end">}</text>
+<text x="29.25" y="53.897" text-anchor="middle">Конец</text>
+</g>
+</svg>

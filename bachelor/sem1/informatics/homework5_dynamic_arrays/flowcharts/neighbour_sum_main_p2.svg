@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="112mm" height="269mm" viewBox="0 0 112 269">
+<title>main, лист 2 из 2</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<polygon points="43,17 66.5,17 71,24.5 66.5,32 43,32 38.5,24.5"/>
+<polygon points="47.55,38 66,38 61.95,53 43.5,53"/>
+<polyline points="54.75,32 54.75,35.45"/>
+<polygon points="54.75,38 53.8,35 55.7,35" fill="#000" stroke="none"/>
+<polyline points="54.75,53 54.75,59 30.5,59 30.5,24.5 35.95,24.5"/>
+<polygon points="38.5,24.5 35.5,25.45 35.5,23.55" fill="#000" stroke="none"/>
+<polyline points="71,24.5 76,24.5 76,62 54.75,62"/>
+<polyline points="54.75,62 54.75,65.45"/>
+<polygon points="54.75,68 53.8,65 55.7,65" fill="#000" stroke="none"/>
+<rect x="36" y="68" width="37.5" height="15"/>
+<line x1="38.7" y1="68" x2="38.7" y2="83"/>
+<line x1="70.8" y1="68" x2="70.8" y2="83"/>
+<polyline points="54.75,83 54.75,86.45"/>
+<polygon points="54.75,89 53.8,86 55.7,86" fill="#000" stroke="none"/>
+<polygon points="54.75,89 71,96.5 54.75,104 38.5,96.5"/>
+<polygon points="7.05,110 50.5,110 46.45,125 3,125"/>
+<rect x="56.5" y="110" width="52.5" height="15"/>
+<line x1="59.2" y1="110" x2="59.2" y2="125"/>
+<line x1="106.3" y1="110" x2="106.3" y2="125"/>
+<polyline points="82.75,125 82.75,128.45"/>
+<polygon points="82.75,131 81.8,128 83.7,128" fill="#000" stroke="none"/>
+<polygon points="65.55,131 104,131 99.95,146 61.5,146"/>
+<polyline points="82.75,146 82.75,149.45"/>
+<polygon points="82.75,152 81.8,149 83.7,149" fill="#000" stroke="none"/>
+<polygon points="71,152 94.5,152 99,159.5 94.5,167 71,167 66.5,159.5"/>
+<polygon points="73.05,173 96.5,173 92.45,188 69,188"/>
+<polyline points="82.75,167 82.75,170.45"/>
+<polygon points="82.75,173 81.8,170 83.7,170" fill="#000" stroke="none"/>
+<polyline points="82.75,188 82.75,194 58.5,194 58.5,159.5 63.95,159.5"/>
+<polygon points="66.5,159.5 63.5,160.45 63.5,158.55" fill="#000" stroke="none"/>
+<polyline points="99,159.5 104,159.5 104,197 82.75,197"/>
+<polyline points="82.75,197 82.75,200.45"/>
+<polygon points="82.75,203 81.8,200 83.7,200" fill="#000" stroke="none"/>
+<polygon points="75.55,203 94,203 89.95,218 71.5,218"/>
+<polyline points="38.5,96.5 26.75,96.5 26.75,107.45"/>
+<polygon points="26.75,110 25.8,107 27.7,107" fill="#000" stroke="none"/>
+<polyline points="26.75,125 26.75,224 54.75,224"/>
+<polyline points="71,96.5 82.75,96.5 82.75,107.45"/>
+<polygon points="82.75,110 81.8,107 83.7,107" fill="#000" stroke="none"/>
+<polyline points="82.75,218 82.75,224 54.75,224"/>
+<polyline points="54.75,224 54.75,227.45"/>
+<polygon points="54.75,230 53.8,227 55.7,227" fill="#000" stroke="none"/>
+<rect x="43.5" y="230" width="22.5" height="15"/>
+<polyline points="54.75,245 54.75,248.45"/>
+<polygon points="54.75,251 53.8,248 55.7,248" fill="#000" stroke="none"/>
+<rect x="43.5" y="251" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<circle cx="54.75" cy="7" r="4"/>
+<polyline points="54.75,11 54.75,14.45"/>
+<polygon points="54.75,17 53.8,14 55.7,14" fill="#000" stroke="none"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="54.75" y="23.463" text-anchor="middle">for (int i = <tspan font-family='Consolas'>0</tspan>;</text>
+<text x="54.75" y="28.331" text-anchor="middle">i &lt; n; ++i)</text>
+<text x="54.75" y="44.463" text-anchor="middle">std::cin</text>
+<text x="54.75" y="49.331" text-anchor="middle">&gt;&gt; a[i];</text>
+<text x="56.25" y="36.897" text-anchor="start">1</text>
+<text x="72.5" y="23.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="54.75" y="74.463" text-anchor="middle">int k =</text>
+<text x="54.75" y="79.331" text-anchor="middle">firstEven(a, n);</text>
+<text x="54.75" y="97.897" text-anchor="middle">if (k == -1)</text>
+<text x="26.75" y="116.463" text-anchor="middle">std::cout &lt;&lt; &quot;There is</text>
+<text x="26.75" y="121.331" text-anchor="middle">no even element\n&quot;;</text>
+<text x="82.75" y="116.463" text-anchor="middle">a[k] = neighbourSum(a,</text>
+<text x="82.75" y="121.331" text-anchor="middle">n, k);</text>
+<text x="82.75" y="137.463" text-anchor="middle">std::cout &lt;&lt; &quot;a[&quot; &lt;&lt;</text>
+<text x="82.75" y="142.331" text-anchor="middle">k &lt;&lt; &quot;] replaced:&quot;;</text>
+<text x="82.75" y="158.463" text-anchor="middle">for (int i = <tspan font-family='Consolas'>0</tspan>;</text>
+<text x="82.75" y="163.331" text-anchor="middle">i &lt; n; ++i)</text>
+<text x="82.75" y="179.463" text-anchor="middle">std::cout &lt;&lt;</text>
+<text x="82.75" y="184.331" text-anchor="middle">' ' &lt;&lt; a[i];</text>
+<text x="84.25" y="171.897" text-anchor="start">1</text>
+<text x="100.5" y="158.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="82.75" y="209.463" text-anchor="middle">std::cout</text>
+<text x="82.75" y="214.331" text-anchor="middle">&lt;&lt; '\n';</text>
+<text x="80.95" y="108.397" text-anchor="end">{</text>
+<text x="80.95" y="222.397" text-anchor="end">}</text>
+<text x="37" y="95.097" text-anchor="end">1</text>
+<text x="72.5" y="95.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="54.75" y="238.897" text-anchor="middle">delete[] a;</text>
+<text x="52.95" y="249.397" text-anchor="end">}</text>
+<text x="54.75" y="259.897" text-anchor="middle">Конец</text>
+<text x="54.75" y="8.397" text-anchor="middle">А</text>
+</g>
+</svg>

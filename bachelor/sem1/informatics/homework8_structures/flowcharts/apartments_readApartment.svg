@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="99.983mm" height="173mm" viewBox="0 0 99.983 173">
+<title>readApartment</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="44.367" y="3" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="55.617,18 55.617,21.45"/>
+<polygon points="55.617,24 54.667,21 56.567,21" fill="#000" stroke="none"/>
+<polygon points="33.417,24 81.867,24 77.817,39 29.367,39"/>
+<polyline points="55.617,39 55.617,42.45"/>
+<polygon points="55.617,45 54.667,42 56.567,42" fill="#000" stroke="none"/>
+<polygon points="55.617,45 91.867,57.5 55.617,70 19.367,57.5"/>
+<rect x="3" y="76" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="19.367,57.5 14.25,57.5 14.25,73.45"/>
+<polygon points="14.25,76 13.3,73 15.2,73" fill="#000" stroke="none"/>
+<polyline points="91.867,57.5 96.983,57.5 96.983,97 55.617,97"/>
+<polyline points="55.617,97 55.617,100.45"/>
+<polygon points="55.617,103 54.667,100 56.567,100" fill="#000" stroke="none"/>
+<polygon points="35.917,103 79.367,103 75.317,128 31.867,128"/>
+<polyline points="55.617,128 55.617,131.45"/>
+<polygon points="55.617,134 54.667,131 56.567,131" fill="#000" stroke="none"/>
+<rect x="44.367" y="134" width="22.5" height="15"/>
+<polyline points="55.617,149 55.617,152.45"/>
+<polygon points="55.617,155 54.667,152 56.567,152" fill="#000" stroke="none"/>
+<rect x="44.367" y="155" width="22.5" height="15" rx="7.5" ry="7.5"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="55.617" y="11.897" text-anchor="middle">Начало</text>
+<text x="53.817" y="22.397" text-anchor="end">{</text>
+<text x="55.617" y="30.463" text-anchor="middle">std::cout &lt;&lt; &quot;Price, floor,</text>
+<text x="55.617" y="35.331" text-anchor="middle">area: &quot; &lt;&lt; std::endl;</text>
+<text x="55.617" y="56.463" text-anchor="middle">if (!(std::cin &gt;&gt; ap.price</text>
+<text x="55.617" y="61.331" text-anchor="middle">&gt;&gt; ap.floor &gt;&gt; ap.area))</text>
+<text x="14.25" y="82.463" text-anchor="middle">return</text>
+<text x="14.25" y="87.331" text-anchor="middle">false;</text>
+<text x="17.867" y="56.097" text-anchor="end">1</text>
+<text x="93.367" y="56.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="55.617" y="109.595" text-anchor="middle">std::cout &lt;&lt; &quot;Street and</text>
+<text x="55.617" y="114.463" text-anchor="middle">house: &quot; &lt;&lt; std::endl;</text>
+<text x="55.617" y="119.331" text-anchor="middle">std::getline(std::cin &gt;&gt;</text>
+<text x="55.617" y="124.2" text-anchor="middle">std::ws, ap.street);</text>
+<text x="55.617" y="142.897" text-anchor="middle">return true;</text>
+<text x="53.817" y="153.397" text-anchor="end">}</text>
+<text x="55.617" y="163.897" text-anchor="middle">Конец</text>
+</g>
+</svg>

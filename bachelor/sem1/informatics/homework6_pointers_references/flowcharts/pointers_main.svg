@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="53.5mm" height="252mm" viewBox="0 0 53.5 252">
+<title>main</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="15.5" y="3" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="26.75,18 26.75,21.45"/>
+<polygon points="26.75,24 25.8,21 27.7,21" fill="#000" stroke="none"/>
+<polygon points="9.55,24 48,24 43.95,39 5.5,39"/>
+<polyline points="26.75,39 26.75,42.45"/>
+<polygon points="26.75,45 25.8,42 27.7,42" fill="#000" stroke="none"/>
+<rect x="8" y="45" width="37.5" height="15"/>
+<line x1="10.7" y1="45" x2="10.7" y2="60"/>
+<line x1="42.8" y1="45" x2="42.8" y2="60"/>
+<polyline points="26.75,60 26.75,63.45"/>
+<polygon points="26.75,66 25.8,63 27.7,63" fill="#000" stroke="none"/>
+<polygon points="7.05,66 50.5,66 46.45,81 3,81"/>
+<polyline points="26.75,81 26.75,84.45"/>
+<polygon points="26.75,87 25.8,84 27.7,84" fill="#000" stroke="none"/>
+<rect x="8" y="87" width="37.5" height="15"/>
+<line x1="10.7" y1="87" x2="10.7" y2="102"/>
+<line x1="42.8" y1="87" x2="42.8" y2="102"/>
+<polyline points="26.75,102 26.75,105.45"/>
+<polygon points="26.75,108 25.8,105 27.7,105" fill="#000" stroke="none"/>
+<polygon points="7.05,108 50.5,108 46.45,123 3,123"/>
+<polyline points="26.75,123 26.75,126.45"/>
+<polygon points="26.75,129 25.8,126 27.7,126" fill="#000" stroke="none"/>
+<rect x="5.5" y="129" width="42.5" height="15"/>
+<line x1="8.2" y1="129" x2="8.2" y2="144"/>
+<line x1="45.3" y1="129" x2="45.3" y2="144"/>
+<polyline points="26.75,144 26.75,147.45"/>
+<polygon points="26.75,150 25.8,147 27.7,147" fill="#000" stroke="none"/>
+<polygon points="9.55,150 48,150 43.95,165 5.5,165"/>
+<polyline points="26.75,165 26.75,168.45"/>
+<polygon points="26.75,171 25.8,168 27.7,168" fill="#000" stroke="none"/>
+<rect x="5.5" y="171" width="42.5" height="15"/>
+<line x1="8.2" y1="171" x2="8.2" y2="186"/>
+<line x1="45.3" y1="171" x2="45.3" y2="186"/>
+<polyline points="26.75,186 26.75,189.45"/>
+<polygon points="26.75,192 25.8,189 27.7,189" fill="#000" stroke="none"/>
+<polygon points="9.55,192 48,192 43.95,207 5.5,207"/>
+<polyline points="26.75,207 26.75,210.45"/>
+<polygon points="26.75,213 25.8,210 27.7,210" fill="#000" stroke="none"/>
+<rect x="5.5" y="213" width="42.5" height="15"/>
+<line x1="8.2" y1="213" x2="8.2" y2="228"/>
+<line x1="45.3" y1="213" x2="45.3" y2="228"/>
+<polyline points="26.75,228 26.75,231.45"/>
+<polygon points="26.75,234 25.8,231 27.7,231" fill="#000" stroke="none"/>
+<rect x="15.5" y="234" width="22.5" height="15" rx="7.5" ry="7.5"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="26.75" y="11.897" text-anchor="middle">Начало</text>
+<text x="24.95" y="22.397" text-anchor="end">{</text>
+<text x="26.75" y="30.463" text-anchor="middle">std::cout &lt;&lt; &quot;1.</text>
+<text x="26.75" y="35.331" text-anchor="middle">Reference alias\n&quot;;</text>
+<text x="26.75" y="53.897" text-anchor="middle">referenceAlias();</text>
+<text x="26.75" y="72.463" text-anchor="middle">std::cout &lt;&lt; &quot;2. Copy</text>
+<text x="26.75" y="77.331" text-anchor="middle">through a pointer\n&quot;;</text>
+<text x="26.75" y="95.897" text-anchor="middle">pointerCopy();</text>
+<text x="26.75" y="114.463" text-anchor="middle">std::cout &lt;&lt; &quot;3.</text>
+<text x="26.75" y="119.331" text-anchor="middle">Redirected pointers\n&quot;;</text>
+<text x="26.75" y="137.897" text-anchor="middle">redirectPointers();</text>
+<text x="26.75" y="156.463" text-anchor="middle">std::cout &lt;&lt; &quot;4.</text>
+<text x="26.75" y="161.331" text-anchor="middle">Many references\n&quot;;</text>
+<text x="26.75" y="179.897" text-anchor="middle">manyReferences();</text>
+<text x="26.75" y="198.463" text-anchor="middle">std::cout &lt;&lt; &quot;5.</text>
+<text x="26.75" y="203.331" text-anchor="middle">Walking pointer\n&quot;;</text>
+<text x="26.75" y="221.897" text-anchor="middle">walkingPointer();</text>
+<text x="24.95" y="232.397" text-anchor="end">}</text>
+<text x="26.75" y="242.897" text-anchor="middle">Конец</text>
+</g>
+</svg>

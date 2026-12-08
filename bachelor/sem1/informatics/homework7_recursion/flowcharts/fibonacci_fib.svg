@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="59.983mm" height="159mm" viewBox="0 0 59.983 159">
+<title>fib</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="24.367" y="3" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="35.617,18 35.617,21.45"/>
+<polygon points="35.617,24 34.667,21 36.567,21" fill="#000" stroke="none"/>
+<polygon points="35.617,24 51.867,31.5 35.617,39 19.367,31.5"/>
+<rect x="3" y="45" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="19.367,31.5 14.25,31.5 14.25,42.45"/>
+<polygon points="14.25,45 13.3,42 15.2,42" fill="#000" stroke="none"/>
+<polyline points="51.867,31.5 56.983,31.5 56.983,66 35.617,66"/>
+<polyline points="35.617,66 35.617,69.45"/>
+<polygon points="35.617,72 34.667,69 36.567,69" fill="#000" stroke="none"/>
+<polygon points="35.617,72 51.867,79.5 35.617,87 19.367,79.5"/>
+<rect x="3" y="93" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="19.367,79.5 14.25,79.5 14.25,90.45"/>
+<polygon points="14.25,93 13.3,90 15.2,90" fill="#000" stroke="none"/>
+<polyline points="51.867,79.5 56.983,79.5 56.983,114 35.617,114"/>
+<polyline points="35.617,114 35.617,117.45"/>
+<polygon points="35.617,120 34.667,117 36.567,117" fill="#000" stroke="none"/>
+<rect x="21.867" y="120" width="27.5" height="15"/>
+<polyline points="35.617,135 35.617,138.45"/>
+<polygon points="35.617,141 34.667,138 36.567,138" fill="#000" stroke="none"/>
+<rect x="24.367" y="141" width="22.5" height="15" rx="7.5" ry="7.5"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="35.617" y="11.897" text-anchor="middle">Начало</text>
+<text x="33.817" y="22.397" text-anchor="end">{</text>
+<text x="35.617" y="32.897" text-anchor="middle">if (n == 1)</text>
+<text x="14.25" y="53.897" text-anchor="middle">return <tspan font-family='Consolas'>0</tspan>;</text>
+<text x="17.867" y="30.097" text-anchor="end">1</text>
+<text x="53.367" y="30.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="35.617" y="80.897" text-anchor="middle">if (n == 2)</text>
+<text x="14.25" y="101.897" text-anchor="middle">return 1;</text>
+<text x="17.867" y="78.097" text-anchor="end">1</text>
+<text x="53.367" y="78.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="35.617" y="126.463" text-anchor="middle">return fib(n -</text>
+<text x="35.617" y="131.331" text-anchor="middle">1) + fib(n - 2);</text>
+<text x="33.817" y="139.397" text-anchor="end">}</text>
+<text x="35.617" y="149.897" text-anchor="middle">Конец</text>
+</g>
+</svg>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="108.483mm" height="117mm" viewBox="0 0 108.483 117">
+<title>update</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="35.433" y="3" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="46.683,18 46.683,21.45"/>
+<polygon points="46.683,24 45.733,21 47.633,21" fill="#000" stroke="none"/>
+<polygon points="46.683,24 60.433,31.5 46.683,39 32.933,31.5"/>
+<rect x="3" y="45" width="27.5" height="25"/>
+<polygon points="76.617,45 100.367,52.5 76.617,60 52.867,52.5"/>
+<rect x="36.5" y="66" width="22.5" height="15"/>
+<polyline points="52.867,52.5 47.75,52.5 47.75,63.45"/>
+<polygon points="47.75,66 46.8,63 48.7,63" fill="#000" stroke="none"/>
+<polyline points="47.75,81 47.75,87 76.617,87"/>
+<polyline points="100.367,52.5 105.483,52.5 105.483,87 76.617,87"/>
+<polyline points="32.933,31.5 16.75,31.5 16.75,42.45"/>
+<polygon points="16.75,45 15.8,42 17.7,42" fill="#000" stroke="none"/>
+<polyline points="16.75,70 16.75,93 46.683,93"/>
+<polyline points="60.433,31.5 76.617,31.5 76.617,42.45"/>
+<polygon points="76.617,45 75.667,42 77.567,42" fill="#000" stroke="none"/>
+<polyline points="76.617,87 76.617,93 46.683,93"/>
+<polyline points="46.683,93 46.683,96.45"/>
+<polygon points="46.683,99 45.733,96 47.633,96" fill="#000" stroke="none"/>
+<rect x="35.433" y="99" width="22.5" height="15" rx="7.5" ry="7.5"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="46.683" y="11.897" text-anchor="middle">Начало</text>
+<text x="44.883" y="22.397" text-anchor="end">{</text>
+<text x="46.683" y="32.897" text-anchor="middle">if (better)</text>
+<text x="16.75" y="51.595" text-anchor="middle">e.value = x;</text>
+<text x="16.75" y="56.463" text-anchor="middle">e.first = i;</text>
+<text x="16.75" y="61.331" text-anchor="middle">e.last = i;</text>
+<text x="16.75" y="66.2" text-anchor="middle">e.count = 1;</text>
+<text x="14.95" y="43.397" text-anchor="end">{</text>
+<text x="14.95" y="74.397" text-anchor="end">}</text>
+<text x="76.617" y="53.897" text-anchor="middle">if (x == e.value)</text>
+<text x="47.75" y="72.463" text-anchor="middle">e.last = i;</text>
+<text x="47.75" y="77.331" text-anchor="middle">++e.count;</text>
+<text x="45.95" y="64.397" text-anchor="end">{</text>
+<text x="45.95" y="85.397" text-anchor="end">}</text>
+<text x="51.367" y="51.097" text-anchor="end">1</text>
+<text x="101.867" y="51.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="31.433" y="30.097" text-anchor="end">1</text>
+<text x="61.933" y="30.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="44.883" y="97.397" text-anchor="end">}</text>
+<text x="46.683" y="107.897" text-anchor="middle">Конец</text>
+</g>
+</svg>

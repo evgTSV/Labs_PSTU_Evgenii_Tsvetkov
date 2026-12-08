@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="122.483mm" height="275mm" viewBox="0 0 122.483 275">
+<title>printVerdict</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="61.867" y="3" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="73.117,18 73.117,21.45"/>
+<polygon points="73.117,24 72.167,21 74.067,21" fill="#000" stroke="none"/>
+<polygon points="73.117,24 114.367,31.5 73.117,39 31.867,31.5"/>
+<polygon points="7.05,45 50.5,45 46.45,60 3,60"/>
+<polyline points="26.75,60 26.75,63.45"/>
+<polygon points="26.75,66 25.8,63 27.7,63" fill="#000" stroke="none"/>
+<rect x="15.5" y="66" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="31.867,31.5 26.75,31.5 26.75,42.45"/>
+<polygon points="26.75,45 25.8,42 27.7,42" fill="#000" stroke="none"/>
+<polyline points="114.367,31.5 119.483,31.5 119.483,87 73.117,87"/>
+<polyline points="73.117,87 73.117,90.45"/>
+<polygon points="73.117,93 72.167,90 74.067,90" fill="#000" stroke="none"/>
+<polygon points="73.117,93 91.867,100.5 73.117,108 54.367,100.5"/>
+<polygon points="22.05,114 80.5,114 76.45,129 18,129"/>
+<polyline points="49.25,129 49.25,132.45"/>
+<polygon points="49.25,135 48.3,132 50.2,132" fill="#000" stroke="none"/>
+<rect x="38" y="135" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="54.367,100.5 49.25,100.5 49.25,111.45"/>
+<polygon points="49.25,114 48.3,111 50.2,111" fill="#000" stroke="none"/>
+<polyline points="91.867,100.5 96.983,100.5 96.983,156 73.117,156"/>
+<polyline points="73.117,156 73.117,159.45"/>
+<polygon points="73.117,162 72.167,159 74.067,159" fill="#000" stroke="none"/>
+<polygon points="73.117,162 94.367,169.5 73.117,177 51.867,169.5"/>
+<polygon points="19.55,183 78,183 73.95,198 15.5,198"/>
+<polyline points="46.75,198 46.75,201.45"/>
+<polygon points="46.75,204 45.8,201 47.7,201" fill="#000" stroke="none"/>
+<rect x="35.5" y="204" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="51.867,169.5 46.75,169.5 46.75,180.45"/>
+<polygon points="46.75,183 45.8,180 47.7,180" fill="#000" stroke="none"/>
+<polyline points="94.367,169.5 99.483,169.5 99.483,225 73.117,225"/>
+<polyline points="73.117,225 73.117,228.45"/>
+<polygon points="73.117,231 72.167,228 74.067,228" fill="#000" stroke="none"/>
+<polygon points="35.917,231 114.367,231 110.317,251 31.867,251"/>
+<polyline points="73.117,251 73.117,254.45"/>
+<polygon points="73.117,257 72.167,254 74.067,254" fill="#000" stroke="none"/>
+<rect x="61.867" y="257" width="22.5" height="15" rx="7.5" ry="7.5"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="73.117" y="11.897" text-anchor="middle">Начало</text>
+<text x="71.317" y="22.397" text-anchor="end">{</text>
+<text x="73.117" y="32.897" text-anchor="middle">if (up == -1 &amp;&amp; down == -1)</text>
+<text x="26.75" y="51.463" text-anchor="middle">std::cout &lt;&lt; &quot;All</text>
+<text x="26.75" y="56.331" text-anchor="middle">elements are equal\n&quot;;</text>
+<text x="26.75" y="74.897" text-anchor="middle">return;</text>
+<text x="24.95" y="43.397" text-anchor="end">{</text>
+<text x="30.367" y="30.097" text-anchor="end">1</text>
+<text x="115.867" y="30.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="73.117" y="101.897" text-anchor="middle">if (up == -1)</text>
+<text x="49.25" y="120.463" text-anchor="middle">std::cout &lt;&lt; &quot;The array is sorted</text>
+<text x="49.25" y="125.331" text-anchor="middle">in ascending order\n&quot;;</text>
+<text x="49.25" y="143.897" text-anchor="middle">return;</text>
+<text x="47.45" y="112.397" text-anchor="end">{</text>
+<text x="52.867" y="99.097" text-anchor="end">1</text>
+<text x="93.367" y="99.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="73.117" y="170.897" text-anchor="middle">if (down == -1)</text>
+<text x="46.75" y="189.463" text-anchor="middle">std::cout &lt;&lt; &quot;The array is sorted</text>
+<text x="46.75" y="194.331" text-anchor="middle">in descending order\n&quot;;</text>
+<text x="46.75" y="212.897" text-anchor="middle">return;</text>
+<text x="44.95" y="181.397" text-anchor="end">{</text>
+<text x="50.367" y="168.097" text-anchor="end">1</text>
+<text x="95.867" y="168.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="73.117" y="237.529" text-anchor="middle">std::cout &lt;&lt; &quot;The array is not sorted: a[&quot; &lt;&lt;</text>
+<text x="73.117" y="242.397" text-anchor="middle">up &lt;&lt; &quot;] = &quot; &lt;&lt; a[up] &lt;&lt; &quot; &gt; a[&quot; &lt;&lt; up + 1</text>
+<text x="73.117" y="247.265" text-anchor="middle">&lt;&lt; &quot;] = &quot; &lt;&lt; a[up + 1] &lt;&lt; '\n';</text>
+<text x="71.317" y="255.397" text-anchor="end">}</text>
+<text x="73.117" y="265.897" text-anchor="middle">Конец</text>
+</g>
+</svg>

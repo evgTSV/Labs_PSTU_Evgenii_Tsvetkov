@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="63.5mm" height="145mm" viewBox="0 0 63.5 145">
+<title>clearDiagonals</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="20.5" y="3" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="31.75,18 31.75,21.45"/>
+<polygon points="31.75,24 30.8,21 32.7,21" fill="#000" stroke="none"/>
+<rect x="18" y="24" width="27.5" height="15"/>
+<polyline points="31.75,39 31.75,42.45"/>
+<polygon points="31.75,45 30.8,42 32.7,42" fill="#000" stroke="none"/>
+<polygon points="20,45 43.5,45 48,52.5 43.5,60 20,60 15.5,52.5"/>
+<rect x="8" y="66" width="47.5" height="25"/>
+<polyline points="31.75,60 31.75,63.45"/>
+<polygon points="31.75,66 30.8,63 32.7,63" fill="#000" stroke="none"/>
+<polyline points="31.75,91 31.75,97 3,97 3,52.5 12.95,52.5"/>
+<polygon points="15.5,52.5 12.5,53.45 12.5,51.55" fill="#000" stroke="none"/>
+<polyline points="48,52.5 60.5,52.5 60.5,100 31.75,100"/>
+<polyline points="31.75,100 31.75,103.45"/>
+<polygon points="31.75,106 30.8,103 32.7,103" fill="#000" stroke="none"/>
+<rect x="20.5" y="106" width="22.5" height="15"/>
+<polyline points="31.75,121 31.75,124.45"/>
+<polygon points="31.75,127 30.8,124 32.7,124" fill="#000" stroke="none"/>
+<rect x="20.5" y="127" width="22.5" height="15" rx="7.5" ry="7.5"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="31.75" y="11.897" text-anchor="middle">Начало</text>
+<text x="29.95" y="22.397" text-anchor="end">{</text>
+<text x="31.75" y="30.463" text-anchor="middle">long long</text>
+<text x="31.75" y="35.331" text-anchor="middle">removed = <tspan font-family='Consolas'>0</tspan>;</text>
+<text x="31.75" y="51.463" text-anchor="middle">for (int i = <tspan font-family='Consolas'>0</tspan>;</text>
+<text x="31.75" y="56.331" text-anchor="middle">i &lt; n; ++i)</text>
+<text x="31.75" y="72.595" text-anchor="middle">removed += a[i][i];</text>
+<text x="31.75" y="77.463" text-anchor="middle">a[i][i] = <tspan font-family='Consolas'>0</tspan>;</text>
+<text x="31.75" y="82.331" text-anchor="middle">removed += a[i][n - 1 - i];</text>
+<text x="31.75" y="87.2" text-anchor="middle">a[i][n - 1 - i] = <tspan font-family='Consolas'>0</tspan>;</text>
+<text x="29.95" y="64.397" text-anchor="end">{</text>
+<text x="29.95" y="95.397" text-anchor="end">}</text>
+<text x="33.25" y="64.897" text-anchor="start">1</text>
+<text x="49.5" y="51.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="31.75" y="112.463" text-anchor="middle">return</text>
+<text x="31.75" y="117.331" text-anchor="middle">removed;</text>
+<text x="29.95" y="125.397" text-anchor="end">}</text>
+<text x="31.75" y="135.897" text-anchor="middle">Конец</text>
+</g>
+</svg>

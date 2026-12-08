@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="119.983mm" height="187mm" viewBox="0 0 119.983 187">
+<title>main, лист 2 из 2</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<polygon points="70.617,17 111.867,34.5 70.617,52 29.367,34.5"/>
+<polygon points="7.05,58 45.5,58 41.45,73 3,73"/>
+<polyline points="24.25,73 24.25,76.45"/>
+<polygon points="24.25,79 23.3,76 25.2,76" fill="#000" stroke="none"/>
+<rect x="13" y="79" width="22.5" height="15"/>
+<polyline points="24.25,94 24.25,97.45"/>
+<polygon points="24.25,100 23.3,97 25.2,97" fill="#000" stroke="none"/>
+<rect x="13" y="100" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="29.367,34.5 24.25,34.5 24.25,55.45"/>
+<polygon points="24.25,58 23.3,55 25.2,55" fill="#000" stroke="none"/>
+<polyline points="111.867,34.5 116.983,34.5 116.983,121 70.617,121"/>
+<polyline points="70.617,121 70.617,124.45"/>
+<polygon points="70.617,127 69.667,124 71.567,124" fill="#000" stroke="none"/>
+<rect x="51.867" y="127" width="37.5" height="15"/>
+<line x1="54.567" y1="127" x2="54.567" y2="142"/>
+<line x1="86.667" y1="127" x2="86.667" y2="142"/>
+<polyline points="70.617,142 70.617,145.45"/>
+<polygon points="70.617,148 69.667,145 71.567,145" fill="#000" stroke="none"/>
+<rect x="59.367" y="148" width="22.5" height="15"/>
+<polyline points="70.617,163 70.617,166.45"/>
+<polygon points="70.617,169 69.667,166 71.567,166" fill="#000" stroke="none"/>
+<rect x="59.367" y="169" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<circle cx="70.617" cy="7" r="4"/>
+<polyline points="70.617,11 70.617,14.45"/>
+<polygon points="70.617,17 69.667,14 71.567,14" fill="#000" stroke="none"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="70.617" y="31.029" text-anchor="middle">if (!(std::cin &gt;&gt; smaller) ||</text>
+<text x="70.617" y="35.897" text-anchor="middle">smaller &lt; 1 || smaller &gt; n ||</text>
+<text x="70.617" y="40.765" text-anchor="middle">!resize(a, n, smaller, -1))</text>
+<text x="24.25" y="64.463" text-anchor="middle">std::cerr &lt;&lt; &quot;Cannot</text>
+<text x="24.25" y="69.331" text-anchor="middle">reduce the array.\n&quot;;</text>
+<text x="24.25" y="87.897" text-anchor="middle">delete[] a;</text>
+<text x="24.25" y="108.897" text-anchor="middle">return 1;</text>
+<text x="22.45" y="56.397" text-anchor="end">{</text>
+<text x="27.867" y="33.097" text-anchor="end">1</text>
+<text x="113.367" y="33.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="70.617" y="133.463" text-anchor="middle">print(&quot;Reduced&quot;,</text>
+<text x="70.617" y="138.331" text-anchor="middle">a, n);</text>
+<text x="70.617" y="156.897" text-anchor="middle">delete[] a;</text>
+<text x="68.817" y="167.397" text-anchor="end">}</text>
+<text x="70.617" y="177.897" text-anchor="middle">Конец</text>
+<text x="70.617" y="8.397" text-anchor="middle">А</text>
+</g>
+</svg>

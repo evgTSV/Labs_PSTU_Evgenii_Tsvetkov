@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="147mm" height="234mm" viewBox="0 0 147 234">
+<title>main, лист 2 из 2</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<polygon points="56.75,17 85.25,17 89.75,24.5 85.25,32 56.75,32 52.25,24.5"/>
+<rect x="59.75" y="38" width="22.5" height="15"/>
+<polyline points="71,53 71,56.45"/>
+<polygon points="71,59 70.05,56 71.95,56" fill="#000" stroke="none"/>
+<polygon points="71,59 102.25,69 71,79 39.75,69"/>
+<rect x="23.383" y="85" width="22.5" height="15"/>
+<polyline points="39.75,69 34.633,69 34.633,82.45"/>
+<polygon points="34.633,85 33.683,82 35.583,82" fill="#000" stroke="none"/>
+<polyline points="34.633,100 34.633,106 71,106"/>
+<polyline points="102.25,69 107.367,69 107.367,106 71,106"/>
+<polyline points="71,106 71,109.45"/>
+<polygon points="71,112 70.05,109 71.95,109" fill="#000" stroke="none"/>
+<rect x="59.75" y="112" width="22.5" height="15"/>
+<polyline points="71,32 71,35.45"/>
+<polygon points="71,38 70.05,35 71.95,35" fill="#000" stroke="none"/>
+<polyline points="71,127 71,133 18.383,133 18.383,24.5 49.7,24.5"/>
+<polygon points="52.25,24.5 49.25,25.45 49.25,23.55" fill="#000" stroke="none"/>
+<polyline points="89.75,24.5 112.367,24.5 112.367,136 71,136"/>
+<polyline points="71,136 71,139.45"/>
+<polygon points="71,142 70.05,139 71.95,139" fill="#000" stroke="none"/>
+<polygon points="51.3,142 94.75,142 90.7,157 47.25,157"/>
+<polyline points="71,157 71,160.45"/>
+<polygon points="71,163 70.05,160 71.95,160" fill="#000" stroke="none"/>
+<polygon points="71,163 94.75,170.5 71,178 47.25,170.5"/>
+<polygon points="7.05,184 65.5,184 61.45,199 3,199"/>
+<polygon points="75.55,184 144,184 139.95,204 71.5,204"/>
+<polyline points="47.25,170.5 34.25,170.5 34.25,181.45"/>
+<polygon points="34.25,184 33.3,181 35.2,181" fill="#000" stroke="none"/>
+<polyline points="34.25,199 34.25,210 71,210"/>
+<polyline points="94.75,170.5 107.75,170.5 107.75,181.45"/>
+<polygon points="107.75,184 106.8,181 108.7,181" fill="#000" stroke="none"/>
+<polyline points="107.75,204 107.75,210 71,210"/>
+<polyline points="71,210 71,213.45"/>
+<polygon points="71,216 70.05,213 71.95,213" fill="#000" stroke="none"/>
+<rect x="59.75" y="216" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<circle cx="71" cy="7" r="4"/>
+<polyline points="71,11 71,14.45"/>
+<polygon points="71,17 70.05,14 71.95,14" fill="#000" stroke="none"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="71" y="23.463" text-anchor="middle">while (std::cin</text>
+<text x="71" y="28.331" text-anchor="middle">&gt;&gt; x &amp;&amp; x != <tspan font-family='Consolas'>0</tspan>)</text>
+<text x="71" y="46.897" text-anchor="middle">++length;</text>
+<text x="71" y="67.963" text-anchor="middle">if (breakAt == <tspan font-family='Consolas'>0</tspan></text>
+<text x="71" y="72.831" text-anchor="middle">&amp;&amp; x &lt;= prev)</text>
+<text x="34.633" y="91.463" text-anchor="middle">breakAt =</text>
+<text x="34.633" y="96.331" text-anchor="middle">length;</text>
+<text x="38.25" y="67.597" text-anchor="end">1</text>
+<text x="103.75" y="67.597" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="71" y="120.897" text-anchor="middle">prev = x;</text>
+<text x="69.2" y="36.397" text-anchor="end">{</text>
+<text x="69.2" y="131.397" text-anchor="end">}</text>
+<text x="72.5" y="36.897" text-anchor="start">1</text>
+<text x="91.25" y="23.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="71" y="148.463" text-anchor="middle">std::cout &lt;&lt; &quot;Length: &quot;</text>
+<text x="71" y="153.331" text-anchor="middle">&lt;&lt; length &lt;&lt; '\n';</text>
+<text x="71" y="171.897" text-anchor="middle">if (breakAt == <tspan font-family='Consolas'>0</tspan>)</text>
+<text x="34.25" y="190.463" text-anchor="middle">std::cout &lt;&lt; &quot;The sequence is</text>
+<text x="34.25" y="195.331" text-anchor="middle">strictly increasing\n&quot;;</text>
+<text x="107.75" y="190.529" text-anchor="middle">std::cout &lt;&lt; &quot;The sequence is not</text>
+<text x="107.75" y="195.397" text-anchor="middle">increasing, member #&quot; &lt;&lt; breakAt &lt;&lt;</text>
+<text x="107.75" y="200.265" text-anchor="middle">&quot; is not greater than the previous\n&quot;;</text>
+<text x="45.75" y="169.097" text-anchor="end">1</text>
+<text x="96.25" y="169.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="69.2" y="214.397" text-anchor="end">}</text>
+<text x="71" y="224.897" text-anchor="middle">Конец</text>
+<text x="71" y="8.397" text-anchor="middle">А</text>
+</g>
+</svg>

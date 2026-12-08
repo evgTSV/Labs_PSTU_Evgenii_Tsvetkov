@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="51.5mm" height="135mm" viewBox="0 0 51.5 135">
+<title>print</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="16" y="3" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="27.25,18 27.25,21.45"/>
+<polygon points="27.25,24 26.3,21 28.2,21" fill="#000" stroke="none"/>
+<polygon points="10.05,24 48.5,24 44.45,39 6,39"/>
+<polyline points="27.25,39 27.25,42.45"/>
+<polygon points="27.25,45 26.3,42 28.2,42" fill="#000" stroke="none"/>
+<polygon points="15.5,45 39,45 43.5,52.5 39,60 15.5,60 11,52.5"/>
+<polygon points="17.55,66 41,66 36.95,81 13.5,81"/>
+<polyline points="27.25,60 27.25,63.45"/>
+<polygon points="27.25,66 26.3,63 28.2,63" fill="#000" stroke="none"/>
+<polyline points="27.25,81 27.25,87 3,87 3,52.5 8.45,52.5"/>
+<polygon points="11,52.5 8,53.45 8,51.55" fill="#000" stroke="none"/>
+<polyline points="43.5,52.5 48.5,52.5 48.5,90 27.25,90"/>
+<polyline points="27.25,90 27.25,93.45"/>
+<polygon points="27.25,96 26.3,93 28.2,93" fill="#000" stroke="none"/>
+<polygon points="20.05,96 38.5,96 34.45,111 16,111"/>
+<polyline points="27.25,111 27.25,114.45"/>
+<polygon points="27.25,117 26.3,114 28.2,114" fill="#000" stroke="none"/>
+<rect x="16" y="117" width="22.5" height="15" rx="7.5" ry="7.5"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="27.25" y="11.897" text-anchor="middle">Начало</text>
+<text x="25.45" y="22.397" text-anchor="end">{</text>
+<text x="27.25" y="30.463" text-anchor="middle">std::cout &lt;&lt; label</text>
+<text x="27.25" y="35.331" text-anchor="middle">&lt;&lt; &quot; (&quot; &lt;&lt; n &lt;&lt; &quot;):&quot;;</text>
+<text x="27.25" y="51.463" text-anchor="middle">for (int i = <tspan font-family='Consolas'>0</tspan>;</text>
+<text x="27.25" y="56.331" text-anchor="middle">i &lt; n; ++i)</text>
+<text x="27.25" y="72.463" text-anchor="middle">std::cout &lt;&lt;</text>
+<text x="27.25" y="77.331" text-anchor="middle">' ' &lt;&lt; a[i];</text>
+<text x="28.75" y="64.897" text-anchor="start">1</text>
+<text x="45" y="51.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="27.25" y="102.463" text-anchor="middle">std::cout</text>
+<text x="27.25" y="107.331" text-anchor="middle">&lt;&lt; '\n';</text>
+<text x="25.45" y="115.397" text-anchor="end">}</text>
+<text x="27.25" y="125.897" text-anchor="middle">Конец</text>
+</g>
+</svg>

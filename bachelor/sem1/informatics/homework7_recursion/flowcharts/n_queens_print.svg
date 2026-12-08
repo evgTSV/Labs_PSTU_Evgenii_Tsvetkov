@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="107.233mm" height="192mm" viewBox="0 0 107.233 192">
+<title>print</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="41.867" y="3" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="53.117,18 53.117,21.45"/>
+<polygon points="53.117,24 52.167,21 54.067,21" fill="#000" stroke="none"/>
+<rect x="34.367" y="24" width="37.5" height="15"/>
+<polyline points="53.117,39 53.117,42.45"/>
+<polygon points="53.117,45 52.167,42 54.067,42" fill="#000" stroke="none"/>
+<polygon points="41.367,45 64.867,45 69.367,52.5 64.867,60 41.367,60 36.867,52.5"/>
+<polygon points="41.367,66 64.867,66 69.367,73.5 64.867,81 41.367,81 36.867,73.5"/>
+<polygon points="53.117,87 76.867,94.5 53.117,102 29.367,94.5"/>
+<polygon points="17.05,108 35.5,108 31.45,123 13,123"/>
+<polygon points="74.783,108 93.233,108 89.183,123 70.733,123"/>
+<polyline points="29.367,94.5 24.25,94.5 24.25,105.45"/>
+<polygon points="24.25,108 23.3,105 25.2,105" fill="#000" stroke="none"/>
+<polyline points="24.25,123 24.25,129 53.117,129"/>
+<polyline points="76.867,94.5 81.983,94.5 81.983,105.45"/>
+<polygon points="81.983,108 81.033,105 82.933,105" fill="#000" stroke="none"/>
+<polyline points="81.983,123 81.983,129 53.117,129"/>
+<polyline points="53.117,81 53.117,84.45"/>
+<polygon points="53.117,87 52.167,84 54.067,84" fill="#000" stroke="none"/>
+<polyline points="53.117,129 53.117,135 8,135 8,73.5 34.317,73.5"/>
+<polygon points="36.867,73.5 33.867,74.45 33.867,72.55" fill="#000" stroke="none"/>
+<polyline points="69.367,73.5 98.233,73.5 98.233,138 53.117,138"/>
+<polyline points="53.117,138 53.117,141.45"/>
+<polygon points="53.117,144 52.167,141 54.067,141" fill="#000" stroke="none"/>
+<polygon points="45.917,144 64.367,144 60.317,159 41.867,159"/>
+<polyline points="53.117,60 53.117,63.45"/>
+<polygon points="53.117,66 52.167,63 54.067,63" fill="#000" stroke="none"/>
+<polyline points="53.117,159 53.117,165 3,165 3,52.5 34.317,52.5"/>
+<polygon points="36.867,52.5 33.867,53.45 33.867,51.55" fill="#000" stroke="none"/>
+<polyline points="69.367,52.5 104.233,52.5 104.233,168 53.117,168"/>
+<polyline points="53.117,168 53.117,171.45"/>
+<polygon points="53.117,174 52.167,171 54.067,171" fill="#000" stroke="none"/>
+<rect x="41.867" y="174" width="22.5" height="15" rx="7.5" ry="7.5"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="53.117" y="11.897" text-anchor="middle">Начало</text>
+<text x="51.317" y="22.397" text-anchor="end">{</text>
+<text x="53.117" y="30.463" text-anchor="middle">int n = static_cast&lt;</text>
+<text x="53.117" y="35.331" text-anchor="middle">int&gt;(queen.size());</text>
+<text x="53.117" y="51.463" text-anchor="middle">for (int r = <tspan font-family='Consolas'>0</tspan>;</text>
+<text x="53.117" y="56.331" text-anchor="middle">r &lt; n; ++r)</text>
+<text x="53.117" y="72.463" text-anchor="middle">for (int c = <tspan font-family='Consolas'>0</tspan>;</text>
+<text x="53.117" y="77.331" text-anchor="middle">c &lt; n; ++c)</text>
+<text x="53.117" y="95.897" text-anchor="middle">if (queen[r] == c)</text>
+<text x="24.25" y="114.463" text-anchor="middle">std::cout</text>
+<text x="24.25" y="119.331" text-anchor="middle">&lt;&lt; &quot;Q &quot;;</text>
+<text x="81.983" y="114.463" text-anchor="middle">std::cout</text>
+<text x="81.983" y="119.331" text-anchor="middle">&lt;&lt; &quot;. &quot;;</text>
+<text x="27.867" y="93.097" text-anchor="end">1</text>
+<text x="78.367" y="93.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="54.617" y="85.897" text-anchor="start">1</text>
+<text x="70.867" y="72.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="53.117" y="150.463" text-anchor="middle">std::cout</text>
+<text x="53.117" y="155.331" text-anchor="middle">&lt;&lt; '\n';</text>
+<text x="51.317" y="64.397" text-anchor="end">{</text>
+<text x="51.317" y="163.397" text-anchor="end">}</text>
+<text x="54.617" y="64.897" text-anchor="start">1</text>
+<text x="70.867" y="51.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="51.317" y="172.397" text-anchor="end">}</text>
+<text x="53.117" y="182.897" text-anchor="middle">Конец</text>
+</g>
+</svg>

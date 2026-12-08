@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="104.483mm" height="245mm" viewBox="0 0 104.483 245">
+<title>rhombus</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="36.683" y="3" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="47.933,18 47.933,21.45"/>
+<polygon points="47.933,24 46.983,21 48.883,21" fill="#000" stroke="none"/>
+<rect x="24.183" y="24" width="47.5" height="20"/>
+<polyline points="47.933,44 47.933,47.45"/>
+<polygon points="47.933,50 46.983,47 48.883,47" fill="#000" stroke="none"/>
+<polygon points="36.183,50 59.683,50 64.183,57.5 59.683,65 36.183,65 31.683,57.5"/>
+<polygon points="36.183,71 59.683,71 64.183,78.5 59.683,86 36.183,86 31.683,78.5"/>
+<rect x="29.183" y="92" width="37.5" height="15"/>
+<polyline points="47.933,107 47.933,110.45"/>
+<polygon points="47.933,113 46.983,110 48.883,110" fill="#000" stroke="none"/>
+<polygon points="47.933,113 64.183,120.5 47.933,128 31.683,120.5"/>
+<rect x="13" y="134" width="22.5" height="15"/>
+<polygon points="71.617,134 85.367,141.5 71.617,149 57.867,141.5"/>
+<rect x="41.5" y="155" width="22.5" height="15"/>
+<polyline points="57.867,141.5 52.75,141.5 52.75,152.45"/>
+<polygon points="52.75,155 51.8,152 53.7,152" fill="#000" stroke="none"/>
+<polyline points="52.75,170 52.75,176 71.617,176"/>
+<polyline points="85.367,141.5 90.483,141.5 90.483,176 71.617,176"/>
+<polyline points="31.683,120.5 24.25,120.5 24.25,131.45"/>
+<polygon points="24.25,134 23.3,131 25.2,131" fill="#000" stroke="none"/>
+<polyline points="24.25,149 24.25,182 47.933,182"/>
+<polyline points="64.183,120.5 71.617,120.5 71.617,131.45"/>
+<polygon points="71.617,134 70.667,131 72.567,131" fill="#000" stroke="none"/>
+<polyline points="71.617,176 71.617,182 47.933,182"/>
+<polyline points="47.933,86 47.933,89.45"/>
+<polygon points="47.933,92 46.983,89 48.883,89" fill="#000" stroke="none"/>
+<polyline points="47.933,182 47.933,188 8,188 8,78.5 29.133,78.5"/>
+<polygon points="31.683,78.5 28.683,79.45 28.683,77.55" fill="#000" stroke="none"/>
+<polyline points="64.183,78.5 95.483,78.5 95.483,191 47.933,191"/>
+<polyline points="47.933,65 47.933,68.45"/>
+<polygon points="47.933,71 46.983,68 48.883,68" fill="#000" stroke="none"/>
+<polyline points="47.933,191 47.933,197 3,197 3,57.5 29.133,57.5"/>
+<polygon points="31.683,57.5 28.683,58.45 28.683,56.55" fill="#000" stroke="none"/>
+<polyline points="64.183,57.5 101.483,57.5 101.483,200 47.933,200"/>
+<polyline points="47.933,200 47.933,203.45"/>
+<polygon points="47.933,206 46.983,203 48.883,203" fill="#000" stroke="none"/>
+<rect x="36.683" y="206" width="22.5" height="15"/>
+<polyline points="47.933,221 47.933,224.45"/>
+<polygon points="47.933,227 46.983,224 48.883,224" fill="#000" stroke="none"/>
+<rect x="36.683" y="227" width="22.5" height="15" rx="7.5" ry="7.5"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="47.933" y="11.897" text-anchor="middle">Начало</text>
+<text x="46.133" y="22.397" text-anchor="end">{</text>
+<text x="47.933" y="30.529" text-anchor="middle">int c = n / 2;</text>
+<text x="47.933" y="35.397" text-anchor="middle">std::vector&lt;std::string&gt;</text>
+<text x="47.933" y="40.265" text-anchor="middle">pic(n, std::string(n, ' '));</text>
+<text x="47.933" y="56.463" text-anchor="middle">for (int i = <tspan font-family='Consolas'>0</tspan>;</text>
+<text x="47.933" y="61.331" text-anchor="middle">i &lt; n; ++i)</text>
+<text x="47.933" y="77.463" text-anchor="middle">for (int j = <tspan font-family='Consolas'>0</tspan>;</text>
+<text x="47.933" y="82.331" text-anchor="middle">j &lt; n; ++j)</text>
+<text x="47.933" y="98.463" text-anchor="middle">int d = std::abs(i - c)</text>
+<text x="47.933" y="103.331" text-anchor="middle">+ std::abs(j - c);</text>
+<text x="47.933" y="121.897" text-anchor="middle">if (d == c)</text>
+<text x="24.25" y="140.463" text-anchor="middle">pic[i][j] =</text>
+<text x="24.25" y="145.331" text-anchor="middle">border;</text>
+<text x="71.617" y="142.897" text-anchor="middle">if (d &lt; c)</text>
+<text x="52.75" y="161.463" text-anchor="middle">pic[i][j] =</text>
+<text x="52.75" y="166.331" text-anchor="middle">inside;</text>
+<text x="56.367" y="140.097" text-anchor="end">1</text>
+<text x="86.867" y="140.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="30.183" y="119.097" text-anchor="end">1</text>
+<text x="65.683" y="119.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="46.133" y="90.397" text-anchor="end">{</text>
+<text x="46.133" y="186.397" text-anchor="end">}</text>
+<text x="49.433" y="90.897" text-anchor="start">1</text>
+<text x="65.683" y="77.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="49.433" y="69.897" text-anchor="start">1</text>
+<text x="65.683" y="56.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="47.933" y="214.897" text-anchor="middle">return pic;</text>
+<text x="46.133" y="225.397" text-anchor="end">}</text>
+<text x="47.933" y="235.897" text-anchor="middle">Конец</text>
+</g>
+</svg>

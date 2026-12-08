@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="114.983mm" height="267mm" viewBox="0 0 114.983 267">
+<title>main, лист 1 из 2</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="59.367" y="3" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="70.617,18 70.617,21.45"/>
+<polygon points="70.617,24 69.667,21 71.567,21" fill="#000" stroke="none"/>
+<rect x="59.367" y="24" width="22.5" height="15"/>
+<polyline points="70.617,39 70.617,42.45"/>
+<polygon points="70.617,45 69.667,42 71.567,42" fill="#000" stroke="none"/>
+<polygon points="50.917,45 94.367,45 90.317,60 46.867,60"/>
+<polyline points="70.617,60 70.617,63.45"/>
+<polygon points="70.617,66 69.667,63 71.567,63" fill="#000" stroke="none"/>
+<polygon points="70.617,66 106.867,73.5 70.617,81 34.367,73.5"/>
+<polygon points="9.55,87 53,87 48.95,102 5.5,102"/>
+<polyline points="29.25,102 29.25,105.45"/>
+<polygon points="29.25,108 28.3,105 30.2,105" fill="#000" stroke="none"/>
+<rect x="18" y="108" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="34.367,73.5 29.25,73.5 29.25,84.45"/>
+<polygon points="29.25,87 28.3,84 30.2,84" fill="#000" stroke="none"/>
+<polyline points="106.867,73.5 111.983,73.5 111.983,129 70.617,129"/>
+<polyline points="70.617,129 70.617,132.45"/>
+<polygon points="70.617,135 69.667,132 71.567,132" fill="#000" stroke="none"/>
+<polygon points="38.417,135 106.867,135 102.817,150 34.367,150"/>
+<polyline points="70.617,150 70.617,153.45"/>
+<polygon points="70.617,156 69.667,153 71.567,153" fill="#000" stroke="none"/>
+<polygon points="70.617,156 106.867,168.5 70.617,181 34.367,168.5"/>
+<polygon points="7.05,187 55.5,187 51.45,202 3,202"/>
+<polyline points="29.25,202 29.25,205.45"/>
+<polygon points="29.25,208 28.3,205 30.2,205" fill="#000" stroke="none"/>
+<rect x="18" y="208" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="34.367,168.5 29.25,168.5 29.25,184.45"/>
+<polygon points="29.25,187 28.3,184 30.2,184" fill="#000" stroke="none"/>
+<polyline points="106.867,168.5 111.983,168.5 111.983,229 70.617,229"/>
+<polyline points="70.617,229 70.617,232.45"/>
+<polygon points="70.617,235 69.667,232 71.567,232" fill="#000" stroke="none"/>
+<rect x="49.367" y="235" width="42.5" height="15"/>
+<polyline points="70.617,250 70.617,253.45"/>
+<polygon points="70.617,256 69.667,253 71.567,253" fill="#000" stroke="none"/>
+<circle cx="70.617" cy="260" r="4"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="70.617" y="11.897" text-anchor="middle">Начало</text>
+<text x="68.817" y="22.397" text-anchor="end">{</text>
+<text x="70.617" y="30.463" text-anchor="middle">int n,</text>
+<text x="70.617" y="35.331" text-anchor="middle">region;</text>
+<text x="70.617" y="51.463" text-anchor="middle">std::cout &lt;&lt; &quot;Matrix</text>
+<text x="70.617" y="56.331" text-anchor="middle">size n: &quot; &lt;&lt; std::endl;</text>
+<text x="70.617" y="74.897" text-anchor="middle">if (!(std::cin &gt;&gt; n) || n &lt; 1)</text>
+<text x="29.25" y="93.463" text-anchor="middle">std::cerr &lt;&lt; &quot;Expected</text>
+<text x="29.25" y="98.331" text-anchor="middle">a positive size.\n&quot;;</text>
+<text x="29.25" y="116.897" text-anchor="middle">return 1;</text>
+<text x="27.45" y="85.397" text-anchor="end">{</text>
+<text x="32.867" y="72.097" text-anchor="end">1</text>
+<text x="108.367" y="72.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="70.617" y="141.463" text-anchor="middle">std::cout &lt;&lt; &quot;Region (1 top, 2 right, 3</text>
+<text x="70.617" y="146.331" text-anchor="middle">bottom, 4 left): &quot; &lt;&lt; std::endl;</text>
+<text x="70.617" y="167.463" text-anchor="middle">if (!(std::cin &gt;&gt; region) ||</text>
+<text x="70.617" y="172.331" text-anchor="middle">region &lt; 1 || region &gt; 4)</text>
+<text x="29.25" y="193.463" text-anchor="middle">std::cerr &lt;&lt; &quot;Expected a</text>
+<text x="29.25" y="198.331" text-anchor="middle">number from 1 to 4.\n&quot;;</text>
+<text x="29.25" y="216.897" text-anchor="middle">return 1;</text>
+<text x="27.45" y="185.397" text-anchor="end">{</text>
+<text x="32.867" y="167.097" text-anchor="end">1</text>
+<text x="108.367" y="167.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="70.617" y="241.463" text-anchor="middle">Matrix m(n,</text>
+<text x="70.617" y="246.331" text-anchor="middle">std::vector&lt;int&gt;(n, 1));</text>
+<text x="70.617" y="261.397" text-anchor="middle">А</text>
+</g>
+</svg>

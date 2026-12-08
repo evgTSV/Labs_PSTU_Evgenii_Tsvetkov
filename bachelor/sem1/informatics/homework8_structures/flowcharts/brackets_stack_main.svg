@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="147mm" height="168mm" viewBox="0 0 147 168">
+<title>main</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="54.75" y="3" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="66,18 66,21.45"/>
+<polygon points="66,24 65.05,21 66.95,21" fill="#000" stroke="none"/>
+<rect x="54.75" y="24" width="22.5" height="15"/>
+<polyline points="66,39 66,42.45"/>
+<polygon points="66,45 65.05,42 66.95,42" fill="#000" stroke="none"/>
+<polygon points="43.8,45 92.25,45 88.2,65 39.75,65"/>
+<polyline points="66,65 66,68.45"/>
+<polygon points="66,71 65.05,68 66.95,68" fill="#000" stroke="none"/>
+<rect x="49.75" y="71" width="32.5" height="15"/>
+<line x1="52.45" y1="71" x2="52.45" y2="86"/>
+<line x1="79.55" y1="71" x2="79.55" y2="86"/>
+<polyline points="66,86 66,89.45"/>
+<polygon points="66,92 65.05,89 66.95,89" fill="#000" stroke="none"/>
+<polygon points="66,92 84.75,99.5 66,107 47.25,99.5"/>
+<polygon points="7.05,113 55.5,113 51.45,128 3,128"/>
+<polygon points="65.55,113 144,113 139.95,138 61.5,138"/>
+<polyline points="47.25,99.5 29.25,99.5 29.25,110.45"/>
+<polygon points="29.25,113 28.3,110 30.2,110" fill="#000" stroke="none"/>
+<polyline points="29.25,128 29.25,144 66,144"/>
+<polyline points="84.75,99.5 102.75,99.5 102.75,110.45"/>
+<polygon points="102.75,113 101.8,110 103.7,110" fill="#000" stroke="none"/>
+<polyline points="102.75,138 102.75,144 66,144"/>
+<polyline points="66,144 66,147.45"/>
+<polygon points="66,150 65.05,147 66.95,147" fill="#000" stroke="none"/>
+<rect x="54.75" y="150" width="22.5" height="15" rx="7.5" ry="7.5"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="66" y="11.897" text-anchor="middle">Начало</text>
+<text x="64.2" y="22.397" text-anchor="end">{</text>
+<text x="66" y="30.463" text-anchor="middle">std::string</text>
+<text x="66" y="35.331" text-anchor="middle">line;</text>
+<text x="66" y="51.529" text-anchor="middle">std::cout &lt;&lt; &quot;Enter a line:</text>
+<text x="66" y="56.397" text-anchor="middle">&quot; &lt;&lt; std::endl;</text>
+<text x="66" y="61.265" text-anchor="middle">std::getline(std::cin, line);</text>
+<text x="66" y="77.463" text-anchor="middle">int error =</text>
+<text x="66" y="82.331" text-anchor="middle">check(line);</text>
+<text x="66" y="100.897" text-anchor="middle">if (error == <tspan font-family='Consolas'>0</tspan>)</text>
+<text x="29.25" y="119.463" text-anchor="middle">std::cout &lt;&lt; &quot;The brackets</text>
+<text x="29.25" y="124.331" text-anchor="middle">are balanced\n&quot;;</text>
+<text x="102.75" y="119.595" text-anchor="middle">std::cout &lt;&lt; &quot;Error at position &quot; &lt;&lt; error &lt;&lt;</text>
+<text x="102.75" y="124.463" text-anchor="middle">&quot;: '&quot; &lt;&lt; line[error - 1] &lt;&lt; &quot;'\n&quot;;</text>
+<text x="102.75" y="129.331" text-anchor="middle">std::cout &lt;&lt; line &lt;&lt; '\n' &lt;&lt; std::string(error</text>
+<text x="102.75" y="134.2" text-anchor="middle">- 1, ' ') &lt;&lt; &quot;^\n&quot;;</text>
+<text x="100.95" y="111.397" text-anchor="end">{</text>
+<text x="100.95" y="142.397" text-anchor="end">}</text>
+<text x="45.75" y="98.097" text-anchor="end">1</text>
+<text x="86.25" y="98.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="64.2" y="148.397" text-anchor="end">}</text>
+<text x="66" y="158.897" text-anchor="middle">Конец</text>
+</g>
+</svg>

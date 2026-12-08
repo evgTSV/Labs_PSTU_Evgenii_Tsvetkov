@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="119.983mm" height="191mm" viewBox="0 0 119.983 191">
+<title>main, лист 2 из 3</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="49.367" y="17" width="42.5" height="15"/>
+<polyline points="70.617,32 70.617,35.45"/>
+<polygon points="70.617,38 69.667,35 71.567,35" fill="#000" stroke="none"/>
+<polygon points="43.417,38 101.867,38 97.817,53 39.367,53"/>
+<polyline points="70.617,53 70.617,56.45"/>
+<polygon points="70.617,59 69.667,56 71.567,56" fill="#000" stroke="none"/>
+<polygon points="70.617,59 111.867,71.5 70.617,84 29.367,71.5"/>
+<polygon points="7.05,90 45.5,90 41.45,105 3,105"/>
+<polyline points="24.25,105 24.25,108.45"/>
+<polygon points="24.25,111 23.3,108 25.2,108" fill="#000" stroke="none"/>
+<rect x="13" y="111" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="29.367,71.5 24.25,71.5 24.25,87.45"/>
+<polygon points="24.25,90 23.3,87 25.2,87" fill="#000" stroke="none"/>
+<polyline points="111.867,71.5 116.983,71.5 116.983,132 70.617,132"/>
+<polyline points="70.617,132 70.617,135.45"/>
+<polygon points="70.617,138 69.667,135 71.567,135" fill="#000" stroke="none"/>
+<rect x="59.367" y="138" width="22.5" height="15"/>
+<polyline points="70.617,153 70.617,156.45"/>
+<polygon points="70.617,159 69.667,156 71.567,156" fill="#000" stroke="none"/>
+<polygon points="50.917,159 94.367,159 90.317,174 46.867,174"/>
+<polyline points="70.617,174 70.617,177.45"/>
+<polygon points="70.617,180 69.667,177 71.567,177" fill="#000" stroke="none"/>
+<circle cx="70.617" cy="184" r="4"/>
+<circle cx="70.617" cy="7" r="4"/>
+<polyline points="70.617,11 70.617,14.45"/>
+<polygon points="70.617,17 69.667,14 71.567,14" fill="#000" stroke="none"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="70.617" y="23.463" text-anchor="middle">int budget, lowFloor,</text>
+<text x="70.617" y="28.331" text-anchor="middle">highFloor;</text>
+<text x="70.617" y="44.463" text-anchor="middle">std::cout &lt;&lt; &quot;Budget, lowest</text>
+<text x="70.617" y="49.331" text-anchor="middle">and highest floor: &quot; &lt;&lt; std::endl;</text>
+<text x="70.617" y="70.463" text-anchor="middle">if (!(std::cin &gt;&gt; budget &gt;&gt;</text>
+<text x="70.617" y="75.331" text-anchor="middle">lowFloor &gt;&gt; highFloor))</text>
+<text x="24.25" y="96.463" text-anchor="middle">std::cerr &lt;&lt; &quot;Wrong</text>
+<text x="24.25" y="101.331" text-anchor="middle">search data.\n&quot;;</text>
+<text x="24.25" y="119.897" text-anchor="middle">return 1;</text>
+<text x="22.45" y="88.397" text-anchor="end">{</text>
+<text x="27.867" y="70.097" text-anchor="end">1</text>
+<text x="113.367" y="70.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="70.617" y="144.463" text-anchor="middle">int best =</text>
+<text x="70.617" y="149.331" text-anchor="middle">-1;</text>
+<text x="70.617" y="165.463" text-anchor="middle">std::cout &lt;&lt; &quot;Suitable</text>
+<text x="70.617" y="170.331" text-anchor="middle">apartments:\n&quot;;</text>
+<text x="70.617" y="185.397" text-anchor="middle">Б</text>
+<text x="70.617" y="8.397" text-anchor="middle">А</text>
+</g>
+</svg>

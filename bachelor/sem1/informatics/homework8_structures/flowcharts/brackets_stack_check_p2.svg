@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="107.983mm" height="181mm" viewBox="0 0 107.983 181">
+<title>check, лист 2 из 2</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<polygon points="68.617,17 99.867,27 68.617,37 37.367,27"/>
+<polygon points="15.5,43 49,43 53.5,50.5 49,58 15.5,58 11,50.5"/>
+<rect x="21" y="64" width="22.5" height="15"/>
+<line x1="23.7" y1="64" x2="23.7" y2="79"/>
+<line x1="40.8" y1="64" x2="40.8" y2="79"/>
+<polyline points="32.25,58 32.25,61.45"/>
+<polygon points="32.25,64 31.3,61 33.2,61" fill="#000" stroke="none"/>
+<polyline points="32.25,79 32.25,85 3,85 3,50.5 8.45,50.5"/>
+<polygon points="11,50.5 8,51.45 8,49.55" fill="#000" stroke="none"/>
+<polyline points="53.5,50.5 58.5,50.5 58.5,88 32.25,88"/>
+<polyline points="32.25,88 32.25,91.45"/>
+<polygon points="32.25,94 31.3,91 33.2,91" fill="#000" stroke="none"/>
+<rect x="18.5" y="94" width="27.5" height="15"/>
+<polyline points="37.367,27 32.25,27 32.25,40.45"/>
+<polygon points="32.25,43 31.3,40 33.2,40" fill="#000" stroke="none"/>
+<polyline points="32.25,109 32.25,115 68.617,115"/>
+<polyline points="99.867,27 104.983,27 104.983,115 68.617,115"/>
+<polyline points="68.617,115 68.617,118.45"/>
+<polygon points="68.617,121 67.667,118 69.567,118" fill="#000" stroke="none"/>
+<rect x="57.367" y="121" width="22.5" height="15"/>
+<line x1="60.067" y1="121" x2="60.067" y2="136"/>
+<line x1="77.167" y1="121" x2="77.167" y2="136"/>
+<polyline points="68.617,136 68.617,139.45"/>
+<polygon points="68.617,142 67.667,139 69.567,139" fill="#000" stroke="none"/>
+<rect x="57.367" y="142" width="22.5" height="15"/>
+<polyline points="68.617,157 68.617,160.45"/>
+<polygon points="68.617,163 67.667,160 69.567,160" fill="#000" stroke="none"/>
+<rect x="57.367" y="163" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<circle cx="68.617" cy="7" r="4"/>
+<polyline points="68.617,11 68.617,14.45"/>
+<polygon points="68.617,17 67.667,14 69.567,14" fill="#000" stroke="none"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="68.617" y="25.963" text-anchor="middle">if (error == <tspan font-family='Consolas'>0</tspan> &amp;&amp;</text>
+<text x="68.617" y="30.831" text-anchor="middle">s.top != nullptr)</text>
+<text x="32.25" y="49.463" text-anchor="middle">while (s.top-&gt;next</text>
+<text x="32.25" y="54.331" text-anchor="middle">!= nullptr)</text>
+<text x="32.25" y="72.897" text-anchor="middle">pop(s);</text>
+<text x="33.75" y="62.897" text-anchor="start">1</text>
+<text x="55" y="49.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="32.25" y="100.463" text-anchor="middle">error = s.top-</text>
+<text x="32.25" y="105.331" text-anchor="middle">&gt;position;</text>
+<text x="30.45" y="41.397" text-anchor="end">{</text>
+<text x="30.45" y="113.397" text-anchor="end">}</text>
+<text x="35.867" y="25.597" text-anchor="end">1</text>
+<text x="101.367" y="25.597" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="68.617" y="129.897" text-anchor="middle">clear(s);</text>
+<text x="68.617" y="148.463" text-anchor="middle">return</text>
+<text x="68.617" y="153.331" text-anchor="middle">error;</text>
+<text x="66.817" y="161.397" text-anchor="end">}</text>
+<text x="68.617" y="171.897" text-anchor="middle">Конец</text>
+<text x="68.617" y="8.397" text-anchor="middle">А</text>
+</g>
+</svg>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="89.983mm" height="104mm" viewBox="0 0 89.983 104">
+<title>main, лист 2 из 2</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<polygon points="55.617,17 81.867,24.5 55.617,32 29.367,24.5"/>
+<polygon points="7.05,38 45.5,38 41.45,53 3,53"/>
+<polyline points="24.25,53 24.25,56.45"/>
+<polygon points="24.25,59 23.3,56 25.2,56" fill="#000" stroke="none"/>
+<rect x="13" y="59" width="22.5" height="15"/>
+<line x1="15.7" y1="59" x2="15.7" y2="74"/>
+<line x1="32.8" y1="59" x2="32.8" y2="74"/>
+<polyline points="29.367,24.5 24.25,24.5 24.25,35.45"/>
+<polygon points="24.25,38 23.3,35 25.2,35" fill="#000" stroke="none"/>
+<polyline points="24.25,74 24.25,80 55.617,80"/>
+<polyline points="81.867,24.5 86.983,24.5 86.983,80 55.617,80"/>
+<polyline points="55.617,80 55.617,83.45"/>
+<polygon points="55.617,86 54.667,83 56.567,83" fill="#000" stroke="none"/>
+<rect x="44.367" y="86" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<circle cx="55.617" cy="7" r="4"/>
+<polyline points="55.617,11 55.617,14.45"/>
+<polygon points="55.617,17 54.667,14 56.567,14" fill="#000" stroke="none"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="55.617" y="25.897" text-anchor="middle">if (b.solutions &gt; <tspan font-family='Consolas'>0</tspan>)</text>
+<text x="24.25" y="44.463" text-anchor="middle">std::cout &lt;&lt; &quot;First</text>
+<text x="24.25" y="49.331" text-anchor="middle">solution:\n&quot;;</text>
+<text x="24.25" y="65.463" text-anchor="middle">print(</text>
+<text x="24.25" y="70.331" text-anchor="middle">b.first);</text>
+<text x="22.45" y="36.397" text-anchor="end">{</text>
+<text x="22.45" y="78.397" text-anchor="end">}</text>
+<text x="27.867" y="23.097" text-anchor="end">1</text>
+<text x="83.367" y="23.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="53.817" y="84.397" text-anchor="end">}</text>
+<text x="55.617" y="94.897" text-anchor="middle">Конец</text>
+<text x="55.617" y="8.397" text-anchor="middle">А</text>
+</g>
+</svg>

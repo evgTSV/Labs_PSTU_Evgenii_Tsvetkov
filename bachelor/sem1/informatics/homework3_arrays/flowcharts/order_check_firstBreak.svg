@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="81.5mm" height="162mm" viewBox="0 0 81.5 162">
+<title>firstBreak</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="31" y="3" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="42.25,18 42.25,21.45"/>
+<polygon points="42.25,24 41.3,21 43.2,21" fill="#000" stroke="none"/>
+<polygon points="15.5,24 69,24 73.5,31.5 69,39 15.5,39 11,31.5"/>
+<rect x="11" y="45" width="62.5" height="15"/>
+<polyline points="42.25,60 42.25,63.45"/>
+<polygon points="42.25,66 41.3,63 43.2,63" fill="#000" stroke="none"/>
+<polygon points="42.25,66 58.5,73.5 42.25,81 26,73.5"/>
+<rect x="9.633" y="87" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="26,73.5 20.883,73.5 20.883,84.45"/>
+<polygon points="20.883,87 19.933,84 21.833,84" fill="#000" stroke="none"/>
+<polyline points="58.5,73.5 63.617,73.5 63.617,108 42.25,108"/>
+<polyline points="42.25,39 42.25,42.45"/>
+<polygon points="42.25,45 41.3,42 43.2,42" fill="#000" stroke="none"/>
+<polyline points="42.25,108 42.25,114 3,114 3,31.5 8.45,31.5"/>
+<polygon points="11,31.5 8,32.45 8,30.55" fill="#000" stroke="none"/>
+<polyline points="73.5,31.5 78.5,31.5 78.5,117 42.25,117"/>
+<polyline points="42.25,117 42.25,120.45"/>
+<polygon points="42.25,123 41.3,120 43.2,120" fill="#000" stroke="none"/>
+<rect x="31" y="123" width="22.5" height="15"/>
+<polyline points="42.25,138 42.25,141.45"/>
+<polygon points="42.25,144 41.3,141 43.2,141" fill="#000" stroke="none"/>
+<rect x="31" y="144" width="22.5" height="15" rx="7.5" ry="7.5"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="42.25" y="11.897" text-anchor="middle">Начало</text>
+<text x="40.45" y="22.397" text-anchor="end">{</text>
+<text x="42.25" y="30.463" text-anchor="middle">for (int i = <tspan font-family='Consolas'>0</tspan>; i + 1 &lt;</text>
+<text x="42.25" y="35.331" text-anchor="middle">static_cast&lt;int&gt;(a.size()); ++i)</text>
+<text x="42.25" y="51.463" text-anchor="middle">bool broken = ascending ? a[i] &gt;</text>
+<text x="42.25" y="56.331" text-anchor="middle">a[i + 1] : a[i] &lt; a[i + 1];</text>
+<text x="42.25" y="74.897" text-anchor="middle">if (broken)</text>
+<text x="20.883" y="95.897" text-anchor="middle">return i;</text>
+<text x="24.5" y="72.097" text-anchor="end">1</text>
+<text x="60" y="72.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="40.45" y="43.397" text-anchor="end">{</text>
+<text x="40.45" y="112.397" text-anchor="end">}</text>
+<text x="43.75" y="43.897" text-anchor="start">1</text>
+<text x="75" y="30.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="42.25" y="131.897" text-anchor="middle">return -1;</text>
+<text x="40.45" y="142.397" text-anchor="end">}</text>
+<text x="42.25" y="152.897" text-anchor="middle">Конец</text>
+</g>
+</svg>

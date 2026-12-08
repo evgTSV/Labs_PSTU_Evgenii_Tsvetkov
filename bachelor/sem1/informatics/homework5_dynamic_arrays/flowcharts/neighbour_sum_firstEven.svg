@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="84.983mm" height="141mm" viewBox="0 0 84.983 141">
+<title>firstEven</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="36.867" y="3" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="48.117,18 48.117,21.45"/>
+<polygon points="48.117,24 47.167,21 49.067,21" fill="#000" stroke="none"/>
+<polygon points="36.367,24 59.867,24 64.367,31.5 59.867,39 36.367,39 31.867,31.5"/>
+<polygon points="48.117,45 71.867,52.5 48.117,60 24.367,52.5"/>
+<rect x="8" y="66" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="24.367,52.5 19.25,52.5 19.25,63.45"/>
+<polygon points="19.25,66 18.3,63 20.2,63" fill="#000" stroke="none"/>
+<polyline points="71.867,52.5 76.983,52.5 76.983,87 48.117,87"/>
+<polyline points="48.117,39 48.117,42.45"/>
+<polygon points="48.117,45 47.167,42 49.067,42" fill="#000" stroke="none"/>
+<polyline points="48.117,87 48.117,93 3,93 3,31.5 29.317,31.5"/>
+<polygon points="31.867,31.5 28.867,32.45 28.867,30.55" fill="#000" stroke="none"/>
+<polyline points="64.367,31.5 81.983,31.5 81.983,96 48.117,96"/>
+<polyline points="48.117,96 48.117,99.45"/>
+<polygon points="48.117,102 47.167,99 49.067,99" fill="#000" stroke="none"/>
+<rect x="36.867" y="102" width="22.5" height="15"/>
+<polyline points="48.117,117 48.117,120.45"/>
+<polygon points="48.117,123 47.167,120 49.067,120" fill="#000" stroke="none"/>
+<rect x="36.867" y="123" width="22.5" height="15" rx="7.5" ry="7.5"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="48.117" y="11.897" text-anchor="middle">Начало</text>
+<text x="46.317" y="22.397" text-anchor="end">{</text>
+<text x="48.117" y="30.463" text-anchor="middle">for (int i = <tspan font-family='Consolas'>0</tspan>;</text>
+<text x="48.117" y="35.331" text-anchor="middle">i &lt; n; ++i)</text>
+<text x="48.117" y="53.897" text-anchor="middle">if (a[i] % 2 == <tspan font-family='Consolas'>0</tspan>)</text>
+<text x="19.25" y="74.897" text-anchor="middle">return i;</text>
+<text x="22.867" y="51.097" text-anchor="end">1</text>
+<text x="73.367" y="51.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="49.617" y="43.897" text-anchor="start">1</text>
+<text x="65.867" y="30.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="48.117" y="110.897" text-anchor="middle">return -1;</text>
+<text x="46.317" y="121.397" text-anchor="end">}</text>
+<text x="48.117" y="131.897" text-anchor="middle">Конец</text>
+</g>
+</svg>

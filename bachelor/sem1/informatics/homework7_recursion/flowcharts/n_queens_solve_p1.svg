@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="101.35mm" height="152mm" viewBox="0 0 101.35 152">
+<title>solve, лист 1 из 2</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="60.733" y="3" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="71.983,18 71.983,21.45"/>
+<polygon points="71.983,24 71.033,21 72.933,21" fill="#000" stroke="none"/>
+<polygon points="71.983,24 93.233,31.5 71.983,39 50.733,31.5"/>
+<polygon points="45.617,45 71.867,52.5 45.617,60 19.367,52.5"/>
+<rect x="3" y="66" width="22.5" height="15"/>
+<polyline points="19.367,52.5 14.25,52.5 14.25,63.45"/>
+<polygon points="14.25,66 13.3,63 15.2,63" fill="#000" stroke="none"/>
+<polyline points="14.25,81 14.25,87 45.617,87"/>
+<polyline points="71.867,52.5 76.983,52.5 76.983,87 45.617,87"/>
+<polyline points="45.617,87 45.617,90.45"/>
+<polygon points="45.617,93 44.667,90 46.567,90" fill="#000" stroke="none"/>
+<rect x="31.867" y="93" width="27.5" height="15"/>
+<polyline points="45.617,108 45.617,111.45"/>
+<polygon points="45.617,114 44.667,111 46.567,111" fill="#000" stroke="none"/>
+<rect x="34.367" y="114" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="50.733,31.5 45.617,31.5 45.617,42.45"/>
+<polygon points="45.617,45 44.667,42 46.567,42" fill="#000" stroke="none"/>
+<polyline points="93.233,31.5 98.35,31.5 98.35,135 71.983,135"/>
+<polyline points="71.983,135 71.983,138.45"/>
+<polygon points="71.983,141 71.033,138 72.933,138" fill="#000" stroke="none"/>
+<circle cx="71.983" cy="145" r="4"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="71.983" y="11.897" text-anchor="middle">Начало</text>
+<text x="70.183" y="22.397" text-anchor="end">{</text>
+<text x="71.983" y="32.897" text-anchor="middle">if (row == b.n)</text>
+<text x="45.617" y="53.897" text-anchor="middle">if (b.solutions == <tspan font-family='Consolas'>0</tspan>)</text>
+<text x="14.25" y="72.463" text-anchor="middle">b.first =</text>
+<text x="14.25" y="77.331" text-anchor="middle">b.queen;</text>
+<text x="17.867" y="51.097" text-anchor="end">1</text>
+<text x="73.367" y="51.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="45.617" y="101.897" text-anchor="middle">++b.solutions;</text>
+<text x="45.617" y="122.897" text-anchor="middle">return;</text>
+<text x="43.817" y="43.397" text-anchor="end">{</text>
+<text x="49.233" y="30.097" text-anchor="end">1</text>
+<text x="94.733" y="30.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="71.983" y="146.397" text-anchor="middle">А</text>
+</g>
+</svg>

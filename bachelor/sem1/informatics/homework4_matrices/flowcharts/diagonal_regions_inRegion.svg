@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="154mm" height="67.6mm" viewBox="0 0 154 67.6">
+<title>inRegion</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="65.75" y="3" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="77,18 77,21.45"/>
+<polygon points="77,24 76.05,21 77.95,21" fill="#000" stroke="none"/>
+<polygon points="77,24 98.25,31.5 77,39 55.75,31.5"/>
+<polyline points="77,39 77,42.6"/>
+<polyline points="19.25,42.6 134.75,42.6"/>
+<rect x="3" y="49.6" width="32.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="19.25,42.6 19.25,47.05"/>
+<polygon points="19.25,49.6 18.3,46.6 20.2,46.6" fill="#000" stroke="none"/>
+<rect x="41.5" y="49.6" width="32.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="57.75,42.6 57.75,47.05"/>
+<polygon points="57.75,49.6 56.8,46.6 58.7,46.6" fill="#000" stroke="none"/>
+<rect x="80" y="49.6" width="32.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="96.25,42.6 96.25,47.05"/>
+<polygon points="96.25,49.6 95.3,46.6 97.2,46.6" fill="#000" stroke="none"/>
+<rect x="118.5" y="49.6" width="32.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="134.75,42.6 134.75,47.05"/>
+<polygon points="134.75,49.6 133.8,46.6 135.7,46.6" fill="#000" stroke="none"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="77" y="11.897" text-anchor="middle">Начало</text>
+<text x="75.2" y="22.397" text-anchor="end">{</text>
+<text x="77" y="32.897" text-anchor="middle">switch (region)</text>
+<text x="19.25" y="56.063" text-anchor="middle">return i &lt; j &amp;&amp;</text>
+<text x="19.25" y="60.931" text-anchor="middle">i + j &lt; n - 1;</text>
+<text x="20.75" y="47.397" text-anchor="start">case 1:</text>
+<text x="57.75" y="56.063" text-anchor="middle">return i &lt; j &amp;&amp;</text>
+<text x="57.75" y="60.931" text-anchor="middle">i + j &gt; n - 1;</text>
+<text x="59.25" y="47.397" text-anchor="start">case 2:</text>
+<text x="96.25" y="56.063" text-anchor="middle">return i &gt; j &amp;&amp;</text>
+<text x="96.25" y="60.931" text-anchor="middle">i + j &gt; n - 1;</text>
+<text x="97.75" y="47.397" text-anchor="start">case 3:</text>
+<text x="134.75" y="56.063" text-anchor="middle">return i &gt; j &amp;&amp;</text>
+<text x="134.75" y="60.931" text-anchor="middle">i + j &lt; n - 1;</text>
+<text x="136.25" y="47.397" text-anchor="start">default:</text>
+</g>
+</svg>

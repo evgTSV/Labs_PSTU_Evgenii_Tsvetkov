@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="38.5mm" height="173mm" viewBox="0 0 38.5 173">
+<title>pointerCopy</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="8" y="3" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="19.25,18 19.25,21.45"/>
+<polygon points="19.25,24 18.3,21 20.2,21" fill="#000" stroke="none"/>
+<rect x="3" y="24" width="32.5" height="20"/>
+<polyline points="19.25,44 19.25,47.45"/>
+<polygon points="19.25,50 18.3,47 20.2,47" fill="#000" stroke="none"/>
+<rect x="3" y="50" width="32.5" height="15"/>
+<line x1="5.7" y1="50" x2="5.7" y2="65"/>
+<line x1="32.8" y1="50" x2="32.8" y2="65"/>
+<polyline points="19.25,65 19.25,68.45"/>
+<polygon points="19.25,71 18.3,68 20.2,68" fill="#000" stroke="none"/>
+<rect x="8" y="71" width="22.5" height="15"/>
+<polyline points="19.25,86 19.25,89.45"/>
+<polygon points="19.25,92 18.3,89 20.2,89" fill="#000" stroke="none"/>
+<rect x="3" y="92" width="32.5" height="15"/>
+<line x1="5.7" y1="92" x2="5.7" y2="107"/>
+<line x1="32.8" y1="92" x2="32.8" y2="107"/>
+<polyline points="19.25,107 19.25,110.45"/>
+<polygon points="19.25,113 18.3,110 20.2,110" fill="#000" stroke="none"/>
+<rect x="8" y="113" width="22.5" height="15"/>
+<polyline points="19.25,128 19.25,131.45"/>
+<polygon points="19.25,134 18.3,131 20.2,131" fill="#000" stroke="none"/>
+<rect x="3" y="134" width="32.5" height="15"/>
+<line x1="5.7" y1="134" x2="5.7" y2="149"/>
+<line x1="32.8" y1="134" x2="32.8" y2="149"/>
+<polyline points="19.25,149 19.25,152.45"/>
+<polygon points="19.25,155 18.3,152 20.2,152" fill="#000" stroke="none"/>
+<rect x="8" y="155" width="22.5" height="15" rx="7.5" ry="7.5"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="19.25" y="11.897" text-anchor="middle">Начало</text>
+<text x="17.45" y="22.397" text-anchor="end">{</text>
+<text x="19.25" y="30.529" text-anchor="middle">int a = 15, b = <tspan font-family='Consolas'>0</tspan>;</text>
+<text x="19.25" y="35.397" text-anchor="middle">int* p = &amp;a;</text>
+<text x="19.25" y="40.265" text-anchor="middle">b = *p;</text>
+<text x="19.25" y="56.463" text-anchor="middle">showAB(&quot;b =</text>
+<text x="19.25" y="61.331" text-anchor="middle">*p&quot;, a, b);</text>
+<text x="19.25" y="79.897" text-anchor="middle">*p *= 3;</text>
+<text x="19.25" y="98.463" text-anchor="middle">showAB(&quot;*p</text>
+<text x="19.25" y="103.331" text-anchor="middle">*= 3&quot;, a, b);</text>
+<text x="19.25" y="121.897" text-anchor="middle">++b;</text>
+<text x="19.25" y="140.463" text-anchor="middle">showAB(&quot;++</text>
+<text x="19.25" y="145.331" text-anchor="middle">b&quot;, a, b);</text>
+<text x="17.45" y="153.397" text-anchor="end">}</text>
+<text x="19.25" y="163.897" text-anchor="middle">Конец</text>
+</g>
+</svg>

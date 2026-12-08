@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="74.5mm" height="144mm" viewBox="0 0 74.5 144">
+<title>print</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="25.5" y="3" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="36.75,18 36.75,21.45"/>
+<polygon points="36.75,24 35.8,21 37.7,21" fill="#000" stroke="none"/>
+<polygon points="25,24 48.5,24 53,31.5 48.5,39 25,39 20.5,31.5"/>
+<polygon points="25,45 48.5,45 53,52.5 48.5,60 25,60 20.5,52.5"/>
+<polygon points="17.05,66 60.5,66 56.45,81 13,81"/>
+<polyline points="36.75,60 36.75,63.45"/>
+<polygon points="36.75,66 35.8,63 37.7,63" fill="#000" stroke="none"/>
+<polyline points="36.75,81 36.75,87 8,87 8,52.5 17.95,52.5"/>
+<polygon points="20.5,52.5 17.5,53.45 17.5,51.55" fill="#000" stroke="none"/>
+<polyline points="53,52.5 65.5,52.5 65.5,90 36.75,90"/>
+<polyline points="36.75,90 36.75,93.45"/>
+<polygon points="36.75,96 35.8,93 37.7,93" fill="#000" stroke="none"/>
+<polygon points="29.55,96 48,96 43.95,111 25.5,111"/>
+<polyline points="36.75,39 36.75,42.45"/>
+<polygon points="36.75,45 35.8,42 37.7,42" fill="#000" stroke="none"/>
+<polyline points="36.75,111 36.75,117 3,117 3,31.5 17.95,31.5"/>
+<polygon points="20.5,31.5 17.5,32.45 17.5,30.55" fill="#000" stroke="none"/>
+<polyline points="53,31.5 71.5,31.5 71.5,120 36.75,120"/>
+<polyline points="36.75,120 36.75,123.45"/>
+<polygon points="36.75,126 35.8,123 37.7,123" fill="#000" stroke="none"/>
+<rect x="25.5" y="126" width="22.5" height="15" rx="7.5" ry="7.5"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="36.75" y="11.897" text-anchor="middle">Начало</text>
+<text x="34.95" y="22.397" text-anchor="end">{</text>
+<text x="36.75" y="30.463" text-anchor="middle">for (int i = <tspan font-family='Consolas'>0</tspan>;</text>
+<text x="36.75" y="35.331" text-anchor="middle">i &lt; n; ++i)</text>
+<text x="36.75" y="51.463" text-anchor="middle">for (int j = <tspan font-family='Consolas'>0</tspan>;</text>
+<text x="36.75" y="56.331" text-anchor="middle">j &lt; n; ++j)</text>
+<text x="36.75" y="72.463" text-anchor="middle">std::cout &lt;&lt;</text>
+<text x="36.75" y="77.331" text-anchor="middle">std::setw(4) &lt;&lt; a[i][j];</text>
+<text x="38.25" y="64.897" text-anchor="start">1</text>
+<text x="54.5" y="51.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="36.75" y="102.463" text-anchor="middle">std::cout</text>
+<text x="36.75" y="107.331" text-anchor="middle">&lt;&lt; '\n';</text>
+<text x="34.95" y="43.397" text-anchor="end">{</text>
+<text x="34.95" y="115.397" text-anchor="end">}</text>
+<text x="38.25" y="43.897" text-anchor="start">1</text>
+<text x="54.5" y="30.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="34.95" y="124.397" text-anchor="end">}</text>
+<text x="36.75" y="134.897" text-anchor="middle">Конец</text>
+</g>
+</svg>

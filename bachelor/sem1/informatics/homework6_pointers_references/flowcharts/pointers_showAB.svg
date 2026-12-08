@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="68.5mm" height="63mm" viewBox="0 0 68.5 63">
+<title>showAB</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="23" y="3" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="34.25,18 34.25,21.45"/>
+<polygon points="34.25,24 33.3,21 35.2,21" fill="#000" stroke="none"/>
+<polygon points="7.05,24 65.5,24 61.45,39 3,39"/>
+<polyline points="34.25,39 34.25,42.45"/>
+<polygon points="34.25,45 33.3,42 35.2,42" fill="#000" stroke="none"/>
+<rect x="23" y="45" width="22.5" height="15" rx="7.5" ry="7.5"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="34.25" y="11.897" text-anchor="middle">Начало</text>
+<text x="32.45" y="22.397" text-anchor="end">{</text>
+<text x="34.25" y="30.463" text-anchor="middle">std::cout &lt;&lt; &quot; &quot; &lt;&lt; step &lt;&lt; &quot;: a</text>
+<text x="34.25" y="35.331" text-anchor="middle">= &quot; &lt;&lt; a &lt;&lt; &quot;, b = &quot; &lt;&lt; b &lt;&lt; '\n';</text>
+<text x="32.45" y="43.397" text-anchor="end">}</text>
+<text x="34.25" y="53.897" text-anchor="middle">Конец</text>
+</g>
+</svg>

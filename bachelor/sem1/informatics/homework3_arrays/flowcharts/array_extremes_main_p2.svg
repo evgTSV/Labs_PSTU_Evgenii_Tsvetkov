@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="102.483mm" height="269mm" viewBox="0 0 102.483 269">
+<title>main, лист 2 из 2</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<polygon points="51.367,17 74.867,17 79.367,24.5 74.867,32 51.367,32 46.867,24.5"/>
+<polygon points="63.117,38 89.367,45.5 63.117,53 36.867,45.5"/>
+<polygon points="12.05,59 55.5,59 51.45,74 8,74"/>
+<polyline points="31.75,74 31.75,77.45"/>
+<polygon points="31.75,80 30.8,77 32.7,77" fill="#000" stroke="none"/>
+<rect x="20.5" y="80" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="36.867,45.5 31.75,45.5 31.75,56.45"/>
+<polygon points="31.75,59 30.8,56 32.7,56" fill="#000" stroke="none"/>
+<polyline points="89.367,45.5 94.483,45.5 94.483,101 63.117,101"/>
+<polyline points="63.117,32 63.117,35.45"/>
+<polygon points="63.117,38 62.167,35 64.067,35" fill="#000" stroke="none"/>
+<polyline points="63.117,101 63.117,107 3,107 3,24.5 44.317,24.5"/>
+<polygon points="46.867,24.5 43.867,25.45 43.867,23.55" fill="#000" stroke="none"/>
+<polyline points="79.367,24.5 99.483,24.5 99.483,110 63.117,110"/>
+<polyline points="63.117,110 63.117,113.45"/>
+<polygon points="63.117,116 62.167,113 64.067,113" fill="#000" stroke="none"/>
+<rect x="39.367" y="116" width="47.5" height="15"/>
+<polyline points="63.117,131 63.117,134.45"/>
+<polygon points="63.117,137 62.167,134 64.067,134" fill="#000" stroke="none"/>
+<polygon points="51.367,137 74.867,137 79.367,144.5 74.867,152 51.367,152 46.867,144.5"/>
+<rect x="44.367" y="158" width="37.5" height="15"/>
+<line x1="47.067" y1="158" x2="47.067" y2="173"/>
+<line x1="79.167" y1="158" x2="79.167" y2="173"/>
+<polyline points="63.117,173 63.117,176.45"/>
+<polygon points="63.117,179 62.167,176 64.067,176" fill="#000" stroke="none"/>
+<rect x="44.367" y="179" width="37.5" height="15"/>
+<line x1="47.067" y1="179" x2="47.067" y2="194"/>
+<line x1="79.167" y1="179" x2="79.167" y2="194"/>
+<polyline points="63.117,152 63.117,155.45"/>
+<polygon points="63.117,158 62.167,155 64.067,155" fill="#000" stroke="none"/>
+<polyline points="63.117,194 63.117,200 38.867,200 38.867,144.5 44.317,144.5"/>
+<polygon points="46.867,144.5 43.867,145.45 43.867,143.55" fill="#000" stroke="none"/>
+<polyline points="79.367,144.5 86.867,144.5 86.867,203 63.117,203"/>
+<polyline points="63.117,203 63.117,206.45"/>
+<polygon points="63.117,209 62.167,206 64.067,206" fill="#000" stroke="none"/>
+<rect x="46.867" y="209" width="32.5" height="15"/>
+<line x1="49.567" y1="209" x2="49.567" y2="224"/>
+<line x1="76.667" y1="209" x2="76.667" y2="224"/>
+<polyline points="63.117,224 63.117,227.45"/>
+<polygon points="63.117,230 62.167,227 64.067,227" fill="#000" stroke="none"/>
+<rect x="49.367" y="230" width="27.5" height="15"/>
+<line x1="52.067" y1="230" x2="52.067" y2="245"/>
+<line x1="74.167" y1="230" x2="74.167" y2="245"/>
+<polyline points="63.117,245 63.117,248.45"/>
+<polygon points="63.117,251 62.167,248 64.067,248" fill="#000" stroke="none"/>
+<rect x="51.867" y="251" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<circle cx="63.117" cy="7" r="4"/>
+<polyline points="63.117,11 63.117,14.45"/>
+<polygon points="63.117,17 62.167,14 64.067,14" fill="#000" stroke="none"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="63.117" y="25.897" text-anchor="middle">for (int&amp; x : a)</text>
+<text x="63.117" y="46.897" text-anchor="middle">if (!(std::cin &gt;&gt; x))</text>
+<text x="31.75" y="65.463" text-anchor="middle">std::cerr &lt;&lt; &quot;Expected</text>
+<text x="31.75" y="70.331" text-anchor="middle">an integer.\n&quot;;</text>
+<text x="31.75" y="88.897" text-anchor="middle">return 1;</text>
+<text x="29.95" y="57.397" text-anchor="end">{</text>
+<text x="35.367" y="44.097" text-anchor="end">1</text>
+<text x="90.867" y="44.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="64.617" y="36.897" text-anchor="start">1</text>
+<text x="80.867" y="23.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="63.117" y="122.463" text-anchor="middle">Extreme hi{a[<tspan font-family='Consolas'>0</tspan>], <tspan font-family='Consolas'>0</tspan>, <tspan font-family='Consolas'>0</tspan>, 1};</text>
+<text x="63.117" y="127.331" text-anchor="middle">Extreme lo{a[<tspan font-family='Consolas'>0</tspan>], <tspan font-family='Consolas'>0</tspan>, <tspan font-family='Consolas'>0</tspan>, 1};</text>
+<text x="63.117" y="143.463" text-anchor="middle">for (int i = 1;</text>
+<text x="63.117" y="148.331" text-anchor="middle">i &lt; n; ++i)</text>
+<text x="63.117" y="164.463" text-anchor="middle">update(hi, a[i], i,</text>
+<text x="63.117" y="169.331" text-anchor="middle">a[i] &gt; hi.value);</text>
+<text x="63.117" y="185.463" text-anchor="middle">update(lo, a[i], i,</text>
+<text x="63.117" y="190.331" text-anchor="middle">a[i] &lt; lo.value);</text>
+<text x="61.317" y="156.397" text-anchor="end">{</text>
+<text x="61.317" y="198.397" text-anchor="end">}</text>
+<text x="64.617" y="156.897" text-anchor="start">1</text>
+<text x="80.867" y="143.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="63.117" y="215.463" text-anchor="middle">report(&quot;Max&quot;,</text>
+<text x="63.117" y="220.331" text-anchor="middle">hi);</text>
+<text x="63.117" y="236.463" text-anchor="middle">report(</text>
+<text x="63.117" y="241.331" text-anchor="middle">&quot;Min&quot;, lo);</text>
+<text x="61.317" y="249.397" text-anchor="end">}</text>
+<text x="63.117" y="259.897" text-anchor="middle">Конец</text>
+<text x="63.117" y="8.397" text-anchor="middle">А</text>
+</g>
+</svg>

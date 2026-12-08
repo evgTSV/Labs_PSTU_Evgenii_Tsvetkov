@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="79.983mm" height="116mm" viewBox="0 0 79.983 116">
+<title>pop</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="34.367" y="3" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="45.617,18 45.617,21.45"/>
+<polygon points="45.617,24 44.667,21 46.567,21" fill="#000" stroke="none"/>
+<polygon points="45.617,24 71.867,31.5 45.617,39 19.367,31.5"/>
+<rect x="3" y="45" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="19.367,31.5 14.25,31.5 14.25,42.45"/>
+<polygon points="14.25,45 13.3,42 15.2,42" fill="#000" stroke="none"/>
+<polyline points="71.867,31.5 76.983,31.5 76.983,66 45.617,66"/>
+<polyline points="45.617,66 45.617,69.45"/>
+<polygon points="45.617,72 44.667,69 46.567,69" fill="#000" stroke="none"/>
+<rect x="26.867" y="72" width="37.5" height="20"/>
+<polyline points="45.617,92 45.617,95.45"/>
+<polygon points="45.617,98 44.667,95 46.567,95" fill="#000" stroke="none"/>
+<rect x="34.367" y="98" width="22.5" height="15" rx="7.5" ry="7.5"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="45.617" y="11.897" text-anchor="middle">Начало</text>
+<text x="43.817" y="22.397" text-anchor="end">{</text>
+<text x="45.617" y="32.897" text-anchor="middle">if (s.top == nullptr)</text>
+<text x="14.25" y="53.897" text-anchor="middle">return;</text>
+<text x="17.867" y="30.097" text-anchor="end">1</text>
+<text x="73.367" y="30.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="45.617" y="78.529" text-anchor="middle">Node* old = s.top;</text>
+<text x="45.617" y="83.397" text-anchor="middle">s.top = old-&gt;next;</text>
+<text x="45.617" y="88.265" text-anchor="middle">delete old;</text>
+<text x="43.817" y="96.397" text-anchor="end">}</text>
+<text x="45.617" y="106.897" text-anchor="middle">Конец</text>
+</g>
+</svg>

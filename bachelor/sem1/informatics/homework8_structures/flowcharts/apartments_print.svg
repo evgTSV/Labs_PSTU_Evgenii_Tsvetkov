@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="78.5mm" height="68mm" viewBox="0 0 78.5 68">
+<title>print</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="28" y="3" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="39.25,18 39.25,21.45"/>
+<polygon points="39.25,24 38.3,21 40.2,21" fill="#000" stroke="none"/>
+<polygon points="7.05,24 75.5,24 71.45,44 3,44"/>
+<polyline points="39.25,44 39.25,47.45"/>
+<polygon points="39.25,50 38.3,47 40.2,47" fill="#000" stroke="none"/>
+<rect x="28" y="50" width="22.5" height="15" rx="7.5" ry="7.5"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="39.25" y="11.897" text-anchor="middle">Начало</text>
+<text x="37.45" y="22.397" text-anchor="end">{</text>
+<text x="39.25" y="30.529" text-anchor="middle">std::cout &lt;&lt; &quot; &quot; &lt;&lt; ap.street &lt;&lt; &quot;,</text>
+<text x="39.25" y="35.397" text-anchor="middle">floor &quot; &lt;&lt; ap.floor &lt;&lt; &quot;, &quot; &lt;&lt; ap.area</text>
+<text x="39.25" y="40.265" text-anchor="middle">&lt;&lt; &quot; m2, price &quot; &lt;&lt; ap.price &lt;&lt; '\n';</text>
+<text x="37.45" y="48.397" text-anchor="end">}</text>
+<text x="39.25" y="58.897" text-anchor="middle">Конец</text>
+</g>
+</svg>

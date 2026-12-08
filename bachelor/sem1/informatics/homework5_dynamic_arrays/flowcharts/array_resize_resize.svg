@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="78.733mm" height="236mm" viewBox="0 0 78.733 236">
+<title>resize</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="29.367" y="3" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="40.617,18 40.617,21.45"/>
+<polygon points="40.617,24 39.667,21 41.567,21" fill="#000" stroke="none"/>
+<rect x="14.367" y="24" width="52.5" height="15"/>
+<polyline points="40.617,39 40.617,42.45"/>
+<polygon points="40.617,45 39.667,42 41.567,42" fill="#000" stroke="none"/>
+<polygon points="40.617,45 61.867,52.5 40.617,60 19.367,52.5"/>
+<rect x="3" y="66" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="19.367,52.5 14.25,52.5 14.25,63.45"/>
+<polygon points="14.25,66 13.3,63 15.2,63" fill="#000" stroke="none"/>
+<polyline points="61.867,52.5 66.983,52.5 66.983,87 40.617,87"/>
+<polyline points="40.617,87 40.617,90.45"/>
+<polygon points="40.617,93 39.667,90 41.567,90" fill="#000" stroke="none"/>
+<polygon points="26.367,93 54.867,93 59.367,100.5 54.867,108 26.367,108 21.867,100.5"/>
+<polygon points="40.617,114 54.367,121.5 40.617,129 26.867,121.5"/>
+<rect x="10.5" y="135" width="22.5" height="15"/>
+<rect x="48.233" y="135" width="22.5" height="15"/>
+<polyline points="26.867,121.5 21.75,121.5 21.75,132.45"/>
+<polygon points="21.75,135 20.8,132 22.7,132" fill="#000" stroke="none"/>
+<polyline points="21.75,150 21.75,156 40.617,156"/>
+<polyline points="54.367,121.5 59.483,121.5 59.483,132.45"/>
+<polygon points="59.483,135 58.533,132 60.433,132" fill="#000" stroke="none"/>
+<polyline points="59.483,150 59.483,156 40.617,156"/>
+<polyline points="40.617,108 40.617,111.45"/>
+<polygon points="40.617,114 39.667,111 41.567,111" fill="#000" stroke="none"/>
+<polyline points="40.617,156 40.617,162 5.5,162 5.5,100.5 19.317,100.5"/>
+<polygon points="21.867,100.5 18.867,101.45 18.867,99.55" fill="#000" stroke="none"/>
+<polyline points="59.367,100.5 75.733,100.5 75.733,165 40.617,165"/>
+<polyline points="40.617,165 40.617,168.45"/>
+<polygon points="40.617,171 39.667,168 41.567,168" fill="#000" stroke="none"/>
+<rect x="26.867" y="171" width="27.5" height="20"/>
+<polyline points="40.617,191 40.617,194.45"/>
+<polygon points="40.617,197 39.667,194 41.567,194" fill="#000" stroke="none"/>
+<rect x="29.367" y="197" width="22.5" height="15"/>
+<polyline points="40.617,212 40.617,215.45"/>
+<polygon points="40.617,218 39.667,215 41.567,215" fill="#000" stroke="none"/>
+<rect x="29.367" y="218" width="22.5" height="15" rx="7.5" ry="7.5"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="40.617" y="11.897" text-anchor="middle">Начало</text>
+<text x="38.817" y="22.397" text-anchor="end">{</text>
+<text x="40.617" y="30.463" text-anchor="middle">int* b = new (std::nothrow)</text>
+<text x="40.617" y="35.331" text-anchor="middle">int[newSize];</text>
+<text x="40.617" y="53.897" text-anchor="middle">if (b == nullptr)</text>
+<text x="14.25" y="72.463" text-anchor="middle">return</text>
+<text x="14.25" y="77.331" text-anchor="middle">false;</text>
+<text x="17.867" y="51.097" text-anchor="end">1</text>
+<text x="63.367" y="51.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="40.617" y="99.463" text-anchor="middle">for (int i = <tspan font-family='Consolas'>0</tspan>; i &lt;</text>
+<text x="40.617" y="104.331" text-anchor="middle">newSize; ++i)</text>
+<text x="40.617" y="122.897" text-anchor="middle">if (i &lt; n)</text>
+<text x="21.75" y="143.897" text-anchor="middle">b[i] = a[i];</text>
+<text x="59.483" y="141.463" text-anchor="middle">b[i] =</text>
+<text x="59.483" y="146.331" text-anchor="middle">filler;</text>
+<text x="25.367" y="120.097" text-anchor="end">1</text>
+<text x="55.867" y="120.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="42.117" y="112.897" text-anchor="start">1</text>
+<text x="60.867" y="99.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="40.617" y="177.529" text-anchor="middle">delete[] a;</text>
+<text x="40.617" y="182.397" text-anchor="middle">a = b;</text>
+<text x="40.617" y="187.265" text-anchor="middle">n = newSize;</text>
+<text x="40.617" y="205.897" text-anchor="middle">return true;</text>
+<text x="38.817" y="216.397" text-anchor="end">}</text>
+<text x="40.617" y="226.897" text-anchor="middle">Конец</text>
+</g>
+</svg>

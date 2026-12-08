@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="112.483mm" height="188mm" viewBox="0 0 112.483 188">
+<title>main, лист 1 из 2</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="56.867" y="3" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="68.117,18 68.117,21.45"/>
+<polygon points="68.117,24 67.167,21 69.067,21" fill="#000" stroke="none"/>
+<rect x="56.867" y="24" width="22.5" height="15"/>
+<polyline points="68.117,39 68.117,42.45"/>
+<polygon points="68.117,45 67.167,42 69.067,42" fill="#000" stroke="none"/>
+<polygon points="45.917,45 94.367,45 90.317,60 41.867,60"/>
+<polyline points="68.117,60 68.117,63.45"/>
+<polygon points="68.117,66 67.167,63 69.067,63" fill="#000" stroke="none"/>
+<polygon points="68.117,66 104.367,73.5 68.117,81 31.867,73.5"/>
+<polygon points="7.05,87 50.5,87 46.45,102 3,102"/>
+<polyline points="26.75,102 26.75,105.45"/>
+<polygon points="26.75,108 25.8,105 27.7,105" fill="#000" stroke="none"/>
+<rect x="15.5" y="108" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="31.867,73.5 26.75,73.5 26.75,84.45"/>
+<polygon points="26.75,87 25.8,84 27.7,84" fill="#000" stroke="none"/>
+<polyline points="104.367,73.5 109.483,73.5 109.483,129 68.117,129"/>
+<polyline points="68.117,129 68.117,132.45"/>
+<polygon points="68.117,135 67.167,132 69.067,132" fill="#000" stroke="none"/>
+<rect x="54.367" y="135" width="27.5" height="15"/>
+<polyline points="68.117,150 68.117,153.45"/>
+<polygon points="68.117,156 67.167,153 69.067,153" fill="#000" stroke="none"/>
+<polygon points="45.917,156 94.367,156 90.317,171 41.867,171"/>
+<polyline points="68.117,171 68.117,174.45"/>
+<polygon points="68.117,177 67.167,174 69.067,174" fill="#000" stroke="none"/>
+<circle cx="68.117" cy="181" r="4"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="68.117" y="11.897" text-anchor="middle">Начало</text>
+<text x="66.317" y="22.397" text-anchor="end">{</text>
+<text x="68.117" y="32.897" text-anchor="middle">int n;</text>
+<text x="68.117" y="51.463" text-anchor="middle">std::cout &lt;&lt; &quot;Number of</text>
+<text x="68.117" y="56.331" text-anchor="middle">elements: &quot; &lt;&lt; std::endl;</text>
+<text x="68.117" y="74.897" text-anchor="middle">if (!(std::cin &gt;&gt; n) || n &lt; 1)</text>
+<text x="26.75" y="93.463" text-anchor="middle">std::cerr &lt;&lt; &quot;Expected</text>
+<text x="26.75" y="98.331" text-anchor="middle">a positive size.\n&quot;;</text>
+<text x="26.75" y="116.897" text-anchor="middle">return 1;</text>
+<text x="24.95" y="85.397" text-anchor="end">{</text>
+<text x="30.367" y="72.097" text-anchor="end">1</text>
+<text x="105.867" y="72.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="68.117" y="141.463" text-anchor="middle">std::vector&lt;</text>
+<text x="68.117" y="146.331" text-anchor="middle">int&gt; a(n);</text>
+<text x="68.117" y="162.463" text-anchor="middle">std::cout &lt;&lt; &quot;Enter the</text>
+<text x="68.117" y="167.331" text-anchor="middle">elements:&quot; &lt;&lt; std::endl;</text>
+<text x="68.117" y="182.397" text-anchor="middle">А</text>
+</g>
+</svg>

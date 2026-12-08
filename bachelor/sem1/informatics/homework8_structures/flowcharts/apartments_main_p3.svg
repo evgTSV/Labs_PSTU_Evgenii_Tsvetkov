@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="141.05mm" height="261mm" viewBox="0 0 141.05 261">
+<title>main, лист 3 из 3</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<polygon points="77.55,17 106.05,17 110.55,24.5 106.05,32 77.55,32 73.05,24.5"/>
+<rect x="50.55" y="38" width="82.5" height="20"/>
+<polyline points="91.8,58 91.8,61.45"/>
+<polygon points="91.8,64 90.85,61 92.75,61" fill="#000" stroke="none"/>
+<polygon points="91.8,64 103.05,71.5 91.8,79 80.55,71.5"/>
+<rect x="54.367" y="85" width="22.5" height="15"/>
+<line x1="57.067" y1="85" x2="57.067" y2="100"/>
+<line x1="74.167" y1="85" x2="74.167" y2="100"/>
+<polyline points="65.617,100 65.617,103.45"/>
+<polygon points="65.617,106 64.667,103 66.567,103" fill="#000" stroke="none"/>
+<polygon points="65.617,106 106.867,116 65.617,126 24.367,116"/>
+<rect x="8" y="132" width="22.5" height="15"/>
+<polyline points="24.367,116 19.25,116 19.25,129.45"/>
+<polygon points="19.25,132 18.3,129 20.2,129" fill="#000" stroke="none"/>
+<polyline points="19.25,147 19.25,153 65.617,153"/>
+<polyline points="106.867,116 111.983,116 111.983,153 65.617,153"/>
+<polyline points="80.55,71.5 65.617,71.5 65.617,82.45"/>
+<polygon points="65.617,85 64.667,82 66.567,82" fill="#000" stroke="none"/>
+<polyline points="65.617,153 65.617,159 91.8,159"/>
+<polyline points="103.05,71.5 117.983,71.5 117.983,159 91.8,159"/>
+<polyline points="91.8,32 91.8,35.45"/>
+<polygon points="91.8,38 90.85,35 92.75,35" fill="#000" stroke="none"/>
+<polyline points="91.8,159 91.8,165 3,165 3,24.5 70.5,24.5"/>
+<polygon points="73.05,24.5 70.05,25.45 70.05,23.55" fill="#000" stroke="none"/>
+<polyline points="110.55,24.5 138.05,24.5 138.05,168 91.8,168"/>
+<polyline points="91.8,168 91.8,171.45"/>
+<polygon points="91.8,174 90.85,171 92.75,171" fill="#000" stroke="none"/>
+<polygon points="91.8,174 110.55,181.5 91.8,189 73.05,181.5"/>
+<polygon points="53.233,195 86.683,195 82.633,210 49.183,210"/>
+<polygon points="100.967,195 134.417,195 130.367,210 96.917,210"/>
+<polyline points="115.667,210 115.667,213.45"/>
+<polygon points="115.667,216 114.717,213 116.617,213" fill="#000" stroke="none"/>
+<rect x="101.917" y="216" width="27.5" height="15"/>
+<line x1="104.617" y1="216" x2="104.617" y2="231"/>
+<line x1="126.717" y1="216" x2="126.717" y2="231"/>
+<polyline points="73.05,181.5 67.933,181.5 67.933,192.45"/>
+<polygon points="67.933,195 66.983,192 68.883,192" fill="#000" stroke="none"/>
+<polyline points="67.933,210 67.933,237 91.8,237"/>
+<polyline points="110.55,181.5 115.667,181.5 115.667,192.45"/>
+<polygon points="115.667,195 114.717,192 116.617,192" fill="#000" stroke="none"/>
+<polyline points="115.667,231 115.667,237 91.8,237"/>
+<polyline points="91.8,237 91.8,240.45"/>
+<polygon points="91.8,243 90.85,240 92.75,240" fill="#000" stroke="none"/>
+<rect x="80.55" y="243" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<circle cx="91.8" cy="7" r="4"/>
+<polyline points="91.8,11 91.8,14.45"/>
+<polygon points="91.8,17 90.85,14 92.75,14" fill="#000" stroke="none"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="91.8" y="23.463" text-anchor="middle">for (int i = <tspan font-family='Consolas'>0</tspan>; i &lt;</text>
+<text x="91.8" y="28.331" text-anchor="middle">count; ++i)</text>
+<text x="91.8" y="44.529" text-anchor="middle">const Apartment&amp; ap = list[i];</text>
+<text x="91.8" y="49.397" text-anchor="middle">bool fits = ap.price &lt;= budget &amp;&amp; ap.floor &gt;=</text>
+<text x="91.8" y="54.265" text-anchor="middle">lowFloor &amp;&amp; ap.floor &lt;= highFloor;</text>
+<text x="91.8" y="72.897" text-anchor="middle">if (fits)</text>
+<text x="65.617" y="91.463" text-anchor="middle">print(</text>
+<text x="65.617" y="96.331" text-anchor="middle">ap);</text>
+<text x="65.617" y="114.963" text-anchor="middle">if (best == -1 || ap.price</text>
+<text x="65.617" y="119.831" text-anchor="middle">&lt; list[best].price)</text>
+<text x="19.25" y="140.897" text-anchor="middle">best = i;</text>
+<text x="22.867" y="114.597" text-anchor="end">1</text>
+<text x="108.367" y="114.597" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="63.817" y="83.397" text-anchor="end">{</text>
+<text x="63.817" y="157.397" text-anchor="end">}</text>
+<text x="79.05" y="70.097" text-anchor="end">1</text>
+<text x="104.55" y="70.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="90" y="36.397" text-anchor="end">{</text>
+<text x="90" y="163.397" text-anchor="end">}</text>
+<text x="93.3" y="36.897" text-anchor="start">1</text>
+<text x="112.05" y="23.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="91.8" y="182.897" text-anchor="middle">if (best == -1)</text>
+<text x="67.933" y="201.463" text-anchor="middle">std::cout &lt;&lt; &quot;</text>
+<text x="67.933" y="206.331" text-anchor="middle">nothing found\n&quot;;</text>
+<text x="115.667" y="201.463" text-anchor="middle">std::cout &lt;&lt; &quot;The</text>
+<text x="115.667" y="206.331" text-anchor="middle">cheapest one:\n&quot;;</text>
+<text x="115.667" y="222.463" text-anchor="middle">print(</text>
+<text x="115.667" y="227.331" text-anchor="middle">list[best]);</text>
+<text x="113.867" y="193.397" text-anchor="end">{</text>
+<text x="113.867" y="235.397" text-anchor="end">}</text>
+<text x="71.55" y="180.097" text-anchor="end">1</text>
+<text x="112.05" y="180.097" text-anchor="start"><tspan font-family='Consolas'>0</tspan></text>
+<text x="90" y="241.397" text-anchor="end">}</text>
+<text x="91.8" y="251.897" text-anchor="middle">Конец</text>
+<text x="91.8" y="8.397" text-anchor="middle">Б</text>
+</g>
+</svg>

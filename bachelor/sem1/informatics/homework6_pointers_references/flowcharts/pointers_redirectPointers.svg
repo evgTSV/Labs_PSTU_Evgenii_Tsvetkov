@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48.5mm" height="220mm" viewBox="0 0 48.5 220">
+<title>redirectPointers</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="13" y="3" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="24.25,18 24.25,21.45"/>
+<polygon points="24.25,24 23.3,21 25.2,21" fill="#000" stroke="none"/>
+<rect x="8" y="24" width="32.5" height="25"/>
+<polyline points="24.25,49 24.25,52.45"/>
+<polygon points="24.25,55 23.3,52 25.2,52" fill="#000" stroke="none"/>
+<rect x="8" y="55" width="32.5" height="15"/>
+<line x1="10.7" y1="55" x2="10.7" y2="70"/>
+<line x1="37.8" y1="55" x2="37.8" y2="70"/>
+<polyline points="24.25,70 24.25,73.45"/>
+<polygon points="24.25,76 23.3,73 25.2,73" fill="#000" stroke="none"/>
+<rect x="13" y="76" width="22.5" height="15"/>
+<polyline points="24.25,91 24.25,94.45"/>
+<polygon points="24.25,97 23.3,94 25.2,94" fill="#000" stroke="none"/>
+<rect x="3" y="97" width="42.5" height="15"/>
+<line x1="5.7" y1="97" x2="5.7" y2="112"/>
+<line x1="42.8" y1="97" x2="42.8" y2="112"/>
+<polyline points="24.25,112 24.25,115.45"/>
+<polygon points="24.25,118 23.3,115 25.2,115" fill="#000" stroke="none"/>
+<rect x="13" y="118" width="22.5" height="15"/>
+<polyline points="24.25,133 24.25,136.45"/>
+<polygon points="24.25,139 23.3,136 25.2,136" fill="#000" stroke="none"/>
+<rect x="8" y="139" width="32.5" height="15"/>
+<line x1="10.7" y1="139" x2="10.7" y2="154"/>
+<line x1="37.8" y1="139" x2="37.8" y2="154"/>
+<polyline points="24.25,154 24.25,157.45"/>
+<polygon points="24.25,160 23.3,157 25.2,157" fill="#000" stroke="none"/>
+<rect x="13" y="160" width="22.5" height="15"/>
+<polyline points="24.25,175 24.25,178.45"/>
+<polygon points="24.25,181 23.3,178 25.2,178" fill="#000" stroke="none"/>
+<rect x="5.5" y="181" width="37.5" height="15"/>
+<line x1="8.2" y1="181" x2="8.2" y2="196"/>
+<line x1="40.3" y1="181" x2="40.3" y2="196"/>
+<polyline points="24.25,196 24.25,199.45"/>
+<polygon points="24.25,202 23.3,199 25.2,199" fill="#000" stroke="none"/>
+<rect x="13" y="202" width="22.5" height="15" rx="7.5" ry="7.5"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="24.25" y="11.897" text-anchor="middle">Начало</text>
+<text x="22.45" y="22.397" text-anchor="end">{</text>
+<text x="24.25" y="30.595" text-anchor="middle">int a = 6, b = 11;</text>
+<text x="24.25" y="35.463" text-anchor="middle">int* p = &amp;a;</text>
+<text x="24.25" y="40.331" text-anchor="middle">int* q = p;</text>
+<text x="24.25" y="45.199" text-anchor="middle">int&amp; r = *p;</text>
+<text x="24.25" y="61.463" text-anchor="middle">showAB(</text>
+<text x="24.25" y="66.331" text-anchor="middle">&quot;start&quot;, a, b);</text>
+<text x="24.25" y="82.463" text-anchor="middle">p = &amp;b;</text>
+<text x="24.25" y="87.331" text-anchor="middle">*q += *p;</text>
+<text x="24.25" y="103.463" text-anchor="middle">showAB(&quot;p = &amp;b;</text>
+<text x="24.25" y="108.331" text-anchor="middle">*q += *p&quot;, a, b);</text>
+<text x="24.25" y="126.897" text-anchor="middle">*p = r - 4;</text>
+<text x="24.25" y="145.463" text-anchor="middle">showAB(&quot;*p</text>
+<text x="24.25" y="150.331" text-anchor="middle">= r - 4&quot;, a, b);</text>
+<text x="24.25" y="166.463" text-anchor="middle">q = p;</text>
+<text x="24.25" y="171.331" text-anchor="middle">*q -= r;</text>
+<text x="24.25" y="187.463" text-anchor="middle">showAB(&quot;q = p;</text>
+<text x="24.25" y="192.331" text-anchor="middle">*q -= r&quot;, a, b);</text>
+<text x="22.45" y="200.397" text-anchor="end">}</text>
+<text x="24.25" y="210.897" text-anchor="middle">Конец</text>
+</g>
+</svg>
