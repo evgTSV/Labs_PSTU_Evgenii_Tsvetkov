@@ -1,0 +1,94 @@
+Board size N (1..12): 
+Delay between steps, ms (0 - print steps one after another): 
+Step 1: put queen on a1
+    a b c d
+  1 Q x x x
+  2 x x . .
+  3 x . x .
+  4 x . . x
+
+Step 2: put queen on c2
+    a b c d
+  1 Q x x x
+  2 x x Q x
+  3 x x x x
+  4 x . x x
+
+Step 3: take queen from c2
+    a b c d
+  1 Q x x x
+  2 x x . .
+  3 x . x .
+  4 x . . x
+
+Step 4: put queen on d2
+    a b c d
+  1 Q x x x
+  2 x x x Q
+  3 x . x x
+  4 x x . x
+
+Step 5: put queen on b3
+    a b c d
+  1 Q x x x
+  2 x x x Q
+  3 x Q x x
+  4 x x x x
+
+Step 6: take queen from b3
+    a b c d
+  1 Q x x x
+  2 x x x Q
+  3 x . x x
+  4 x x . x
+
+Step 7: take queen from d2
+    a b c d
+  1 Q x x x
+  2 x x . .
+  3 x . x .
+  4 x . . x
+
+Step 8: take queen from a1
+    a b c d
+  1 . . . .
+  2 . . . .
+  3 . . . .
+  4 . . . .
+
+Step 9: put queen on b1
+    a b c d
+  1 x Q x x
+  2 x x x .
+  3 . x . x
+  4 . x . .
+
+Step 10: put queen on d2
+    a b c d
+  1 x Q x x
+  2 x x x Q
+  3 . x x x
+  4 . x . x
+
+Step 11: put queen on a3
+    a b c d
+  1 x Q x x
+  2 x x x Q
+  3 Q x x x
+  4 x x . x
+
+Step 12: put queen on c4
+    a b c d
+  1 x Q x x
+  2 x x x Q
+  3 Q x x x
+  4 x x Q x
+
+Solution found after 12 steps
+    a b c d
+  1 x Q x x
+  2 x x x Q
+  3 Q x x x
+  4 x x Q x
+
+Total solutions: 2

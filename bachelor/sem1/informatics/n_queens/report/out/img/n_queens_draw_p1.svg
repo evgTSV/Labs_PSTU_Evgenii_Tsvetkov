@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="105.867mm" height="176mm" viewBox="0 0 105.867 176">
+<title>draw, лист 1 из 3</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="44.367" y="3" width="52.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="70.617,18 70.617,21.45"/>
+<polygon points="70.617,24 69.667,21 71.567,21" fill="#000" stroke="none"/>
+<polygon points="70.617,24 96.867,31.5 70.617,39 44.367,31.5"/>
+<polygon points="24.55,45 58,45 53.95,60 20.5,60"/>
+<polyline points="44.367,31.5 39.25,31.5 39.25,42.45"/>
+<polygon points="39.25,45 38.3,42 40.2,42" fill="#000" stroke="none"/>
+<polyline points="39.25,60 39.25,66 70.617,66"/>
+<polyline points="96.867,31.5 101.983,31.5 101.983,66 70.617,66"/>
+<polyline points="70.617,66 70.617,69.45"/>
+<polygon points="70.617,72 69.667,69 71.567,69" fill="#000" stroke="none"/>
+<polygon points="55.917,72 89.367,72 85.317,87 51.867,87"/>
+<polyline points="70.617,87 70.617,90.45"/>
+<polygon points="70.617,93 69.667,90 71.567,90" fill="#000" stroke="none"/>
+<polygon points="58.867,93 82.367,93 86.867,100.5 82.367,108 58.867,108 54.367,100.5"/>
+<polygon points="48.417,114 96.867,114 92.817,129 44.367,129"/>
+<polyline points="70.617,108 70.617,111.45"/>
+<polygon points="70.617,114 69.667,111 71.567,111" fill="#000" stroke="none"/>
+<polyline points="70.617,129 70.617,135 39.367,135 39.367,100.5 51.817,100.5"/>
+<polygon points="54.367,100.5 51.367,101.45 51.367,99.55" fill="#000" stroke="none"/>
+<polyline points="86.867,100.5 101.867,100.5 101.867,138 70.617,138"/>
+<polyline points="70.617,138 70.617,141.45"/>
+<polygon points="70.617,144 69.667,141 71.567,141" fill="#000" stroke="none"/>
+<polygon points="63.417,144 81.867,144 77.817,159 59.367,159"/>
+<polyline points="70.617,159 70.617,162.45"/>
+<polygon points="70.617,165 69.667,162 71.567,162" fill="#000" stroke="none"/>
+<circle cx="70.617" cy="169" r="4"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="70.617" y="9.463" text-anchor="middle">void draw(const Board&amp;</text>
+<text x="70.617" y="14.331" text-anchor="middle">b, const std::string&amp; title)</text>
+<text x="68.817" y="22.397" text-anchor="end">{</text>
+<text x="70.617" y="32.897" text-anchor="middle">if (b.delayMs &gt; 0)</text>
+<text x="39.25" y="51.463" text-anchor="middle">std::cout &lt;&lt;</text>
+<text x="39.25" y="56.331" text-anchor="middle">&quot;\033[H\033[2J&quot;;</text>
+<text x="42.867" y="30.097" text-anchor="end">1</text>
+<text x="98.367" y="30.097" text-anchor="start">0</text>
+<text x="70.617" y="78.463" text-anchor="middle">std::cout &lt;&lt; title</text>
+<text x="70.617" y="83.331" text-anchor="middle">&lt;&lt; '\n' &lt;&lt; &quot; &quot;;</text>
+<text x="70.617" y="99.463" text-anchor="middle">for (int c = 0;</text>
+<text x="70.617" y="104.331" text-anchor="middle">c &lt; b.n; ++c)</text>
+<text x="70.617" y="120.463" text-anchor="middle">std::cout &lt;&lt; ' ' &lt;&lt;</text>
+<text x="70.617" y="125.331" text-anchor="middle">static_cast&lt;char&gt;('a' + c);</text>
+<text x="72.117" y="112.897" text-anchor="start">1</text>
+<text x="88.367" y="99.097" text-anchor="start">0</text>
+<text x="70.617" y="150.463" text-anchor="middle">std::cout</text>
+<text x="70.617" y="155.331" text-anchor="middle">&lt;&lt; '\n';</text>
+<text x="70.617" y="170.397" text-anchor="middle">А</text>
+</g>
+</svg>

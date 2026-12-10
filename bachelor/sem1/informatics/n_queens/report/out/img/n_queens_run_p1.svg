@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="94.983mm" height="203mm" viewBox="0 0 94.983 203">
+<title>run, лист 1 из 2</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="46.867" y="3" width="27.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="60.617,18 60.617,21.45"/>
+<polygon points="60.617,24 59.667,21 61.567,21" fill="#000" stroke="none"/>
+<rect x="49.367" y="24" width="22.5" height="15"/>
+<polyline points="60.617,39 60.617,42.45"/>
+<polygon points="60.617,45 59.667,42 61.567,42" fill="#000" stroke="none"/>
+<rect x="49.367" y="45" width="22.5" height="15"/>
+<polyline points="60.617,60 60.617,63.45"/>
+<polygon points="60.617,66 59.667,63 61.567,63" fill="#000" stroke="none"/>
+<rect x="49.367" y="66" width="22.5" height="15"/>
+<polyline points="60.617,81 60.617,84.45"/>
+<polygon points="60.617,87 59.667,84 61.567,84" fill="#000" stroke="none"/>
+<rect x="44.367" y="87" width="32.5" height="15"/>
+<polyline points="60.617,102 60.617,105.45"/>
+<polygon points="60.617,108 59.667,105 61.567,105" fill="#000" stroke="none"/>
+<rect x="44.367" y="108" width="32.5" height="15"/>
+<polyline points="60.617,123 60.617,126.45"/>
+<polygon points="60.617,129 59.667,126 61.567,126" fill="#000" stroke="none"/>
+<rect x="41.867" y="129" width="37.5" height="15"/>
+<polyline points="60.617,144 60.617,147.45"/>
+<polygon points="60.617,150 59.667,147 61.567,147" fill="#000" stroke="none"/>
+<rect x="41.867" y="150" width="37.5" height="15"/>
+<polyline points="60.617,165 60.617,168.45"/>
+<polygon points="60.617,171 59.667,168 61.567,168" fill="#000" stroke="none"/>
+<rect x="49.367" y="171" width="22.5" height="15"/>
+<line x1="52.067" y1="171" x2="52.067" y2="186"/>
+<line x1="69.167" y1="171" x2="69.167" y2="186"/>
+<polyline points="60.617,186 60.617,189.45"/>
+<polygon points="60.617,192 59.667,189 61.567,189" fill="#000" stroke="none"/>
+<circle cx="60.617" cy="196" r="4"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="60.617" y="9.463" text-anchor="middle">void run(int</text>
+<text x="60.617" y="14.331" text-anchor="middle">n, int delay)</text>
+<text x="58.817" y="22.397" text-anchor="end">{</text>
+<text x="60.617" y="32.897" text-anchor="middle">Board b;</text>
+<text x="60.617" y="53.897" text-anchor="middle">b.n = n;</text>
+<text x="60.617" y="72.463" text-anchor="middle">b.delayMs</text>
+<text x="60.617" y="77.331" text-anchor="middle">= delay;</text>
+<text x="60.617" y="93.463" text-anchor="middle">b.queen.assign(</text>
+<text x="60.617" y="98.331" text-anchor="middle">n, -1);</text>
+<text x="60.617" y="114.463" text-anchor="middle">b.column.assign(</text>
+<text x="60.617" y="119.331" text-anchor="middle">n, false);</text>
+<text x="60.617" y="135.463" text-anchor="middle">b.mainDiag.assign(</text>
+<text x="60.617" y="140.331" text-anchor="middle">2 * n - 1, false);</text>
+<text x="60.617" y="156.463" text-anchor="middle">b.sideDiag.assign(2</text>
+<text x="60.617" y="161.331" text-anchor="middle">* n - 1, false);</text>
+<text x="60.617" y="177.463" text-anchor="middle">solve(b,</text>
+<text x="60.617" y="182.331" text-anchor="middle">0);</text>
+<text x="60.617" y="197.397" text-anchor="middle">А</text>
+</g>
+</svg>

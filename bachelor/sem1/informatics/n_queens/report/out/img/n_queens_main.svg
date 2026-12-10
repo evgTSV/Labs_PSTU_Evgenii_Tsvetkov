@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="153.75mm" height="222mm" viewBox="0 0 153.75 222">
+<title>main</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="58.125" y="3" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="69.375,18 69.375,21.45"/>
+<polygon points="69.375,24 68.425,21 70.325,21" fill="#000" stroke="none"/>
+<rect x="58.125" y="24" width="22.5" height="15"/>
+<polyline points="69.375,39 69.375,42.45"/>
+<polygon points="69.375,45 68.425,42 70.325,42" fill="#000" stroke="none"/>
+<polygon points="47.175,45 95.625,45 91.575,60 43.125,60"/>
+<polyline points="69.375,60 69.375,63.45"/>
+<polygon points="69.375,66 68.425,63 70.325,63" fill="#000" stroke="none"/>
+<polygon points="47.175,66 95.625,66 91.575,81 43.125,81"/>
+<polyline points="69.375,81 69.375,84.45"/>
+<polygon points="69.375,87 68.425,84 70.325,84" fill="#000" stroke="none"/>
+<polygon points="69.375,87 80.625,94.5 69.375,102 58.125,94.5"/>
+<polygon points="7.05,108 55.5,108 51.45,123 3,123"/>
+<polygon points="72.3,108 150.75,108 146.7,123 68.25,123"/>
+<polyline points="109.5,123 109.5,126.45"/>
+<polygon points="109.5,129 108.55,126 110.45,126" fill="#000" stroke="none"/>
+<polygon points="82.3,129 140.75,129 136.7,144 78.25,144"/>
+<polyline points="109.5,144 109.5,147.45"/>
+<polygon points="109.5,150 108.55,147 110.45,147" fill="#000" stroke="none"/>
+<polygon points="109.5,150 120.75,157.5 109.5,165 98.25,157.5"/>
+<polygon points="65.55,171 114,171 109.95,186 61.5,186"/>
+<rect x="120" y="171" width="22.5" height="15"/>
+<line x1="122.7" y1="171" x2="122.7" y2="186"/>
+<line x1="139.8" y1="171" x2="139.8" y2="186"/>
+<polyline points="98.25,157.5 87.75,157.5 87.75,168.45"/>
+<polygon points="87.75,171 86.8,168 88.7,168" fill="#000" stroke="none"/>
+<polyline points="87.75,186 87.75,192 109.5,192"/>
+<polyline points="120.75,157.5 131.25,157.5 131.25,168.45"/>
+<polygon points="131.25,171 130.3,168 132.2,168" fill="#000" stroke="none"/>
+<polyline points="131.25,186 131.25,192 109.5,192"/>
+<polyline points="58.125,94.5 29.25,94.5 29.25,105.45"/>
+<polygon points="29.25,108 28.3,105 30.2,105" fill="#000" stroke="none"/>
+<polyline points="29.25,123 29.25,198 69.375,198"/>
+<polyline points="80.625,94.5 109.5,94.5 109.5,105.45"/>
+<polygon points="109.5,108 108.55,105 110.45,105" fill="#000" stroke="none"/>
+<polyline points="109.5,192 109.5,198 69.375,198"/>
+<polyline points="69.375,198 69.375,201.45"/>
+<polygon points="69.375,204 68.425,201 70.325,201" fill="#000" stroke="none"/>
+<rect x="58.125" y="204" width="22.5" height="15" rx="7.5" ry="7.5"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="69.375" y="11.897" text-anchor="middle">int main()</text>
+<text x="67.575" y="22.397" text-anchor="end">{</text>
+<text x="69.375" y="30.463" text-anchor="middle">int n = 0,</text>
+<text x="69.375" y="35.331" text-anchor="middle">delay = 0;</text>
+<text x="69.375" y="51.463" text-anchor="middle">std::cout &lt;&lt; &quot;Board size N</text>
+<text x="69.375" y="56.331" text-anchor="middle">(1..12): &quot; &lt;&lt; std::endl;</text>
+<text x="69.375" y="72.463" text-anchor="middle">bool ok = (std::cin &gt;&gt; n)</text>
+<text x="69.375" y="77.331" text-anchor="middle">&amp;&amp; n &gt;= 1 &amp;&amp; n &lt;= 12;</text>
+<text x="69.375" y="95.897" text-anchor="middle">if (!ok)</text>
+<text x="29.25" y="114.463" text-anchor="middle">std::cerr &lt;&lt; &quot;Expected an</text>
+<text x="29.25" y="119.331" text-anchor="middle">integer from 1 to 12.\n&quot;;</text>
+<text x="27.45" y="106.397" text-anchor="end">{</text>
+<text x="27.45" y="127.397" text-anchor="end">}</text>
+<text x="109.5" y="114.463" text-anchor="middle">std::cout &lt;&lt; &quot;Delay between steps, ms (0 -</text>
+<text x="109.5" y="119.331" text-anchor="middle">print steps one after another): &quot; &lt;&lt; std::endl;</text>
+<text x="109.5" y="135.463" text-anchor="middle">ok = (std::cin &gt;&gt; delay) &amp;&amp;</text>
+<text x="109.5" y="140.331" text-anchor="middle">delay &gt;= 0 &amp;&amp; delay &lt;= 5000;</text>
+<text x="109.5" y="158.897" text-anchor="middle">if (!ok)</text>
+<text x="87.75" y="177.463" text-anchor="middle">std::cerr &lt;&lt; &quot;Expected an</text>
+<text x="87.75" y="182.331" text-anchor="middle">integer from 0 to 5000.\n&quot;;</text>
+<text x="131.25" y="177.463" text-anchor="middle">run(n,</text>
+<text x="131.25" y="182.331" text-anchor="middle">delay);</text>
+<text x="96.75" y="156.097" text-anchor="end">1</text>
+<text x="122.25" y="156.097" text-anchor="start">0</text>
+<text x="107.7" y="106.397" text-anchor="end">{</text>
+<text x="107.7" y="196.397" text-anchor="end">}</text>
+<text x="56.625" y="93.097" text-anchor="end">1</text>
+<text x="82.125" y="93.097" text-anchor="start">0</text>
+<text x="67.575" y="202.397" text-anchor="end">}</text>
+<text x="69.375" y="210.463" text-anchor="middle">return ok</text>
+<text x="69.375" y="215.331" text-anchor="middle">? 0 : 1;</text>
+</g>
+</svg>

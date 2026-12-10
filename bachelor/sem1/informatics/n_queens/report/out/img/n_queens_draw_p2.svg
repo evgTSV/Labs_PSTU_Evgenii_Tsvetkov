@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="105.867mm" height="172mm" viewBox="0 0 105.867 172">
+<title>draw, лист 2 из 3</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<polygon points="58.867,17 82.367,17 86.867,24.5 82.367,32 58.867,32 54.367,24.5"/>
+<polygon points="50.917,38 94.367,38 90.317,53 46.867,53"/>
+<polyline points="70.617,53 70.617,56.45"/>
+<polygon points="70.617,59 69.667,56 71.567,56" fill="#000" stroke="none"/>
+<polygon points="58.867,59 82.367,59 86.867,66.5 82.367,74 58.867,74 54.367,66.5"/>
+<polygon points="55.917,80 89.367,80 85.317,95 51.867,95"/>
+<polyline points="70.617,74 70.617,77.45"/>
+<polygon points="70.617,80 69.667,77 71.567,77" fill="#000" stroke="none"/>
+<polyline points="70.617,95 70.617,101 46.367,101 46.367,66.5 51.817,66.5"/>
+<polygon points="54.367,66.5 51.367,67.45 51.367,65.55" fill="#000" stroke="none"/>
+<polyline points="86.867,66.5 94.367,66.5 94.367,104 70.617,104"/>
+<polyline points="70.617,104 70.617,107.45"/>
+<polygon points="70.617,110 69.667,107 71.567,107" fill="#000" stroke="none"/>
+<polygon points="63.417,110 81.867,110 77.817,125 59.367,125"/>
+<polyline points="70.617,32 70.617,35.45"/>
+<polygon points="70.617,38 69.667,35 71.567,35" fill="#000" stroke="none"/>
+<polyline points="70.617,125 70.617,131 41.367,131 41.367,24.5 51.817,24.5"/>
+<polygon points="54.367,24.5 51.367,25.45 51.367,23.55" fill="#000" stroke="none"/>
+<polyline points="86.867,24.5 100.367,24.5 100.367,134 70.617,134"/>
+<polyline points="70.617,134 70.617,137.45"/>
+<polygon points="70.617,140 69.667,137 71.567,137" fill="#000" stroke="none"/>
+<polygon points="63.417,140 81.867,140 77.817,155 59.367,155"/>
+<polyline points="70.617,155 70.617,158.45"/>
+<polygon points="70.617,161 69.667,158 71.567,158" fill="#000" stroke="none"/>
+<circle cx="70.617" cy="165" r="4"/>
+<circle cx="70.617" cy="7" r="4"/>
+<polyline points="70.617,11 70.617,14.45"/>
+<polygon points="70.617,17 69.667,14 71.567,14" fill="#000" stroke="none"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="70.617" y="23.463" text-anchor="middle">for (int r = 0;</text>
+<text x="70.617" y="28.331" text-anchor="middle">r &lt; b.n; ++r)</text>
+<text x="70.617" y="44.463" text-anchor="middle">std::cout &lt;&lt; (r + 1 &lt; 10</text>
+<text x="70.617" y="49.331" text-anchor="middle">? &quot; &quot; : &quot; &quot;) &lt;&lt; r + 1;</text>
+<text x="70.617" y="65.463" text-anchor="middle">for (int c = 0;</text>
+<text x="70.617" y="70.331" text-anchor="middle">c &lt; b.n; ++c)</text>
+<text x="70.617" y="86.463" text-anchor="middle">std::cout &lt;&lt; ' ' &lt;&lt;</text>
+<text x="70.617" y="91.331" text-anchor="middle">cellChar(b, r, c);</text>
+<text x="72.117" y="78.897" text-anchor="start">1</text>
+<text x="88.367" y="65.097" text-anchor="start">0</text>
+<text x="70.617" y="116.463" text-anchor="middle">std::cout</text>
+<text x="70.617" y="121.331" text-anchor="middle">&lt;&lt; '\n';</text>
+<text x="68.817" y="36.397" text-anchor="end">{</text>
+<text x="68.817" y="129.397" text-anchor="end">}</text>
+<text x="72.117" y="36.897" text-anchor="start">1</text>
+<text x="88.367" y="23.097" text-anchor="start">0</text>
+<text x="70.617" y="146.463" text-anchor="middle">std::cout</text>
+<text x="70.617" y="151.331" text-anchor="middle">&lt;&lt; '\n';</text>
+<text x="70.617" y="166.397" text-anchor="middle">Б</text>
+<text x="70.617" y="8.397" text-anchor="middle">А</text>
+</g>
+</svg>

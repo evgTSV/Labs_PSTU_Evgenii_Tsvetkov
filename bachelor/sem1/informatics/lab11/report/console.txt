@@ -1,0 +1,114 @@
+Number of elements: 5
+Enter 5 strings:
+Moscow
+Perm
+Kazan
+Omsk
+Tver
+Key to delete: Kazan
+Add before element number (1..5): 2
+Number of elements to add K: 2
+Enter 2 strings:
+Ufa
+Sochi
+
+===== Doubly linked list =====
+Created list:
+1. Moscow
+2. Perm
+3. Kazan
+4. Omsk
+5. Tver
+Backward: [Tver] [Omsk] [Kazan] [Perm] [Moscow]
+
+After deleting "Kazan":
+1. Moscow
+2. Perm
+3. Omsk
+4. Tver
+
+After adding 2 element(s) before number 2:
+1. Moscow
+2. Ufa
+3. Sochi
+4. Perm
+5. Omsk
+6. Tver
+
+Saved to list.txt and destroyed:
+List is empty
+
+Restored from list.txt:
+1. Moscow
+2. Ufa
+3. Sochi
+4. Perm
+5. Omsk
+6. Tver
+Backward: [Tver] [Omsk] [Perm] [Sochi] [Ufa] [Moscow]
+
+===== Stack (numbered from the top) =====
+Created stack:
+1. Tver
+2. Omsk
+3. Kazan
+4. Perm
+5. Moscow
+
+After deleting "Kazan":
+1. Tver
+2. Omsk
+3. Perm
+4. Moscow
+
+After adding 2 element(s) before number 2:
+1. Tver
+2. Ufa
+3. Sochi
+4. Omsk
+5. Perm
+6. Moscow
+
+Saved to stack.txt and destroyed:
+Stack is empty
+
+Restored from stack.txt:
+1. Tver
+2. Ufa
+3. Sochi
+4. Omsk
+5. Perm
+6. Moscow
+
+===== Queue (numbered from the front) =====
+Created queue:
+1. Moscow
+2. Perm
+3. Kazan
+4. Omsk
+5. Tver
+
+After deleting "Kazan":
+1. Moscow
+2. Perm
+3. Omsk
+4. Tver
+
+After adding 2 element(s) before number 2:
+1. Moscow
+2. Ufa
+3. Sochi
+4. Perm
+5. Omsk
+6. Tver
+
+Saved to queue.txt and destroyed:
+Queue is empty
+
+Restored from queue.txt:
+1. Moscow
+2. Ufa
+3. Sochi
+4. Perm
+5. Omsk
+6. Tver

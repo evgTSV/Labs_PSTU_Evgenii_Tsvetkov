@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="107.125mm" height="111mm" viewBox="0 0 107.125 111">
+<title>showStep</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="31.625" y="3" width="72.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="67.875,18 67.875,21.45"/>
+<polygon points="67.875,24 66.925,21 68.825,21" fill="#000" stroke="none"/>
+<polygon points="67.875,24 84.125,31.5 67.875,39 51.625,31.5"/>
+<rect x="33" y="45" width="22.5" height="15"/>
+<polyline points="44.25,60 44.25,63.45"/>
+<polygon points="44.25,66 43.3,63 45.2,63" fill="#000" stroke="none"/>
+<rect x="3" y="66" width="82.5" height="15"/>
+<line x1="5.7" y1="66" x2="5.7" y2="81"/>
+<line x1="82.8" y1="66" x2="82.8" y2="81"/>
+<polyline points="51.625,31.5 44.25,31.5 44.25,42.45"/>
+<polygon points="44.25,45 43.3,42 45.2,42" fill="#000" stroke="none"/>
+<polyline points="44.25,81 44.25,87 67.875,87"/>
+<polyline points="84.125,31.5 91.5,31.5 91.5,87 67.875,87"/>
+<polyline points="67.875,87 67.875,90.45"/>
+<polygon points="67.875,93 66.925,90 68.825,90" fill="#000" stroke="none"/>
+<rect x="56.625" y="93" width="22.5" height="15" rx="7.5" ry="7.5"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="67.875" y="9.463" text-anchor="middle">void showStep(Board&amp; b, const</text>
+<text x="67.875" y="14.331" text-anchor="middle">std::string&amp; action, int row, int col)</text>
+<text x="66.075" y="22.397" text-anchor="end">{</text>
+<text x="67.875" y="32.897" text-anchor="middle">if (b.trace)</text>
+<text x="44.25" y="53.897" text-anchor="middle">++b.step;</text>
+<text x="44.25" y="72.463" text-anchor="middle">draw(b, &quot;Step &quot; + std::to_string(b.step) + &quot;:</text>
+<text x="44.25" y="77.331" text-anchor="middle">&quot; + action + &quot; &quot; + cellName(row, col));</text>
+<text x="42.45" y="43.397" text-anchor="end">{</text>
+<text x="42.45" y="85.397" text-anchor="end">}</text>
+<text x="50.125" y="30.097" text-anchor="end">1</text>
+<text x="85.625" y="30.097" text-anchor="start">0</text>
+<text x="66.075" y="91.397" text-anchor="end">}</text>
+<text x="67.875" y="101.897" text-anchor="middle">Конец</text>
+</g>
+</svg>

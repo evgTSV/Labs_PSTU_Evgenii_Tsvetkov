@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="169.483mm" height="231mm" viewBox="0 0 169.483 231">
+<title>solve</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="49.183" y="3" width="42.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="70.433,18 70.433,21.45"/>
+<polygon points="70.433,24 69.483,21 71.383,21" fill="#000" stroke="none"/>
+<polygon points="70.433,24 91.683,31.5 70.433,39 49.183,31.5"/>
+<rect x="3" y="45" width="37.5" height="15"/>
+<line x1="5.7" y1="45" x2="5.7" y2="60"/>
+<line x1="37.8" y1="45" x2="37.8" y2="60"/>
+<polygon points="104.867,45 133.367,45 137.867,52.5 133.367,60 104.867,60 100.367,52.5"/>
+<polygon points="119.117,66 155.367,73.5 119.117,81 82.867,73.5"/>
+<rect x="61.5" y="87" width="32.5" height="15"/>
+<line x1="64.2" y1="87" x2="64.2" y2="102"/>
+<line x1="91.3" y1="87" x2="91.3" y2="102"/>
+<polyline points="77.75,102 77.75,105.45"/>
+<polygon points="77.75,108 76.8,105 78.7,105" fill="#000" stroke="none"/>
+<rect x="54" y="108" width="47.5" height="15"/>
+<line x1="56.7" y1="108" x2="56.7" y2="123"/>
+<line x1="98.8" y1="108" x2="98.8" y2="123"/>
+<polyline points="77.75,123 77.75,126.45"/>
+<polygon points="77.75,129 76.8,126 78.7,126" fill="#000" stroke="none"/>
+<rect x="64" y="129" width="27.5" height="15"/>
+<line x1="66.7" y1="129" x2="66.7" y2="144"/>
+<line x1="88.8" y1="129" x2="88.8" y2="144"/>
+<polyline points="77.75,144 77.75,147.45"/>
+<polygon points="77.75,150 76.8,147 78.7,147" fill="#000" stroke="none"/>
+<rect x="61.5" y="150" width="32.5" height="15"/>
+<line x1="64.2" y1="150" x2="64.2" y2="165"/>
+<line x1="91.3" y1="150" x2="91.3" y2="165"/>
+<polyline points="77.75,165 77.75,168.45"/>
+<polygon points="77.75,171 76.8,168 78.7,168" fill="#000" stroke="none"/>
+<rect x="51.5" y="171" width="52.5" height="15"/>
+<line x1="54.2" y1="171" x2="54.2" y2="186"/>
+<line x1="101.3" y1="171" x2="101.3" y2="186"/>
+<polyline points="82.867,73.5 77.75,73.5 77.75,84.45"/>
+<polygon points="77.75,87 76.8,84 78.7,84" fill="#000" stroke="none"/>
+<polyline points="77.75,186 77.75,192 119.117,192"/>
+<polyline points="155.367,73.5 160.483,73.5 160.483,192 119.117,192"/>
+<polyline points="119.117,60 119.117,63.45"/>
+<polygon points="119.117,66 118.167,63 120.067,63" fill="#000" stroke="none"/>
+<polyline points="119.117,192 119.117,198 46.5,198 46.5,52.5 97.817,52.5"/>
+<polygon points="100.367,52.5 97.367,53.45 97.367,51.55" fill="#000" stroke="none"/>
+<polyline points="137.867,52.5 165.483,52.5 165.483,201 119.117,201"/>
+<polyline points="49.183,31.5 21.75,31.5 21.75,42.45"/>
+<polygon points="21.75,45 20.8,42 22.7,42" fill="#000" stroke="none"/>
+<polyline points="21.75,60 21.75,207 70.433,207"/>
+<polyline points="91.683,31.5 119.117,31.5 119.117,42.45"/>
+<polygon points="119.117,45 118.167,42 120.067,42" fill="#000" stroke="none"/>
+<polyline points="119.117,201 119.117,207 70.433,207"/>
+<polyline points="70.433,207 70.433,210.45"/>
+<polygon points="70.433,213 69.483,210 71.383,210" fill="#000" stroke="none"/>
+<rect x="59.183" y="213" width="22.5" height="15" rx="7.5" ry="7.5"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="70.433" y="9.463" text-anchor="middle">void solve(Board&amp;</text>
+<text x="70.433" y="14.331" text-anchor="middle">b, int row)</text>
+<text x="68.633" y="22.397" text-anchor="end">{</text>
+<text x="70.433" y="32.897" text-anchor="middle">if (row == b.n)</text>
+<text x="21.75" y="51.463" text-anchor="middle">countSolution(b)</text>
+<text x="21.75" y="56.331" text-anchor="middle">;</text>
+<text x="19.95" y="43.397" text-anchor="end">{</text>
+<text x="19.95" y="64.397" text-anchor="end">}</text>
+<text x="119.117" y="51.463" text-anchor="middle">for (int col = 0;</text>
+<text x="119.117" y="56.331" text-anchor="middle">col &lt; b.n; ++col)</text>
+<text x="119.117" y="74.897" text-anchor="middle">if (!attacked(b, row, col))</text>
+<text x="77.75" y="93.463" text-anchor="middle">place(b, row,</text>
+<text x="77.75" y="98.331" text-anchor="middle">col, true);</text>
+<text x="77.75" y="114.463" text-anchor="middle">showStep(b, &quot;put</text>
+<text x="77.75" y="119.331" text-anchor="middle">queen on&quot;, row, col);</text>
+<text x="77.75" y="135.463" text-anchor="middle">solve(b,</text>
+<text x="77.75" y="140.331" text-anchor="middle">row + 1);</text>
+<text x="77.75" y="156.463" text-anchor="middle">place(b, row,</text>
+<text x="77.75" y="161.331" text-anchor="middle">col, false);</text>
+<text x="77.75" y="177.463" text-anchor="middle">showStep(b, &quot;take queen</text>
+<text x="77.75" y="182.331" text-anchor="middle">from&quot;, row, col);</text>
+<text x="75.95" y="85.397" text-anchor="end">{</text>
+<text x="75.95" y="190.397" text-anchor="end">}</text>
+<text x="81.367" y="72.097" text-anchor="end">1</text>
+<text x="156.867" y="72.097" text-anchor="start">0</text>
+<text x="117.317" y="64.397" text-anchor="end">{</text>
+<text x="117.317" y="196.397" text-anchor="end">}</text>
+<text x="120.617" y="64.897" text-anchor="start">1</text>
+<text x="139.367" y="51.097" text-anchor="start">0</text>
+<text x="117.317" y="43.397" text-anchor="end">{</text>
+<text x="117.317" y="205.397" text-anchor="end">}</text>
+<text x="47.683" y="30.097" text-anchor="end">1</text>
+<text x="93.183" y="30.097" text-anchor="start">0</text>
+<text x="68.633" y="211.397" text-anchor="end">}</text>
+<text x="70.433" y="221.897" text-anchor="middle">Конец</text>
+</g>
+</svg>

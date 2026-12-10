@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="84.983mm" height="132mm" viewBox="0 0 84.983 132">
+<title>countSolution</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="39.367" y="3" width="42.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="60.617,18 60.617,21.45"/>
+<polygon points="60.617,24 59.667,21 61.567,21" fill="#000" stroke="none"/>
+<rect x="46.867" y="24" width="27.5" height="15"/>
+<polyline points="60.617,39 60.617,42.45"/>
+<polygon points="60.617,45 59.667,42 61.567,42" fill="#000" stroke="none"/>
+<polygon points="60.617,45 76.867,52.5 60.617,60 44.367,52.5"/>
+<rect x="3" y="66" width="72.5" height="15"/>
+<line x1="5.7" y1="66" x2="5.7" y2="81"/>
+<line x1="72.8" y1="66" x2="72.8" y2="81"/>
+<polyline points="39.25,81 39.25,84.45"/>
+<polygon points="39.25,87 38.3,84 40.2,84" fill="#000" stroke="none"/>
+<rect x="28" y="87" width="22.5" height="15"/>
+<polyline points="44.367,52.5 39.25,52.5 39.25,63.45"/>
+<polygon points="39.25,66 38.3,63 40.2,63" fill="#000" stroke="none"/>
+<polyline points="39.25,102 39.25,108 60.617,108"/>
+<polyline points="76.867,52.5 81.983,52.5 81.983,108 60.617,108"/>
+<polyline points="60.617,108 60.617,111.45"/>
+<polygon points="60.617,114 59.667,111 61.567,111" fill="#000" stroke="none"/>
+<rect x="49.367" y="114" width="22.5" height="15" rx="7.5" ry="7.5"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="60.617" y="9.463" text-anchor="middle">void countSolution(</text>
+<text x="60.617" y="14.331" text-anchor="middle">Board&amp; b)</text>
+<text x="58.817" y="22.397" text-anchor="end">{</text>
+<text x="60.617" y="32.897" text-anchor="middle">++b.solutions;</text>
+<text x="60.617" y="53.897" text-anchor="middle">if (b.trace)</text>
+<text x="39.25" y="72.463" text-anchor="middle">draw(b, &quot;Solution found after &quot; +</text>
+<text x="39.25" y="77.331" text-anchor="middle">std::to_string(b.step) + &quot; steps&quot;);</text>
+<text x="39.25" y="93.463" text-anchor="middle">b.trace =</text>
+<text x="39.25" y="98.331" text-anchor="middle">false;</text>
+<text x="37.45" y="64.397" text-anchor="end">{</text>
+<text x="37.45" y="106.397" text-anchor="end">}</text>
+<text x="42.867" y="51.097" text-anchor="end">1</text>
+<text x="78.367" y="51.097" text-anchor="start">0</text>
+<text x="58.817" y="112.397" text-anchor="end">}</text>
+<text x="60.617" y="122.897" text-anchor="middle">Конец</text>
+</g>
+</svg>

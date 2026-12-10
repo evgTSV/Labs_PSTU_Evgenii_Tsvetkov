@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="94.983mm" height="104mm" viewBox="0 0 94.983 104">
+<title>run, лист 2 из 2</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<polygon points="60.617,17 86.867,24.5 60.617,32 34.367,24.5"/>
+<polygon points="7.05,38 55.5,38 51.45,53 3,53"/>
+<polyline points="34.367,24.5 29.25,24.5 29.25,35.45"/>
+<polygon points="29.25,38 28.3,35 30.2,35" fill="#000" stroke="none"/>
+<polyline points="29.25,53 29.25,59 60.617,59"/>
+<polyline points="86.867,24.5 91.983,24.5 91.983,59 60.617,59"/>
+<polyline points="60.617,59 60.617,62.45"/>
+<polygon points="60.617,65 59.667,62 61.567,62" fill="#000" stroke="none"/>
+<polygon points="33.417,65 91.867,65 87.817,80 29.367,80"/>
+<polyline points="60.617,80 60.617,83.45"/>
+<polygon points="60.617,86 59.667,83 61.567,83" fill="#000" stroke="none"/>
+<rect x="49.367" y="86" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<circle cx="60.617" cy="7" r="4"/>
+<polyline points="60.617,11 60.617,14.45"/>
+<polygon points="60.617,17 59.667,14 61.567,14" fill="#000" stroke="none"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="60.617" y="25.897" text-anchor="middle">if (b.solutions == 0)</text>
+<text x="29.25" y="44.463" text-anchor="middle">std::cout &lt;&lt; &quot;No solution,</text>
+<text x="29.25" y="49.331" text-anchor="middle">steps: &quot; &lt;&lt; b.step &lt;&lt; '\n';</text>
+<text x="32.867" y="23.097" text-anchor="end">1</text>
+<text x="88.367" y="23.097" text-anchor="start">0</text>
+<text x="60.617" y="71.463" text-anchor="middle">std::cout &lt;&lt; &quot;Total solutions: &quot;</text>
+<text x="60.617" y="76.331" text-anchor="middle">&lt;&lt; b.solutions &lt;&lt; '\n';</text>
+<text x="58.817" y="84.397" text-anchor="end">}</text>
+<text x="60.617" y="94.897" text-anchor="middle">Конец</text>
+<text x="60.617" y="8.397" text-anchor="middle">А</text>
+</g>
+</svg>

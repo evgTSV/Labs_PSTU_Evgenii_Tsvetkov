@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="105.867mm" height="104mm" viewBox="0 0 105.867 104">
+<title>draw, лист 3 из 3</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<polygon points="70.617,17 96.867,24.5 70.617,32 44.367,24.5"/>
+<polygon points="24.55,38 58,38 53.95,53 20.5,53"/>
+<polyline points="39.25,53 39.25,56.45"/>
+<polygon points="39.25,59 38.3,56 40.2,56" fill="#000" stroke="none"/>
+<rect x="3" y="59" width="72.5" height="15"/>
+<polyline points="44.367,24.5 39.25,24.5 39.25,35.45"/>
+<polygon points="39.25,38 38.3,35 40.2,35" fill="#000" stroke="none"/>
+<polyline points="39.25,74 39.25,80 70.617,80"/>
+<polyline points="96.867,24.5 101.983,24.5 101.983,80 70.617,80"/>
+<polyline points="70.617,80 70.617,83.45"/>
+<polygon points="70.617,86 69.667,83 71.567,83" fill="#000" stroke="none"/>
+<rect x="59.367" y="86" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<circle cx="70.617" cy="7" r="4"/>
+<polyline points="70.617,11 70.617,14.45"/>
+<polygon points="70.617,17 69.667,14 71.567,14" fill="#000" stroke="none"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="70.617" y="25.897" text-anchor="middle">if (b.delayMs &gt; 0)</text>
+<text x="39.25" y="46.897" text-anchor="middle">std::cout.flush();</text>
+<text x="39.25" y="65.463" text-anchor="middle">std::this_thread::sleep_for(</text>
+<text x="39.25" y="70.331" text-anchor="middle">std::chrono::milliseconds(b.delayMs));</text>
+<text x="37.45" y="36.397" text-anchor="end">{</text>
+<text x="37.45" y="78.397" text-anchor="end">}</text>
+<text x="42.867" y="23.097" text-anchor="end">1</text>
+<text x="98.367" y="23.097" text-anchor="start">0</text>
+<text x="68.817" y="84.397" text-anchor="end">}</text>
+<text x="70.617" y="94.897" text-anchor="middle">Конец</text>
+<text x="70.617" y="8.397" text-anchor="middle">Б</text>
+</g>
+</svg>

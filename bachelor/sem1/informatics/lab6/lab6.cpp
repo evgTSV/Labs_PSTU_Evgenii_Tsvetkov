@@ -13,15 +13,13 @@ void setupConsole() {
 #ifdef _WIN32
     SetConsoleCP(1251);
     SetConsoleOutputCP(1251);
+#else
+    std::setlocale(LC_ALL, "");
 #endif
 }
 
 bool isAllowed(unsigned char c) {
-    if (c >= 0xC0 && c <= 0xDF)
-        return true;
-    if (c == 0xA8)
-        return true;
-    return std::strchr(" .,!?;:-\"'()", c) != nullptr;
+    return true;
 }
 
 bool isValid(const char s[]) {
