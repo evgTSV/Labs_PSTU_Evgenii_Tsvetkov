@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="78.5mm" height="99mm" viewBox="0 0 78.5 99">
+<title>report</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="8" y="3" width="62.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="39.25,18 39.25,21.45"/>
+<polygon points="39.25,24 38.3,21 40.2,21" fill="#000" stroke="none"/>
+<rect x="23" y="24" width="32.5" height="15"/>
+<polyline points="39.25,39 39.25,42.45"/>
+<polygon points="39.25,45 38.3,42 40.2,42" fill="#000" stroke="none"/>
+<polygon points="7.05,45 75.5,45 71.45,75 3,75"/>
+<polyline points="39.25,75 39.25,78.45"/>
+<polygon points="39.25,81 38.3,78 40.2,78" fill="#000" stroke="none"/>
+<rect x="28" y="81" width="22.5" height="15" rx="7.5" ry="7.5"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="39.25" y="9.463" text-anchor="middle">void report(const std::string&amp;</text>
+<text x="39.25" y="14.331" text-anchor="middle">method, double root, int steps)</text>
+<text x="37.45" y="22.397" text-anchor="end">{</text>
+<text x="39.25" y="30.463" text-anchor="middle">const double</text>
+<text x="39.25" y="35.331" text-anchor="middle">exact = 1.3077;</text>
+<text x="39.25" y="51.66" text-anchor="middle">std::cout &lt;&lt; method &lt;&lt; &quot;: x = &quot; &lt;&lt;</text>
+<text x="39.25" y="56.529" text-anchor="middle">root &lt;&lt; &quot;, steps = &quot; &lt;&lt; steps &lt;&lt; &quot;\n</text>
+<text x="39.25" y="61.397" text-anchor="middle">F(x) = &quot; &lt;&lt; std::scientific &lt;&lt; F(root)</text>
+<text x="39.25" y="66.265" text-anchor="middle">&lt;&lt; &quot;, |x - 1.3077| = &quot; &lt;&lt; std::fabs(root</text>
+<text x="39.25" y="71.134" text-anchor="middle">- exact) &lt;&lt; std::fixed &lt;&lt; &quot;\n\n&quot;;</text>
+<text x="37.45" y="79.397" text-anchor="end">}</text>
+<text x="39.25" y="89.897" text-anchor="middle">Конец</text>
+</g>
+</svg>

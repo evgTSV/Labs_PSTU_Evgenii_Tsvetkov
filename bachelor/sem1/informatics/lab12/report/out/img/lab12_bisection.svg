@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="102.233mm" height="204mm" viewBox="0 0 102.233 204">
+<title>bisection</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="14.367" y="3" width="72.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="50.617,18 50.617,21.45"/>
+<polygon points="50.617,24 49.667,21 51.567,21" fill="#000" stroke="none"/>
+<rect x="39.367" y="24" width="22.5" height="15"/>
+<polyline points="50.617,39 50.617,42.45"/>
+<polygon points="50.617,45 49.667,42 51.567,42" fill="#000" stroke="none"/>
+<polygon points="38.867,45 62.367,45 66.867,52.5 62.367,60 38.867,60 34.367,52.5"/>
+<rect x="39.367" y="66" width="22.5" height="15"/>
+<polyline points="50.617,81 50.617,84.45"/>
+<polygon points="50.617,87 49.667,84 51.567,84" fill="#000" stroke="none"/>
+<rect x="39.367" y="87" width="22.5" height="15"/>
+<polyline points="50.617,102 50.617,105.45"/>
+<polygon points="50.617,108 49.667,105 51.567,105" fill="#000" stroke="none"/>
+<rect x="36.867" y="108" width="27.5" height="15"/>
+<line x1="39.567" y1="108" x2="39.567" y2="123"/>
+<line x1="61.667" y1="108" x2="61.667" y2="123"/>
+<polyline points="50.617,123 50.617,126.45"/>
+<polygon points="50.617,129 49.667,126 51.567,126" fill="#000" stroke="none"/>
+<polygon points="50.617,129 76.867,136.5 50.617,144 24.367,136.5"/>
+<rect x="8" y="150" width="22.5" height="15"/>
+<rect x="70.733" y="150" width="22.5" height="15"/>
+<polyline points="24.367,136.5 19.25,136.5 19.25,147.45"/>
+<polygon points="19.25,150 18.3,147 20.2,147" fill="#000" stroke="none"/>
+<polyline points="19.25,165 19.25,171 50.617,171"/>
+<polyline points="76.867,136.5 81.983,136.5 81.983,147.45"/>
+<polygon points="81.983,150 81.033,147 82.933,147" fill="#000" stroke="none"/>
+<polyline points="81.983,165 81.983,171 50.617,171"/>
+<polyline points="50.617,60 50.617,63.45"/>
+<polygon points="50.617,66 49.667,63 51.567,63" fill="#000" stroke="none"/>
+<polyline points="50.617,171 50.617,177 3,177 3,52.5 31.817,52.5"/>
+<polygon points="34.367,52.5 31.367,53.45 31.367,51.55" fill="#000" stroke="none"/>
+<polyline points="66.867,52.5 98.233,52.5 98.233,180 50.617,180"/>
+<polyline points="50.617,180 50.617,183.45"/>
+<polygon points="50.617,186 49.667,183 51.567,183" fill="#000" stroke="none"/>
+<rect x="39.367" y="186" width="22.5" height="15" rx="7.5" ry="7.5"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="50.617" y="9.463" text-anchor="middle">double bisection(Func f, double a,</text>
+<text x="50.617" y="14.331" text-anchor="middle">double b, double eps, int&amp; steps)</text>
+<text x="48.817" y="22.397" text-anchor="end">{</text>
+<text x="50.617" y="32.897" text-anchor="middle">steps = 0;</text>
+<text x="50.617" y="51.463" text-anchor="middle">while (b - a</text>
+<text x="50.617" y="56.331" text-anchor="middle">&gt;= eps)</text>
+<text x="50.617" y="72.463" text-anchor="middle">double c =</text>
+<text x="50.617" y="77.331" text-anchor="middle">(a + b) / 2;</text>
+<text x="50.617" y="95.897" text-anchor="middle">++steps;</text>
+<text x="50.617" y="114.463" text-anchor="middle">printStep(</text>
+<text x="50.617" y="119.331" text-anchor="middle">steps, c);</text>
+<text x="50.617" y="137.897" text-anchor="middle">if (f(a) * f(c) &lt;= 0)</text>
+<text x="19.25" y="158.897" text-anchor="middle">b = c;</text>
+<text x="81.983" y="158.897" text-anchor="middle">a = c;</text>
+<text x="22.867" y="135.097" text-anchor="end">1</text>
+<text x="78.367" y="135.097" text-anchor="start">0</text>
+<text x="48.817" y="64.397" text-anchor="end">{</text>
+<text x="48.817" y="175.397" text-anchor="end">}</text>
+<text x="52.117" y="64.897" text-anchor="start">1</text>
+<text x="68.367" y="51.097" text-anchor="start">0</text>
+<text x="48.817" y="184.397" text-anchor="end">}</text>
+<text x="50.617" y="192.463" text-anchor="middle">return (a</text>
+<text x="50.617" y="197.331" text-anchor="middle">+ b) / 2;</text>
+</g>
+</svg>

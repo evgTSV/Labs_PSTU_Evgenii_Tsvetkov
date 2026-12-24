@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="43.5mm" height="126mm" viewBox="0 0 43.5 126">
+<title>main</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="10.5" y="3" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="21.75,18 21.75,21.45"/>
+<polygon points="21.75,24 20.8,21 22.7,21" fill="#000" stroke="none"/>
+<rect x="3" y="24" width="37.5" height="15"/>
+<line x1="5.7" y1="24" x2="5.7" y2="39"/>
+<line x1="37.8" y1="24" x2="37.8" y2="39"/>
+<polyline points="21.75,39 21.75,42.45"/>
+<polygon points="21.75,45 20.8,42 22.7,42" fill="#000" stroke="none"/>
+<rect x="3" y="45" width="37.5" height="15"/>
+<line x1="5.7" y1="45" x2="5.7" y2="60"/>
+<line x1="37.8" y1="45" x2="37.8" y2="60"/>
+<polyline points="21.75,60 21.75,63.45"/>
+<polygon points="21.75,66 20.8,63 22.7,63" fill="#000" stroke="none"/>
+<rect x="3" y="66" width="37.5" height="15"/>
+<line x1="5.7" y1="66" x2="5.7" y2="81"/>
+<line x1="37.8" y1="66" x2="37.8" y2="81"/>
+<polyline points="21.75,81 21.75,84.45"/>
+<polygon points="21.75,87 20.8,84 22.7,84" fill="#000" stroke="none"/>
+<rect x="3" y="87" width="37.5" height="15"/>
+<line x1="5.7" y1="87" x2="5.7" y2="102"/>
+<line x1="37.8" y1="87" x2="37.8" y2="102"/>
+<polyline points="21.75,102 21.75,105.45"/>
+<polygon points="21.75,108 20.8,105 22.7,105" fill="#000" stroke="none"/>
+<rect x="10.5" y="108" width="22.5" height="15" rx="7.5" ry="7.5"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="21.75" y="11.897" text-anchor="middle">int main()</text>
+<text x="19.95" y="22.397" text-anchor="end">{</text>
+<text x="21.75" y="32.897" text-anchor="middle">demoDefaults();</text>
+<text x="21.75" y="53.897" text-anchor="middle">demoVariadic();</text>
+<text x="21.75" y="74.897" text-anchor="middle">demoRemove();</text>
+<text x="21.75" y="95.897" text-anchor="middle">demoEquation();</text>
+<text x="19.95" y="106.397" text-anchor="end">}</text>
+<text x="21.75" y="116.897" text-anchor="middle">return 0;</text>
+</g>
+</svg>

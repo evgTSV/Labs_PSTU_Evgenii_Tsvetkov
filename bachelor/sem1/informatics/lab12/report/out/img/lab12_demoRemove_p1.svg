@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="68.5mm" height="224mm" viewBox="0 0 68.5 224">
+<title>demoRemove, лист 1 из 3</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="15.5" y="3" width="37.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="34.25,18 34.25,21.45"/>
+<polygon points="34.25,24 33.3,21 35.2,21" fill="#000" stroke="none"/>
+<polygon points="7.05,24 65.5,24 61.45,39 3,39"/>
+<polyline points="34.25,39 34.25,42.45"/>
+<polygon points="34.25,45 33.3,42 35.2,42" fill="#000" stroke="none"/>
+<rect x="8" y="45" width="52.5" height="15"/>
+<line x1="10.7" y1="45" x2="10.7" y2="60"/>
+<line x1="57.8" y1="45" x2="57.8" y2="60"/>
+<polyline points="34.25,60 34.25,63.45"/>
+<polygon points="34.25,66 33.3,63 35.2,63" fill="#000" stroke="none"/>
+<rect x="10.5" y="66" width="47.5" height="15"/>
+<line x1="13.2" y1="66" x2="13.2" y2="81"/>
+<line x1="55.3" y1="66" x2="55.3" y2="81"/>
+<polyline points="34.25,81 34.25,84.45"/>
+<polygon points="34.25,87 33.3,84 35.2,84" fill="#000" stroke="none"/>
+<rect x="18" y="87" width="32.5" height="15"/>
+<line x1="20.7" y1="87" x2="20.7" y2="102"/>
+<line x1="47.8" y1="87" x2="47.8" y2="102"/>
+<polyline points="34.25,102 34.25,105.45"/>
+<polygon points="34.25,108 33.3,105 35.2,105" fill="#000" stroke="none"/>
+<rect x="10.5" y="108" width="47.5" height="15"/>
+<line x1="13.2" y1="108" x2="13.2" y2="123"/>
+<line x1="55.3" y1="108" x2="55.3" y2="123"/>
+<polyline points="34.25,123 34.25,126.45"/>
+<polygon points="34.25,129 33.3,126 35.2,126" fill="#000" stroke="none"/>
+<rect x="13" y="129" width="42.5" height="15"/>
+<line x1="15.7" y1="129" x2="15.7" y2="144"/>
+<line x1="52.8" y1="129" x2="52.8" y2="144"/>
+<polyline points="34.25,144 34.25,147.45"/>
+<polygon points="34.25,150 33.3,147 35.2,147" fill="#000" stroke="none"/>
+<rect x="18" y="150" width="32.5" height="15"/>
+<line x1="20.7" y1="150" x2="20.7" y2="165"/>
+<line x1="47.8" y1="150" x2="47.8" y2="165"/>
+<polyline points="34.25,165 34.25,168.45"/>
+<polygon points="34.25,171 33.3,168 35.2,168" fill="#000" stroke="none"/>
+<rect x="3" y="171" width="62.5" height="15"/>
+<line x1="5.7" y1="171" x2="5.7" y2="186"/>
+<line x1="62.8" y1="171" x2="62.8" y2="186"/>
+<polyline points="34.25,186 34.25,189.45"/>
+<polygon points="34.25,192 33.3,189 35.2,189" fill="#000" stroke="none"/>
+<rect x="10.5" y="192" width="47.5" height="15"/>
+<line x1="13.2" y1="192" x2="13.2" y2="207"/>
+<line x1="55.3" y1="192" x2="55.3" y2="207"/>
+<polyline points="34.25,207 34.25,210.45"/>
+<polygon points="34.25,213 33.3,210 35.2,210" fill="#000" stroke="none"/>
+<circle cx="34.25" cy="217" r="4"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="34.25" y="9.463" text-anchor="middle">void</text>
+<text x="34.25" y="14.331" text-anchor="middle">demoRemove()</text>
+<text x="32.45" y="22.397" text-anchor="end">{</text>
+<text x="34.25" y="30.463" text-anchor="middle">std::cout &lt;&lt; &quot;\n3. Overloaded</text>
+<text x="34.25" y="35.331" text-anchor="middle">functions: remove by key\n&quot;;</text>
+<text x="34.25" y="51.463" text-anchor="middle">char* c = makeArray({'k',</text>
+<text x="34.25" y="56.331" text-anchor="middle">'e', 'y', 'b', 'o', 'a', 'r', 'd'});</text>
+<text x="34.25" y="72.463" text-anchor="middle">int nc = removeKey(c,</text>
+<text x="34.25" y="77.331" text-anchor="middle">8, 'b');</text>
+<text x="34.25" y="93.463" text-anchor="middle">printArray(c,</text>
+<text x="34.25" y="98.331" text-anchor="middle">nc);</text>
+<text x="34.25" y="114.463" text-anchor="middle">int* i = makeArray({4,</text>
+<text x="34.25" y="119.331" text-anchor="middle">-2, 7, 0, 7, 3});</text>
+<text x="34.25" y="135.463" text-anchor="middle">int ni =</text>
+<text x="34.25" y="140.331" text-anchor="middle">removeKey(i, 6, 7);</text>
+<text x="34.25" y="156.463" text-anchor="middle">printArray(i,</text>
+<text x="34.25" y="161.331" text-anchor="middle">ni);</text>
+<text x="34.25" y="177.463" text-anchor="middle">double* d = makeArray({1.5,</text>
+<text x="34.25" y="182.331" text-anchor="middle">2.25, -0.5, 3.75});</text>
+<text x="34.25" y="198.463" text-anchor="middle">int nd = removeKey(d,</text>
+<text x="34.25" y="203.331" text-anchor="middle">4, 2.25);</text>
+<text x="34.25" y="218.397" text-anchor="middle">А</text>
+</g>
+</svg>

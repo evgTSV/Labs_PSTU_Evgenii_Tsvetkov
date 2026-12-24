@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="68.5mm" height="135mm" viewBox="0 0 68.5 135">
+<title>makeArray</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="3" y="3" width="62.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="34.25,18 34.25,21.45"/>
+<polygon points="34.25,24 33.3,21 35.2,21" fill="#000" stroke="none"/>
+<rect x="18" y="24" width="32.5" height="15"/>
+<polyline points="34.25,39 34.25,42.45"/>
+<polygon points="34.25,45 33.3,42 35.2,42" fill="#000" stroke="none"/>
+<rect x="23" y="45" width="22.5" height="15"/>
+<polyline points="34.25,60 34.25,63.45"/>
+<polygon points="34.25,66 33.3,63 35.2,63" fill="#000" stroke="none"/>
+<polygon points="22.5,66 46,66 50.5,73.5 46,81 22.5,81 18,73.5"/>
+<rect x="23" y="87" width="22.5" height="15"/>
+<polyline points="34.25,81 34.25,84.45"/>
+<polygon points="34.25,87 33.3,84 35.2,84" fill="#000" stroke="none"/>
+<polyline points="34.25,102 34.25,108 10,108 10,73.5 15.45,73.5"/>
+<polygon points="18,73.5 15,74.45 15,72.55" fill="#000" stroke="none"/>
+<polyline points="50.5,73.5 55.5,73.5 55.5,111 34.25,111"/>
+<polyline points="34.25,111 34.25,114.45"/>
+<polygon points="34.25,117 33.3,114 35.2,114" fill="#000" stroke="none"/>
+<rect x="23" y="117" width="22.5" height="15" rx="7.5" ry="7.5"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="34.25" y="9.463" text-anchor="middle">T* makeArray(</text>
+<text x="34.25" y="14.331" text-anchor="middle">std::initializer_list&lt;T&gt; values)</text>
+<text x="32.45" y="22.397" text-anchor="end">{</text>
+<text x="34.25" y="30.463" text-anchor="middle">T* a = new</text>
+<text x="34.25" y="35.331" text-anchor="middle">T[values.size()];</text>
+<text x="34.25" y="53.897" text-anchor="middle">int i = 0;</text>
+<text x="34.25" y="72.463" text-anchor="middle">for (T v :</text>
+<text x="34.25" y="77.331" text-anchor="middle">values)</text>
+<text x="34.25" y="95.897" text-anchor="middle">a[i++] = v;</text>
+<text x="35.75" y="85.897" text-anchor="start">1</text>
+<text x="52" y="72.097" text-anchor="start">0</text>
+<text x="32.45" y="115.397" text-anchor="end">}</text>
+<text x="34.25" y="125.897" text-anchor="middle">return a;</text>
+</g>
+</svg>

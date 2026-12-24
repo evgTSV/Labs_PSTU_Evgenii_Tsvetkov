@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="110.983mm" height="230mm" viewBox="0 0 110.983 230">
+<title>maxOnEvenPlaces</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="34.367" y="3" width="52.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="60.617,18 60.617,21.45"/>
+<polygon points="60.617,24 59.667,21 61.567,21" fill="#000" stroke="none"/>
+<rect x="49.367" y="24" width="22.5" height="15"/>
+<polyline points="60.617,39 60.617,42.45"/>
+<polygon points="60.617,45 59.667,42 61.567,42" fill="#000" stroke="none"/>
+<rect x="46.867" y="45" width="27.5" height="15"/>
+<polyline points="60.617,60 60.617,63.45"/>
+<polygon points="60.617,66 59.667,63 61.567,63" fill="#000" stroke="none"/>
+<rect x="29.367" y="66" width="62.5" height="15"/>
+<polyline points="60.617,81 60.617,84.45"/>
+<polygon points="60.617,87 59.667,84 61.567,84" fill="#000" stroke="none"/>
+<polygon points="38.867,87 82.367,87 86.867,94.5 82.367,102 38.867,102 34.367,94.5"/>
+<rect x="44.367" y="108" width="32.5" height="15"/>
+<polyline points="60.617,123 60.617,126.45"/>
+<polygon points="60.617,129 59.667,126 61.567,126" fill="#000" stroke="none"/>
+<polygon points="60.617,129 96.867,139 60.617,149 24.367,139"/>
+<rect x="8" y="155" width="22.5" height="15"/>
+<polyline points="24.367,139 19.25,139 19.25,152.45"/>
+<polygon points="19.25,155 18.3,152 20.2,152" fill="#000" stroke="none"/>
+<polyline points="19.25,170 19.25,176 60.617,176"/>
+<polyline points="96.867,139 101.983,139 101.983,176 60.617,176"/>
+<polyline points="60.617,102 60.617,105.45"/>
+<polygon points="60.617,108 59.667,105 61.567,105" fill="#000" stroke="none"/>
+<polyline points="60.617,176 60.617,182 3,182 3,94.5 31.817,94.5"/>
+<polygon points="34.367,94.5 31.367,95.45 31.367,93.55" fill="#000" stroke="none"/>
+<polyline points="86.867,94.5 106.983,94.5 106.983,185 60.617,185"/>
+<polyline points="60.617,185 60.617,188.45"/>
+<polygon points="60.617,191 59.667,188 61.567,188" fill="#000" stroke="none"/>
+<rect x="49.367" y="191" width="22.5" height="15"/>
+<polyline points="60.617,206 60.617,209.45"/>
+<polygon points="60.617,212 59.667,209 61.567,209" fill="#000" stroke="none"/>
+<rect x="49.367" y="212" width="22.5" height="15" rx="7.5" ry="7.5"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="60.617" y="9.463" text-anchor="middle">int maxOnEvenPlaces(int</text>
+<text x="60.617" y="14.331" text-anchor="middle">count, ...)</text>
+<text x="58.817" y="22.397" text-anchor="end">{</text>
+<text x="60.617" y="30.463" text-anchor="middle">va_list</text>
+<text x="60.617" y="35.331" text-anchor="middle">args;</text>
+<text x="60.617" y="51.463" text-anchor="middle">va_start(args,</text>
+<text x="60.617" y="56.331" text-anchor="middle">count);</text>
+<text x="60.617" y="72.463" text-anchor="middle">int result =</text>
+<text x="60.617" y="77.331" text-anchor="middle">std::numeric_limits&lt;int&gt;::min();</text>
+<text x="60.617" y="93.463" text-anchor="middle">for (int place = 1; place</text>
+<text x="60.617" y="98.331" text-anchor="middle">&lt;= count; ++place)</text>
+<text x="60.617" y="114.463" text-anchor="middle">int value =</text>
+<text x="60.617" y="119.331" text-anchor="middle">va_arg(args, int);</text>
+<text x="60.617" y="137.963" text-anchor="middle">if (place % 2 == 0</text>
+<text x="60.617" y="142.831" text-anchor="middle">&amp;&amp; value &gt; result)</text>
+<text x="19.25" y="161.463" text-anchor="middle">result =</text>
+<text x="19.25" y="166.331" text-anchor="middle">value;</text>
+<text x="22.867" y="137.597" text-anchor="end">1</text>
+<text x="98.367" y="137.597" text-anchor="start">0</text>
+<text x="58.817" y="106.397" text-anchor="end">{</text>
+<text x="58.817" y="180.397" text-anchor="end">}</text>
+<text x="62.117" y="106.897" text-anchor="start">1</text>
+<text x="88.367" y="93.097" text-anchor="start">0</text>
+<text x="60.617" y="197.463" text-anchor="middle">va_end(</text>
+<text x="60.617" y="202.331" text-anchor="middle">args);</text>
+<text x="58.817" y="210.397" text-anchor="end">}</text>
+<text x="60.617" y="218.463" text-anchor="middle">return</text>
+<text x="60.617" y="223.331" text-anchor="middle">result;</text>
+</g>
+</svg>

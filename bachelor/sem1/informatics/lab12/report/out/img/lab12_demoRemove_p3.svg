@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="68.5mm" height="119mm" viewBox="0 0 68.5 119">
+<title>demoRemove, лист 3 из 3</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="18" y="17" width="32.5" height="15"/>
+<line x1="20.7" y1="17" x2="20.7" y2="32"/>
+<line x1="47.8" y1="17" x2="47.8" y2="32"/>
+<polyline points="34.25,32 34.25,35.45"/>
+<polygon points="34.25,38 33.3,35 35.2,35" fill="#000" stroke="none"/>
+<rect x="23" y="38" width="22.5" height="15"/>
+<polyline points="34.25,53 34.25,56.45"/>
+<polygon points="34.25,59 33.3,56 35.2,56" fill="#000" stroke="none"/>
+<rect x="23" y="59" width="22.5" height="15"/>
+<polyline points="34.25,74 34.25,77.45"/>
+<polygon points="34.25,80 33.3,77 35.2,77" fill="#000" stroke="none"/>
+<rect x="23" y="80" width="22.5" height="15"/>
+<polyline points="34.25,95 34.25,98.45"/>
+<polygon points="34.25,101 33.3,98 35.2,98" fill="#000" stroke="none"/>
+<rect x="23" y="101" width="22.5" height="15" rx="7.5" ry="7.5"/>
+<circle cx="34.25" cy="7" r="4"/>
+<polyline points="34.25,11 34.25,14.45"/>
+<polygon points="34.25,17 33.3,14 35.2,14" fill="#000" stroke="none"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="34.25" y="23.463" text-anchor="middle">printArray(d,</text>
+<text x="34.25" y="28.331" text-anchor="middle">nd);</text>
+<text x="34.25" y="46.897" text-anchor="middle">delete[] c;</text>
+<text x="34.25" y="67.897" text-anchor="middle">delete[] i;</text>
+<text x="34.25" y="88.897" text-anchor="middle">delete[] d;</text>
+<text x="32.45" y="99.397" text-anchor="end">}</text>
+<text x="34.25" y="109.897" text-anchor="middle">Конец</text>
+<text x="34.25" y="8.397" text-anchor="middle">Б</text>
+</g>
+</svg>

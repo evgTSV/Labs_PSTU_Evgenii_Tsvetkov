@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="68.5mm" height="217mm" viewBox="0 0 68.5 217">
+<title>demoRemove, лист 2 из 3</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="18" y="17" width="32.5" height="15"/>
+<line x1="20.7" y1="17" x2="20.7" y2="32"/>
+<line x1="47.8" y1="17" x2="47.8" y2="32"/>
+<polyline points="34.25,32 34.25,35.45"/>
+<polygon points="34.25,38 33.3,35 35.2,35" fill="#000" stroke="none"/>
+<rect x="13" y="38" width="42.5" height="15"/>
+<line x1="15.7" y1="38" x2="15.7" y2="53"/>
+<line x1="52.8" y1="38" x2="52.8" y2="53"/>
+<polyline points="34.25,53 34.25,56.45"/>
+<polygon points="34.25,59 33.3,56 35.2,56" fill="#000" stroke="none"/>
+<rect x="18" y="59" width="32.5" height="15"/>
+<line x1="20.7" y1="59" x2="20.7" y2="74"/>
+<line x1="47.8" y1="59" x2="47.8" y2="74"/>
+<polyline points="34.25,74 34.25,77.45"/>
+<polygon points="34.25,80 33.3,77 35.2,77" fill="#000" stroke="none"/>
+<polygon points="7.05,80 65.5,80 61.45,95 3,95"/>
+<polyline points="34.25,95 34.25,98.45"/>
+<polygon points="34.25,101 33.3,98 35.2,98" fill="#000" stroke="none"/>
+<rect x="10.5" y="101" width="47.5" height="15"/>
+<line x1="13.2" y1="101" x2="13.2" y2="116"/>
+<line x1="55.3" y1="101" x2="55.3" y2="116"/>
+<polyline points="34.25,116 34.25,119.45"/>
+<polygon points="34.25,122 33.3,119 35.2,119" fill="#000" stroke="none"/>
+<rect x="18" y="122" width="32.5" height="15"/>
+<line x1="20.7" y1="122" x2="20.7" y2="137"/>
+<line x1="47.8" y1="122" x2="47.8" y2="137"/>
+<polyline points="34.25,137 34.25,140.45"/>
+<polygon points="34.25,143 33.3,140 35.2,140" fill="#000" stroke="none"/>
+<rect x="13" y="143" width="42.5" height="15"/>
+<line x1="15.7" y1="143" x2="15.7" y2="158"/>
+<line x1="52.8" y1="143" x2="52.8" y2="158"/>
+<polyline points="34.25,158 34.25,161.45"/>
+<polygon points="34.25,164 33.3,161 35.2,161" fill="#000" stroke="none"/>
+<rect x="18" y="164" width="32.5" height="15"/>
+<line x1="20.7" y1="164" x2="20.7" y2="179"/>
+<line x1="47.8" y1="164" x2="47.8" y2="179"/>
+<polyline points="34.25,179 34.25,182.45"/>
+<polygon points="34.25,185 33.3,182 35.2,182" fill="#000" stroke="none"/>
+<rect x="10.5" y="185" width="47.5" height="15"/>
+<line x1="13.2" y1="185" x2="13.2" y2="200"/>
+<line x1="55.3" y1="185" x2="55.3" y2="200"/>
+<polyline points="34.25,200 34.25,203.45"/>
+<polygon points="34.25,206 33.3,203 35.2,203" fill="#000" stroke="none"/>
+<circle cx="34.25" cy="210" r="4"/>
+<circle cx="34.25" cy="7" r="4"/>
+<polyline points="34.25,11 34.25,14.45"/>
+<polygon points="34.25,17 33.3,14 35.2,14" fill="#000" stroke="none"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="34.25" y="23.463" text-anchor="middle">printArray(d,</text>
+<text x="34.25" y="28.331" text-anchor="middle">nd);</text>
+<text x="34.25" y="44.463" text-anchor="middle">nd = removeKey(d,</text>
+<text x="34.25" y="49.331" text-anchor="middle">nd, 9.0);</text>
+<text x="34.25" y="65.463" text-anchor="middle">printArray(d,</text>
+<text x="34.25" y="70.331" text-anchor="middle">nd);</text>
+<text x="34.25" y="86.463" text-anchor="middle">std::cout &lt;&lt; &quot;\n4. Function</text>
+<text x="34.25" y="91.331" text-anchor="middle">template: remove by key\n&quot;;</text>
+<text x="34.25" y="107.463" text-anchor="middle">nc = removeKeyT(c,</text>
+<text x="34.25" y="112.331" text-anchor="middle">nc, 'y');</text>
+<text x="34.25" y="128.463" text-anchor="middle">printArray(c,</text>
+<text x="34.25" y="133.331" text-anchor="middle">nc);</text>
+<text x="34.25" y="149.463" text-anchor="middle">ni = removeKeyT(i,</text>
+<text x="34.25" y="154.331" text-anchor="middle">ni, 4);</text>
+<text x="34.25" y="170.463" text-anchor="middle">printArray(i,</text>
+<text x="34.25" y="175.331" text-anchor="middle">ni);</text>
+<text x="34.25" y="191.463" text-anchor="middle">nd = removeKeyT(d,</text>
+<text x="34.25" y="196.331" text-anchor="middle">nd, -0.5);</text>
+<text x="34.25" y="211.397" text-anchor="middle">Б</text>
+<text x="34.25" y="8.397" text-anchor="middle">А</text>
+</g>
+</svg>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="88.5mm" height="162mm" viewBox="0 0 88.5 162">
+<title>demoVariadic</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="25.5" y="3" width="37.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="44.25,18 44.25,21.45"/>
+<polygon points="44.25,24 43.3,21 45.2,21" fill="#000" stroke="none"/>
+<polygon points="22.05,24 70.5,24 66.45,39 18,39"/>
+<polyline points="44.25,39 44.25,42.45"/>
+<polygon points="44.25,45 43.3,42 45.2,42" fill="#000" stroke="none"/>
+<polygon points="7.05,45 85.5,45 81.45,65 3,65"/>
+<polyline points="44.25,65 44.25,68.45"/>
+<polygon points="44.25,71 43.3,68 45.2,68" fill="#000" stroke="none"/>
+<polygon points="12.05,71 80.5,71 76.45,91 8,91"/>
+<polyline points="44.25,91 44.25,94.45"/>
+<polygon points="44.25,97 43.3,94 45.2,94" fill="#000" stroke="none"/>
+<polygon points="7.05,97 85.5,97 81.45,112 3,112"/>
+<polyline points="44.25,112 44.25,115.45"/>
+<polygon points="44.25,118 43.3,115 45.2,115" fill="#000" stroke="none"/>
+<polygon points="7.05,118 85.5,118 81.45,138 3,138"/>
+<polyline points="44.25,138 44.25,141.45"/>
+<polygon points="44.25,144 43.3,141 45.2,141" fill="#000" stroke="none"/>
+<rect x="33" y="144" width="22.5" height="15" rx="7.5" ry="7.5"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="44.25" y="9.463" text-anchor="middle">void</text>
+<text x="44.25" y="14.331" text-anchor="middle">demoVariadic()</text>
+<text x="42.45" y="22.397" text-anchor="end">{</text>
+<text x="44.25" y="30.463" text-anchor="middle">std::cout &lt;&lt; &quot;\n2. Variable</text>
+<text x="44.25" y="35.331" text-anchor="middle">number of parameters\n&quot;;</text>
+<text x="44.25" y="51.529" text-anchor="middle">std::cout &lt;&lt; &quot;max(5, 1, 9, 3, 7) on even</text>
+<text x="44.25" y="56.397" text-anchor="middle">places = &quot; &lt;&lt; maxOnEvenPlaces(5, 5, 1, 9,</text>
+<text x="44.25" y="61.265" text-anchor="middle">3, 7) &lt;&lt; '\n';</text>
+<text x="44.25" y="77.529" text-anchor="middle">std::cout &lt;&lt; &quot;max(4, -8, 6, -2) on even</text>
+<text x="44.25" y="82.397" text-anchor="middle">places = &quot; &lt;&lt; maxOnEvenPlaces(4, 4,</text>
+<text x="44.25" y="87.265" text-anchor="middle">-8, 6, -2) &lt;&lt; '\n';</text>
+<text x="44.25" y="103.463" text-anchor="middle">std::cout &lt;&lt; &quot;max(10, 20) on even places =</text>
+<text x="44.25" y="108.331" text-anchor="middle">&quot; &lt;&lt; maxOnEvenPlaces(2, 10, 20) &lt;&lt; '\n';</text>
+<text x="44.25" y="124.529" text-anchor="middle">std::cout &lt;&lt; &quot;max(1, 15, 2, 4, 3, 11, 8) on</text>
+<text x="44.25" y="129.397" text-anchor="middle">even places = &quot; &lt;&lt; maxOnEvenPlaces(7, 1,</text>
+<text x="44.25" y="134.265" text-anchor="middle">15, 2, 4, 3, 11, 8) &lt;&lt; '\n';</text>
+<text x="42.45" y="142.397" text-anchor="end">}</text>
+<text x="44.25" y="152.897" text-anchor="middle">Конец</text>
+</g>
+</svg>

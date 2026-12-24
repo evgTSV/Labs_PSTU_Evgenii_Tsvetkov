@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="88.5mm" height="78mm" viewBox="0 0 88.5 78">
+<title>printStudent</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="3" y="3" width="82.5" height="20" rx="10" ry="10"/>
+<polyline points="44.25,23 44.25,26.45"/>
+<polygon points="44.25,29 43.3,26 45.2,26" fill="#000" stroke="none"/>
+<polygon points="12.05,29 80.5,29 76.45,54 8,54"/>
+<polyline points="44.25,54 44.25,57.45"/>
+<polygon points="44.25,60 43.3,57 45.2,57" fill="#000" stroke="none"/>
+<rect x="33" y="60" width="22.5" height="15" rx="7.5" ry="7.5"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="44.25" y="9.529" text-anchor="middle">void printStudent(const std::string&amp;</text>
+<text x="44.25" y="14.397" text-anchor="middle">surname = &quot;Tsvetkov&quot;, int course = 1,</text>
+<text x="44.25" y="19.265" text-anchor="middle">const Group&amp; group = {&quot;ASU&quot;, 26, 1})</text>
+<text x="42.45" y="27.397" text-anchor="end">{</text>
+<text x="44.25" y="35.595" text-anchor="middle">std::cout &lt;&lt; &quot;Surname: &quot; &lt;&lt; surname</text>
+<text x="44.25" y="40.463" text-anchor="middle">&lt;&lt; &quot;, course: &quot; &lt;&lt; course &lt;&lt; &quot;, group:</text>
+<text x="44.25" y="45.331" text-anchor="middle">&quot; &lt;&lt; group.name &lt;&lt; '-' &lt;&lt; group.year</text>
+<text x="44.25" y="50.199" text-anchor="middle">&lt;&lt; '-' &lt;&lt; group.number &lt;&lt; &quot;b\n&quot;;</text>
+<text x="42.45" y="58.397" text-anchor="end">}</text>
+<text x="44.25" y="68.897" text-anchor="middle">Конец</text>
+</g>
+</svg>

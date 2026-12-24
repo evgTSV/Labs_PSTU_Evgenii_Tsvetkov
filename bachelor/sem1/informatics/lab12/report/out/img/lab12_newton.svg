@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="78.5mm" height="219mm" viewBox="0 0 78.5 219">
+<title>newton</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="3" y="3" width="72.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="39.25,18 39.25,21.45"/>
+<polygon points="39.25,24 38.3,21 40.2,21" fill="#000" stroke="none"/>
+<rect x="18" y="24" width="42.5" height="15"/>
+<polyline points="39.25,39 39.25,42.45"/>
+<polygon points="39.25,45 38.3,42 40.2,42" fill="#000" stroke="none"/>
+<rect x="28" y="45" width="22.5" height="15"/>
+<polyline points="39.25,60 39.25,63.45"/>
+<polygon points="39.25,66 38.3,63 40.2,63" fill="#000" stroke="none"/>
+<rect x="25.5" y="66" width="27.5" height="15"/>
+<line x1="28.2" y1="66" x2="28.2" y2="81"/>
+<line x1="50.3" y1="66" x2="50.3" y2="81"/>
+<polyline points="39.25,81 39.25,84.45"/>
+<polygon points="39.25,87 38.3,84 40.2,84" fill="#000" stroke="none"/>
+<polygon points="22.5,87 56,87 60.5,94.5 56,102 22.5,102 18,94.5"/>
+<rect x="28" y="108" width="22.5" height="15"/>
+<polyline points="39.25,123 39.25,126.45"/>
+<polygon points="39.25,129 38.3,126 40.2,126" fill="#000" stroke="none"/>
+<rect x="23" y="129" width="32.5" height="15"/>
+<polyline points="39.25,144 39.25,147.45"/>
+<polygon points="39.25,150 38.3,147 40.2,147" fill="#000" stroke="none"/>
+<rect x="28" y="150" width="22.5" height="15"/>
+<polyline points="39.25,165 39.25,168.45"/>
+<polygon points="39.25,171 38.3,168 40.2,168" fill="#000" stroke="none"/>
+<rect x="25.5" y="171" width="27.5" height="15"/>
+<line x1="28.2" y1="171" x2="28.2" y2="186"/>
+<line x1="50.3" y1="171" x2="50.3" y2="186"/>
+<polyline points="39.25,102 39.25,105.45"/>
+<polygon points="39.25,108 38.3,105 40.2,105" fill="#000" stroke="none"/>
+<polyline points="39.25,186 39.25,192 10,192 10,94.5 15.45,94.5"/>
+<polygon points="18,94.5 15,95.45 15,93.55" fill="#000" stroke="none"/>
+<polyline points="60.5,94.5 65.5,94.5 65.5,195 39.25,195"/>
+<polyline points="39.25,195 39.25,198.45"/>
+<polygon points="39.25,201 38.3,198 40.2,198" fill="#000" stroke="none"/>
+<rect x="28" y="201" width="22.5" height="15" rx="7.5" ry="7.5"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="39.25" y="9.463" text-anchor="middle">double newton(Func f, Func df,</text>
+<text x="39.25" y="14.331" text-anchor="middle">double x0, double eps, int&amp; steps)</text>
+<text x="37.45" y="22.397" text-anchor="end">{</text>
+<text x="39.25" y="30.463" text-anchor="middle">double prev = x0, x =</text>
+<text x="39.25" y="35.331" text-anchor="middle">x0 - f(x0) / df(x0);</text>
+<text x="39.25" y="53.897" text-anchor="middle">steps = 1;</text>
+<text x="39.25" y="72.463" text-anchor="middle">printStep(</text>
+<text x="39.25" y="77.331" text-anchor="middle">steps, x);</text>
+<text x="39.25" y="93.463" text-anchor="middle">while (std::fabs(x -</text>
+<text x="39.25" y="98.331" text-anchor="middle">prev) &gt;= eps)</text>
+<text x="39.25" y="116.897" text-anchor="middle">prev = x;</text>
+<text x="39.25" y="135.463" text-anchor="middle">x = prev - f(prev)</text>
+<text x="39.25" y="140.331" text-anchor="middle">/ df(prev);</text>
+<text x="39.25" y="158.897" text-anchor="middle">++steps;</text>
+<text x="39.25" y="177.463" text-anchor="middle">printStep(</text>
+<text x="39.25" y="182.331" text-anchor="middle">steps, x);</text>
+<text x="37.45" y="106.397" text-anchor="end">{</text>
+<text x="37.45" y="190.397" text-anchor="end">}</text>
+<text x="40.75" y="106.897" text-anchor="start">1</text>
+<text x="62" y="93.097" text-anchor="start">0</text>
+<text x="37.45" y="199.397" text-anchor="end">}</text>
+<text x="39.25" y="209.897" text-anchor="middle">return x;</text>
+</g>
+</svg>

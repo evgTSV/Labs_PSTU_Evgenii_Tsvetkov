@@ -1,0 +1,63 @@
+1. Default parameters
+Surname: Ivanov, course: 2, group: IVT-25-2b
+Surname: Tsvetkov, course: 1, group: ASU-26-1b
+Surname: Petrov, course: 1, group: ASU-26-1b
+Surname: Sidorova, course: 3, group: ASU-26-1b
+
+2. Variable number of parameters
+max(5, 1, 9, 3, 7) on even places = 3
+max(4, -8, 6, -2) on even places = -2
+max(10, 20) on even places = 20
+max(1, 15, 2, 4, 3, 11, 8) on even places = 15
+
+3. Overloaded functions: remove by key
+[k e y o a r d]
+[4 -2 0 7 3]
+[1.5 -0.5 3.75]
+[1.5 -0.5 3.75]
+
+4. Function template: remove by key
+[k e o a r d]
+[-2 0 7 3]
+[1.5 3.75]
+
+5. x - 2 + sin(1/x) = 0 on [1; 2], eps = 1e-4
+Iteration method, x = 2 - sin(1/x), x0 = 1.5
+   1    1.381630
+   2    1.337776
+   3    1.320186
+   4    1.312915
+   5    1.309874
+   6    1.308595
+   7    1.308056
+   8    1.307829
+   9    1.307733
+Iterations: x = 1.307733, steps = 9
+    F(x) = 4.044714e-05, |x - 1.3077| = 3.268898e-05
+
+Newton's method, x0 = 2
+   1    1.385828
+   2    1.309636
+   3    1.307664
+   4    1.307663
+Newton: x = 1.307663, steps = 4
+    F(x) = 3.854694e-13, |x - 1.3077| = 3.728432e-05
+
+Bisection method
+   1    1.500000
+   2    1.250000
+   3    1.375000
+   4    1.312500
+   5    1.281250
+   6    1.296875
+   7    1.304688
+   8    1.308594
+   9    1.306641
+  10    1.307617
+  11    1.308105
+  12    1.307861
+  13    1.307739
+  14    1.307678
+Bisection: x = 1.307648, steps = 14
+    F(x) = -8.676419e-06, |x - 1.3077| = 5.229492e-05
+

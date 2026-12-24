@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="38.5mm" height="42mm" viewBox="0 0 38.5 42">
+<title>F</title>
+<g fill="none" stroke="#000" stroke-width="0.4" stroke-linejoin="miter" stroke-linecap="butt">
+<rect x="5.5" y="3" width="27.5" height="15" rx="7.5" ry="7.5"/>
+<polyline points="19.25,18 19.25,21.45"/>
+<polygon points="19.25,24 18.3,21 20.2,21" fill="#000" stroke="none"/>
+<rect x="3" y="24" width="32.5" height="15" rx="7.5" ry="7.5"/>
+</g>
+<g fill="#000" stroke="none" font-family="'Times New Roman', 'Liberation Serif', 'Times New Roman', Times, serif" font-size="4.233">
+<text x="19.25" y="9.463" text-anchor="middle">double</text>
+<text x="19.25" y="14.331" text-anchor="middle">F(double x)</text>
+<text x="17.45" y="22.397" text-anchor="end">{</text>
+<text x="17.45" y="22.397" text-anchor="end">}</text>
+<text x="19.25" y="30.463" text-anchor="middle">return x - 2 +</text>
+<text x="19.25" y="35.331" text-anchor="middle">std::sin(1 / x);</text>
+</g>
+</svg>
